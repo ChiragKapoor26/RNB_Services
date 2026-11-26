@@ -75,6 +75,8 @@ export interface Service {
   subServices?: { name: string; description: string; icon: IconName }[]
   /** Which app logo to feature on this service page */
   featuredApp?: 'driver' | 'seller' | 'user'
+  /** Wide promo artwork shown uncropped under the intro. It carries its own text, so `alt` must repeat it. */
+  banner?: { src: string; alt: string; width: number; height: number }
   items: ServiceItem[]
 }
 

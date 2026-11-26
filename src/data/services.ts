@@ -793,6 +793,12 @@ export const services: Service[] = [
     accent: 'orange',
     icon: 'taxi',
     featuredApp: 'driver',
+    banner: {
+      src: '/brand/runner-banner.webp',
+      alt: 'Runner: book rides, deliver orders, move anything. A white car, the Runner app on a phone and a delivery rider on a scooter, above the words Ride Booking, Food Delivery and Parcel Delivery.',
+      width: 1024,
+      height: 500,
+    },
     intro: [
       'Need to get somewhere - or get something delivered? Rides & Parcels brings together three R&B services: R&B Runner for classic taxi rides, R&B Go for everyday trips and R&B Parcel Express for home parcel pick-up and delivery.',
       'Request a ride or parcel and we connect you with a nearby driver from the R&B Driver app network. You agree the fare directly with the driver.',

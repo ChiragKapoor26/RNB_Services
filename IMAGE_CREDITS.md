@@ -10,6 +10,7 @@ Every image used on the site must be listed here with its source and licence.
 | `public/brand/rnb-user.*` | R&B User App logo | Supplied by the client |
 | `public/brand/rnb-seller.*` | R&B Seller App logo | Supplied by the client |
 | `public/brand/rnb-driver.*` | R&B Driver App logo (RUNNER) | Supplied by the client |
+| `public/brand/runner-banner.webp` | Runner promo banner on the Rides & Parcels page (source: `_assets/banners/runner-banner.jpg`) | Supplied by the client |
 | `public/favicon.png`, `apple-touch-icon.png`, `og-image.png` | Derived from the main logo | Supplied by the client |
 
 ## Photos

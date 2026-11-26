@@ -138,7 +138,7 @@ export const home = {
 
   faq: {
     eyebrow: 'FAQ',
-    title: 'Questions, answered.',
+    title: 'Your Questions, Answered',
   },
 
   cta: {

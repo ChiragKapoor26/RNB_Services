@@ -149,6 +149,22 @@ export default function ServicePage() {
         </div>
       </section>
 
+      {/* ---------- Promo banner (Rides & Parcels) ---------- */}
+      {service.banner && (
+        <div className="container-x pb-10 md:pb-16 lg:pb-24">
+          {/* capped at the artwork's own width so it is never stretched, and never cropped because its text is baked in */}
+          <img
+            src={service.banner.src}
+            alt={service.banner.alt}
+            width={service.banner.width}
+            height={service.banner.height}
+            loading="lazy"
+            decoding="async"
+            className="mx-auto h-auto w-full max-w-5xl rounded-2xl bg-white ring-1 ring-ink/[0.07] shadow-[0_24px_48px_-28px_rgba(11,15,26,0.3)] md:rounded-[36px]"
+          />
+        </div>
+      )}
+
       {/* ---------- How it works ---------- */}
       <section className="pb-10 md:pb-16 lg:pb-24" aria-labelledby="how-service-title">
         <div className="container-x">
