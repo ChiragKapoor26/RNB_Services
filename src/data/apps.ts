@@ -14,7 +14,10 @@ export const apps: AppInfo[] = [
     logo: '/brand/rnb-user.webp',
     logoSmall: '/brand/rnb-user-sm.webp',
     accent: 'green',
-    stores: { ios: '', android: '' }, // TODO(client): store URLs
+    stores: {
+      ios: '', // TODO(client): App Store URL
+      android: 'https://play.google.com/store/apps/details?id=com.rnbservices.userapp&hl=en_IN',
+    },
     screenTitle: 'What do you need today?',
     screenLines: ['Building supplies', 'Book a repair pro', 'Good to eat', 'Rides & parcels'],
   },
@@ -27,20 +30,26 @@ export const apps: AppInfo[] = [
     logo: '/brand/rnb-seller.webp',
     logoSmall: '/brand/rnb-seller-sm.webp',
     accent: 'amber',
-    stores: { ios: '', android: '' }, // TODO(client): store URLs
+    stores: {
+      ios: '', // TODO(client): App Store URL
+      android: 'https://play.google.com/store/apps/details?id=com.rnbservicesseller.sellerapp&hl=en_IN',
+    },
     screenTitle: 'Your shop, near everyone',
     screenLines: ['New enquiries', 'My listings', 'Opening hours', 'Connection fees'],
   },
   {
-    id: 'driver',
-    name: 'R&B Driver App',
+    id: 'runner',
+    name: 'R&B Runner',
     audience: 'For taxi drivers and parcel couriers',
     description:
       'Accept ride and parcel requests from your area, see the route up front, and drive when it suits you with the R&B Runner, R&B Go and R&B Parcel Express network.',
-    logo: '/brand/rnb-driver.webp',
-    logoSmall: '/brand/rnb-driver-sm.webp',
+    logo: '/brand/rnb-runner.webp',
+    logoSmall: '/brand/rnb-runner-sm.webp',
     accent: 'orange',
-    stores: { ios: '', android: '' }, // TODO(client): store URLs
+    stores: {
+      ios: '', // TODO(client): App Store URL
+      android: 'https://play.google.com/store/apps/details?id=com.rnbservicesdriver.driverapp&hl=en_IN',
+    },
     screenTitle: 'Ready to drive?',
     screenLines: ['Incoming requests', 'Today\'s trips', 'Parcel pick-ups', 'Go online'],
   },

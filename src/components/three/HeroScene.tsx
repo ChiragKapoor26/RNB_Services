@@ -84,7 +84,7 @@ function Glossy({
 }
 
 /* ------------------------------------------------------------------ *
- * The three R&B apps (User, Seller, Driver) as glossy 3D logo cards on a slow orbit.
+ * The three R&B apps (User, Seller, Runner) as glossy 3D logo cards on a slow orbit.
  * Cards always face roughly forward, so every logo stays readable while it swings to the front.
  * ------------------------------------------------------------------ */
 const CARD_W = 2.2

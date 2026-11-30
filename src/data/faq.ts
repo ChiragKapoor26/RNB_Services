@@ -31,6 +31,6 @@ export const faqs: FaqItem[] = [
   },
   {
     q: 'When are the R&B apps available?',
-    a: 'The R&B User, Seller and Driver apps are coming soon. Until then you can enquire through this website.',
+    a: 'The R&B User, Seller and Runner apps are coming soon. Until then you can enquire through this website.',
   },
 ]

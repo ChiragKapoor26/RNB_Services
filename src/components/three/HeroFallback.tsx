@@ -18,16 +18,16 @@ const floaters: { icon: IconName; className: string; tone: string }[] = [
 
 /**
  * Where each app card sits in the static fan - it mirrors the 3D orbit's starting pose:
- * User in front and centre, Driver behind on the left, Seller behind on the right.
+ * User in front and centre, Runner behind on the left, Seller behind on the right.
  */
 const fan: Record<string, { left: string; top: string; width: string; rotate: string; z: string }> = {
-  driver: { left: '26%', top: '42%', width: '42%', rotate: '-8deg', z: 'z-10' },
+  runner: { left: '26%', top: '42%', width: '42%', rotate: '-8deg', z: 'z-10' },
   seller: { left: '74%', top: '42%', width: '42%', rotate: '8deg', z: 'z-10' },
   user: { left: '50%', top: '52%', width: '51%', rotate: '0deg', z: 'z-20' },
 }
 
 /**
- * Non-3D hero art: the real User / Seller / Driver app logos as a fanned stack of cards with softly
+ * Non-3D hero art: the real User / Seller / Runner app logos as a fanned stack of cards with softly
  * floating service badges. Used first (it is the LCP content), for reduced-motion visitors,
  * low-power devices, no-WebGL browsers, and while the three.js chunk downloads.
  */

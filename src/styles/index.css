@@ -4,7 +4,7 @@
    R&B Services Online - design tokens
    Colours were sampled from the four brand logos:
      royal blue  #2F5FE0  (cart logo)
-     taxi orange #DF6D2E  (driver app)
+     taxi orange #DF6D2E  (Runner app)
      amber       #EFB232  (taxi body / basket)
      forest      #3E7742  (user app)
      ink         #0B0F1A  (logo type)  on warm off-white #F7F7F5
@@ -230,7 +230,7 @@ html.lenis body {
    composition from a 320px phone to a large desktop.
 
    Timeline (seconds after the logos + fonts are ready):
-     0.08 - 0.9   the three app cards fan in (Driver, Seller, User - the same fan as the Hero)
+     0.08 - 0.9   the three app cards fan in (Runner, Seller, User - the same fan as the Hero)
      0.75 - 1.7   the cards merge into the single R&B badge (+ a ring pulse)
      0.8  - 1.65  the whole stack settles up to make room for the wordmark
      1.1  - 1.95  "R", "&", "B" rise in, one by one

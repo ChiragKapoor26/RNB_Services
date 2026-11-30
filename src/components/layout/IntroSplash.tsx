@@ -38,10 +38,10 @@ const tagline = [company.tagline, ...company.countries].join(' · ')
 
 /**
  * Resting pose of each app card in the fan - mirrors the Hero's static fan:
- * Driver behind-left, Seller behind-right, User in front. `delay` staggers their entrance.
+ * Runner behind-left, Seller behind-right, User in front. `delay` staggers their entrance.
  */
 const fan: Record<string, { x: string; y: string; r: string; z: number; delay: string }> = {
-  driver: { x: '-5.6em', y: '1.1em', r: '-9deg', z: 1, delay: '0.08s' },
+  runner: { x: '-5.6em', y: '1.1em', r: '-9deg', z: 1, delay: '0.08s' },
   seller: { x: '5.6em', y: '1.1em', r: '9deg', z: 2, delay: '0.14s' },
   user: { x: '0em', y: '2em', r: '0deg', z: 3, delay: '0.2s' },
 }

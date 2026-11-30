@@ -1,6 +1,6 @@
 # IMAGE TODO
 
-Until photos are supplied, the site shows clean branded placeholders. **14 of 77** images are still missing.
+Until photos are supplied, the site shows clean branded placeholders. **7 of 77** images are still missing.
 
 ## How to add photos
 
@@ -87,13 +87,13 @@ Drop files in `_assets/photos/property-booking/`.  Search ideas: modern apartmen
 
 | Done | File name | For |
 |---|---|---|
-| ⬜ | `hero.jpg` | Hero image for the service page / home grid |
-| ⬜ | `accra-serviced-apartment.jpg` | Serviced 2-bed apartment |
-| ⬜ | `kumasi-guest-house.jpg` | Garden guest house |
-| ⬜ | `takoradi-studio.jpg` | Coastal studio |
-| ⬜ | `toronto-condo.jpg` | Downtown condo |
-| ⬜ | `ottawa-townhouse.jpg` | Townhouse stay |
-| ⬜ | `calgary-apartment.jpg` | Beltline apartment |
+| ✅ | `hero.jpg` | Hero image for the service page / home grid |
+| ✅ | `accra-serviced-apartment.jpg` | Serviced 2-bed apartment |
+| ✅ | `kumasi-guest-house.jpg` | Garden guest house |
+| ✅ | `takoradi-studio.jpg` | Coastal studio |
+| ✅ | `toronto-condo.jpg` | Downtown condo |
+| ✅ | `ottawa-townhouse.jpg` | Townhouse stay |
+| ✅ | `calgary-apartment.jpg` | Beltline apartment |
 
 ## FixIt Now: Book a Repair Pro (`fixit-now`)
 

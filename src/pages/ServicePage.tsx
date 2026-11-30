@@ -31,7 +31,7 @@ export default function ServicePage() {
 
   const accent = accentStyles[service.accent]
   const related = services.filter((s) => s.slug !== service.slug).slice(0, 3)
-  const driverApp = service.featuredApp ? apps.find((a) => a.id === service.featuredApp) : undefined
+  const featuredApp = service.featuredApp ? apps.find((a) => a.id === service.featuredApp) : undefined
   const path = `/services/${service.slug}`
 
   const jsonLd = [
@@ -113,9 +113,9 @@ export default function ServicePage() {
               priority
               focus={service.imageFocus}
             />
-            {driverApp && (
+            {featuredApp && (
               <div className="absolute bottom-4 left-4 flex items-center gap-3 rounded-2xl bg-white/95 p-2.5 pr-4 shadow-xl backdrop-blur">
-                <img src={driverApp.logoSmall} alt={`${driverApp.name} logo`} width={64} height={56} className="h-14 w-16 rounded-xl object-cover" />
+                <img src={featuredApp.logoSmall} alt={`${featuredApp.name} logo`} width={64} height={56} className="h-14 w-16 rounded-xl object-cover" />
                 <span className="text-sm font-semibold text-ink">{ui.service.featuredApp}</span>
               </div>
             )}

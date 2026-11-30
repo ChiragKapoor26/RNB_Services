@@ -74,14 +74,14 @@ export interface Service {
   /** Sub-brands (Rides & Parcels) */
   subServices?: { name: string; description: string; icon: IconName }[]
   /** Which app logo to feature on this service page */
-  featuredApp?: 'driver' | 'seller' | 'user'
+  featuredApp?: 'runner' | 'seller' | 'user'
   /** Wide promo artwork shown uncropped under the intro. It carries its own text, so `alt` must repeat it. */
   banner?: { src: string; alt: string; width: number; height: number }
   items: ServiceItem[]
 }
 
 export interface AppInfo {
-  id: 'user' | 'seller' | 'driver'
+  id: 'user' | 'seller' | 'runner'
   name: string
   audience: string
   description: string

@@ -27,8 +27,8 @@ the API).
 - One `npm run dev` at the root runs both (use concurrently).
 
 ## Brand
-- Logos in /public/brand: rnb-main (blue shopping cart, "e"), rnb-driver
-(amber/black "R" mark with the word RUNNER, source `_assets/logos/rnb-driver.png`, a transparent PNG that
+- Logos in /public/brand: rnb-main (blue shopping cart, "e"), rnb-runner
+(amber/black "R" mark with the word RUNNER, source `_assets/logos/rnb-runner.png`, a transparent PNG that
 `process-logos.ts` flattens onto white), rnb-seller (green basket), rnb-user (green "RU" badge).
 - Palette (tune after sampling the logos): royal blue #2F5BEA, taxi orange
 #DF6D2E, amber #EFB231, forest green #3E7A45, ink #0B0F1A, off-white #F7F7F5.

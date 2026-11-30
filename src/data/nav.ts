@@ -64,6 +64,6 @@ export const ui = {
     onlyIn: 'Available in',
     related: 'More services',
     subServicesTitle: 'Three services, one network',
-    featuredApp: 'Drivers use the R&B Driver app',
+    featuredApp: 'Drivers use the R&B Runner app',
   },
 }

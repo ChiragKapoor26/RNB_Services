@@ -54,6 +54,17 @@
     },
     "hero": "hero.webp"
   },
+  "property-booking": {
+    "items": {
+      "accra-serviced-apartment": "accra-serviced-apartment.webp",
+      "calgary-apartment": "calgary-apartment.webp",
+      "kumasi-guest-house": "kumasi-guest-house.webp",
+      "ottawa-townhouse": "ottawa-townhouse.webp",
+      "takoradi-studio": "takoradi-studio.webp",
+      "toronto-condo": "toronto-condo.webp"
+    },
+    "hero": "hero.webp"
+  },
   "fixit-now": {
     "items": {
       "ac-fridge-repair": "ac-fridge-repair.webp",

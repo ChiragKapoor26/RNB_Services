@@ -40,19 +40,19 @@ for (const [file, name] of [
 }
 
 /**
- * Driver app logo (RUNNER). The source is a square, transparent 4000px PNG, so: flatten onto white (like the
+ * Runner app logo. The source is a square, transparent 4000px PNG, so: flatten onto white (like the
  * seller/user logos), trim the empty margin and centre it on the same ~1.15:1 canvas the other app logos use.
  * The 3D hero cards (2.2 x 1.9) and every <img width/height> assume that shape.
  */
-const driverArt = await sharp(src('rnb-driver.png'))
+const runnerArt = await sharp(src('rnb-runner.png'))
   .flatten({ background: '#ffffff' })
   .trim({ background: '#ffffff', threshold: 12 })
   .toBuffer()
 for (const [width, height, quality, file] of [
-  [1000, 867, 90, 'rnb-driver.webp'],
-  [480, 416, 88, 'rnb-driver-sm.webp'],
+  [1000, 867, 90, 'rnb-runner.webp'],
+  [480, 416, 88, 'rnb-runner-sm.webp'],
 ] as const) {
-  const art = await sharp(driverArt)
+  const art = await sharp(runnerArt)
     .resize({ width: Math.round(width * 0.84), height: Math.round(height * 0.84), fit: 'inside' })
     .toBuffer()
   await sharp({ create: { width, height, channels: 3, background: '#ffffff' } })

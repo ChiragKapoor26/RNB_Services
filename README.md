@@ -174,7 +174,7 @@ Static-only hosts can't run Express. If you'd rather avoid a server, the two end
 
 - [ ] Real **addresses, phone numbers, opening hours** for the Ghana and Canada offices -> `src/data/locations.ts` (then set `isPlaceholder: false`)
 - [ ] Public **email, WhatsApp number, social links** -> `src/data/company.ts`
-- [ ] **App Store / Google Play links** for the User, Seller and Driver apps -> `src/data/apps.ts`
+- [ ] **App Store / Google Play links** for the User, Seller and Runner apps -> `src/data/apps.ts`
 - [ ] **Real photos** (see IMAGE_TODO.md) and their credits
 - [ ] **Legal review** of `/privacy` and `/terms` (placeholders, flagged in the UI and in `src/data/legal.ts`) - Ghana's Data Protection Act and Canada's PIPEDA apply to collected enquiries
 - [ ] API keys (section 2) and the `ALLOWED_ORIGINS` / domain settings for production

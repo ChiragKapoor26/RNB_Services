@@ -15,7 +15,7 @@ export const home = {
     primaryCta: 'Explore services',
     secondaryCta: 'Chat with RNB Bot',
     scrollHint: 'Scroll to explore',
-    fallbackAlt: 'The R&B User, Seller and Driver app logos',
+    fallbackAlt: 'The R&B User, Seller and Runner app logos',
   },
 
   how: {
@@ -65,7 +65,7 @@ export const home = {
   phones: {
     eyebrow: 'The apps',
     title: 'Three apps. One family.',
-    subtitle: 'Scroll to meet the R&B User, Seller and Driver apps.',
+    subtitle: 'Scroll to meet the R&B User, Seller and Runner apps.',
   },
 
   apps: {

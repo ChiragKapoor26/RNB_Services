@@ -9,13 +9,13 @@ Every image used on the site must be listed here with its source and licence.
 | `public/brand/rnb-main.*` | R&B Services Online - blue shopping cart "e" logo | Supplied by the client - all rights reserved by R&B Services |
 | `public/brand/rnb-user.*` | R&B User App logo | Supplied by the client |
 | `public/brand/rnb-seller.*` | R&B Seller App logo | Supplied by the client |
-| `public/brand/rnb-driver.*` | R&B Driver App logo (RUNNER) | Supplied by the client |
+| `public/brand/rnb-runner.*` | R&B Runner app logo | Supplied by the client |
 | `public/brand/runner-banner.webp` | Runner promo banner on the Rides & Parcels page (source: `_assets/banners/runner-banner.jpg`) | Supplied by the client |
 | `public/favicon.png`, `apple-touch-icon.png`, `og-image.png` | Derived from the main logo | Supplied by the client |
 
 ## Photos
 
-Hero photos supplied for nine services (FixIt Now, Health & Wellness, Artisan & Carpenter, Buy Any Car, Rent & Lease, Event Decor & Event Planning, Good to Eat, Professional Services, Building Supplies & Home Hardware), plus listing photos for all six Artisan & Carpenter items, all six FixIt Now items, all six Health & Wellness items, all six Buy Any Car items, all six Rent & Lease items, all six Events items, all six Good to Eat items, all six Professional Services items and all six Building Supplies items (every other service's cards still show branded placeholders - see `IMAGE_TODO.md`).
+Hero photos supplied for ten services (Property Booking, FixIt Now, Health & Wellness, Artisan & Carpenter, Buy Any Car, Rent & Lease, Event Decor & Event Planning, Good to Eat, Professional Services, Building Supplies & Home Hardware), plus listing photos for all six Artisan & Carpenter items, all six FixIt Now items, all six Health & Wellness items, all six Buy Any Car items, all six Rent & Lease items, all six Property Booking items, all six Events items, all six Good to Eat items, all six Professional Services items and all six Building Supplies items (every other service's cards still show branded placeholders - see `IMAGE_TODO.md`).
 
 > **⚠ Licence check needed before launch.** Nearly all of these files look like **watermarked preview images from stock-photo sites**
 > (the carpenter, Buy Any Car and Good to Eat heroes clearly show tiled "Vecteezy" watermarks; the plumber photo has a faint watermark too).
@@ -52,6 +52,19 @@ Hero photos supplied for nine services (FixIt Now, Health & Wellness, Artisan & 
 > Waterproof Coating" (English and Chinese), a waterproofing product rather than the emulsion paint the listing describes;
 > `electrical-wiring-kit` shows an inverter-style generator / load / grid wiring panel rather than a room wiring kit; and
 > `power-drill-set` is only 225 x 225 px.
+> The Property Booking hero has no visible watermark (checked with local-contrast enhancement), but its source is unknown and
+> it shows a real, recognisable house: confirm the licence and the owner's permission, or replace it. The site shows it as an
+> *illustrative* image - do not present it as an available listing or a host's property.
+>
+> The six Property Booking listing photos are mixed: `toronto-condo` is an **iStock** preview (credit overlay and ID on the
+> photo), `accra-serviced-apartment` is an **Alamy** preview (tiled watermarks plus a black ID banner), and the other four
+> show no watermark (checked with local-contrast enhancement) but have an unknown source. `ottawa-townhouse` and
+> `calgary-apartment` show identifiable people - confirm the licences and consent, or replace them. Some do not match their
+> listing: `calgary-apartment` is a street scene on a walking and cycling path (it may be Atlanta's BeltLine rather than
+> Calgary's Beltline), `ottawa-townhouse` shows a person in front of apartment blocks rather than a townhouse,
+> `takoradi-studio` is an artist's studio that looks AI-generated, and `kumasi-guest-house` features a swimming pool the
+> listing does not offer. Never present any of them as the actual property or its host.
+>
 > Preview images are not licensed for commercial use. Buy/download the licensed originals (or use the client's own photos) and
 > replace them: put the new file in `_assets/photos/<slug>/` named `hero.jpg` (or the item id, e.g. `home-nursing.jpg`),
 > then run `npm run photos`. Only the file changes - the per-photo framing lives in `imageFocus` in `src/data/services.ts`.
@@ -68,7 +81,9 @@ Hero photos supplied for nine services (FixIt Now, Health & Wellness, Artisan & 
 > unknown. Four of the six show an identifiable person, so confirm the licence and consent, or replace them.
 >
 > Sizes: the Rent & Lease hero is only 239 x 192 px, the nurses hero 220 x 148 px and the `power-drill-set` listing photo
-> 225 x 225 px (all three are shown 1.5-2.5x larger than that, so they look soft - replace these first). The Professional Services
+> 225 x 225 px (all three are shown 1.5-2.5x larger than that, so they look soft - replace these first). The Property Booking
+> hero is a portrait photo of 480 x 640 px (about 1.2x enlarged in the desktop hero spot and cropped top and bottom), and the
+> Property Booking listing photos are 547-733 px wide. The Professional Services
 > hero is 525 x 350 px (about 1.3x enlarged in the desktop hero spot), the Buy Any Car and Good to Eat heroes are 678 x 452 px and
 > the Building Supplies hero is 800 x 533 px (sharp on standard screens). The other listing photos are 400-611 px (Health &
 > Wellness), 494-700 px (cars), 540-693 px (Rent & Lease), 468-738 px (Events), 440-738 px (Good to Eat), 547-678 px (Professional
@@ -94,6 +109,13 @@ Hero photos supplied for nine services (FixIt Now, Health & Wellness, Artisan & 
 | `artisan-carpenter/painting-plastering.webp` | `8.jpg` | Artisan & Carpenter: Painting & plastering | Unknown stock source (supplied by client); faint repeating watermark; identifiable person with a paint roller and tray | **Not confirmed - replace with licensed copy** |
 | `artisan-carpenter/welding-metal-gates.webp` | `7.jpg` | Artisan & Carpenter: Welding & metal gates | Unknown source (supplied by client); no obvious watermark; welder in goggles and hard hat (face partly covered); portrait photo only 365 x 547 px | **Not confirmed - replace with licensed copy** |
 | `buy-any-car/hero.webp` | `7.jpg` | Buy Any Car | Vecteezy preview (tiled watermarks across the whole photo; supplied by client) | **Not confirmed - replace with licensed copy** |
+| `property-booking/hero.webp` | chat attachment (original file name unknown) | Property Booking | Unknown source (supplied by client); no visible watermark; exterior of a real two-storey house; portrait photo only 480 x 640 px | **Not confirmed - confirm the licence and the owner's permission, or replace** |
+| `property-booking/accra-serviced-apartment.webp` | chat attachment, 5 of 6 | Property Booking: Serviced 2-bed apartment | Alamy preview (tiled watermarks + black banner; ID 3DA7F7P; supplied by client); twin bedroom | **Not confirmed - replace with licensed copy** |
+| `property-booking/kumasi-guest-house.webp` | chat attachment, 6 of 6 | Property Booking: Garden guest house | Unknown source (supplied by client); no visible watermark; house, garden and swimming pool; 547 x 365 px | **Not confirmed - replace with licensed copy** |
+| `property-booking/takoradi-studio.webp` | chat attachment, 4 of 6 | Property Booking: Coastal studio | Unknown source (supplied by client); no visible watermark; looks AI-generated; artist's studio with a sea view | **Not confirmed - replace with licensed copy** |
+| `property-booking/toronto-condo.webp` | chat attachment, 3 of 6 | Property Booking: Downtown condo | iStock preview (watermarked; credit shown: Arpad Benedek; ID 635902374; supplied by client) | **Not confirmed - replace with licensed copy** |
+| `property-booking/ottawa-townhouse.webp` | chat attachment, 2 of 6 | Property Booking: Townhouse stay | Unknown source (supplied by client); no visible watermark; identifiable person in front of apartment blocks; 547 x 365 px | **Not confirmed - confirm the licence and the person's consent, or replace** |
+| `property-booking/calgary-apartment.webp` | chat attachment, 1 of 6 | Property Booking: Beltline apartment | Unknown source (supplied by client); no visible watermark; street scene with identifiable people, location unconfirmed; 597 x 335 px | **Not confirmed - replace with licensed copy** |
 | `rent-and-lease/hero.webp` | `14.jpg` | Rent & Lease | Unknown source (supplied by client); no watermark; only 239 x 192 px | **Not confirmed - replace with licensed copy** |
 | `events/hero.webp` | `21.webp` | Event Decor & Event Planning | Unknown source (supplied by client); no watermark; professional event photo of an identifiable person | **Not confirmed - confirm the licence and the person's consent, or replace** |
 | `good-to-eat/hero.webp` | `28.jpg` | Good to Eat | Vecteezy preview (tiled watermarks across the whole photo; supplied by client) | **Not confirmed - replace with licensed copy** |
@@ -155,6 +177,9 @@ The six Buy Any Car listing photos were supplied as `8.jpg` - `13.jpg`; the unmo
 The Rent & Lease hero was supplied as `14.jpg`; the unmodified file is `_assets/photos/rent-and-lease/hero.jpg`.
 The six Rent & Lease listing photos were supplied as `15.jpg` - `20.jpg`; the unmodified files sit in
 `_assets/photos/rent-and-lease/` under their listing ids (see the "Supplied as" column).
+The Property Booking hero was supplied as a chat attachment; the file as received is `_assets/photos/property-booking/hero.jpg`.
+The six Property Booking listing photos were supplied as chat attachments; the files as received sit in
+`_assets/photos/property-booking/` under their listing ids ("Supplied as" gives their order in that message).
 The Events hero was supplied as `21.webp` at 1732 x 1155 px (`npm run photos` shrinks anything wider than 1200 px to keep pages
 fast); the unmodified file is `_assets/photos/events/hero.webp`.
 The six Events listing photos were supplied as `22.jpg` - `27.jpg`; the unmodified files sit in `_assets/photos/events/`

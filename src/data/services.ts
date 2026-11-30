@@ -406,6 +406,7 @@ export const services: Service[] = [
     summary: 'Short-stay apartments, guest houses and serviced homes across both countries.',
     accent: 'blue',
     icon: 'building',
+    imageFocus: '50% 26%', // tall photo: keeps the roof (with a little sky) down to the doors in the wide crops
     intro: [
       'Need somewhere to stay for a night, a week or a month? R&B connects you with hosts of short-stay and serviced properties in Accra, Kumasi, Takoradi, Toronto, Ottawa and Calgary.',
       'Tell us your dates, guests and area. We introduce you to a host and you confirm availability, the nightly rate and house rules directly.',
@@ -428,6 +429,7 @@ export const services: Service[] = [
         tag: 'Apartment',
         offers: { ghana: gh(750, 'Accra - Airport Residential', 'per night') },
         details: ['2 beds', '2 baths', 'Sleeps 4'],
+        imageFocus: '30% 50%', // both beds + the lamp stay in the square phone thumbnail
       },
       {
         id: 'kumasi-guest-house',
@@ -444,6 +446,7 @@ export const services: Service[] = [
         tag: 'Studio',
         offers: { ghana: gh(380, 'Takoradi - Anaji', 'per night') },
         details: ['1 bed', '1 bath', 'Sleeps 2'],
+        imageFocus: '55% 50%', // the sea window with both easels in the 4:3 card
       },
       {
         id: 'toronto-condo',
@@ -468,6 +471,7 @@ export const services: Service[] = [
         tag: 'Apartment',
         offers: { canada: ca(155, 'Calgary - Beltline', 'per night') },
         details: ['2 beds', '1 bath', 'Sleeps 4'],
+        imageFocus: '75% 50%', // the apartment blocks at the right + the people on the path
       },
     ],
   },
@@ -792,7 +796,7 @@ export const services: Service[] = [
     summary: 'R&B Runner, R&B Go and R&B Parcel Express - moving people and packages.',
     accent: 'orange',
     icon: 'taxi',
-    featuredApp: 'driver',
+    featuredApp: 'runner',
     banner: {
       src: '/brand/runner-banner.webp',
       alt: 'Runner: book rides, deliver orders, move anything. A white car, the Runner app on a phone and a delivery rider on a scooter, above the words Ride Booking, Food Delivery and Parcel Delivery.',
@@ -801,7 +805,7 @@ export const services: Service[] = [
     },
     intro: [
       'Need to get somewhere - or get something delivered? Rides & Parcels brings together three R&B services: R&B Runner for classic taxi rides, R&B Go for everyday trips and R&B Parcel Express for home parcel pick-up and delivery.',
-      'Request a ride or parcel and we connect you with a nearby driver from the R&B Driver app network. You agree the fare directly with the driver.',
+      'Request a ride or parcel and we connect you with a nearby driver from the R&B Runner app network. You agree the fare directly with the driver.',
     ],
     steps: [
       { title: 'Tell us where', text: 'Choose a ride or a parcel, then add your pick-up and drop-off.' },
