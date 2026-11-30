@@ -95,7 +95,7 @@ Drop files in `_assets/photos/property-booking/`.  Search ideas: modern apartmen
 | ✅ | `ottawa-townhouse.jpg` | Townhouse stay |
 | ✅ | `calgary-apartment.jpg` | Beltline apartment |
 
-## FixIt Now: Book a Repair Pro (`fixit-now`)
+## Fix it Now: Book a Repair Pro (`fixit-now`)
 
 Drop files in `_assets/photos/fixit-now/`.  Search ideas: Black plumber, electrician repairing, phone repair technician, mobile mechanic
 

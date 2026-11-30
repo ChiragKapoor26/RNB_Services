@@ -479,14 +479,14 @@ export const services: Service[] = [
   // ---------------------------------------------------------------- 7
   {
     slug: 'fixit-now',
-    title: 'FixIt Now: Book a Repair Pro',
-    shortTitle: 'FixIt Now',
+    title: 'Fix it Now: Book a Repair Pro',
+    shortTitle: 'Fix it Now',
     summary: 'Plumbers, electricians, mechanics and device repairers, booked in minutes.',
     accent: 'orange',
     icon: 'wrench',
     imageFocus: '68% 40%',
     intro: [
-      'A leaking pipe, a dead fridge or a phone that will not charge - FixIt Now gets a repair pro on the way. R&B connects you with vetted independent repairers near you in Ghana and Canada.',
+      'A leaking pipe, a dead fridge or a phone that will not charge - Fix it Now gets a repair pro on the way. R&B connects you with vetted independent repairers near you in Ghana and Canada.',
       'Describe the problem and your location, and we introduce you to a pro who can help. You agree the call-out and repair cost directly.',
     ],
     steps: [
