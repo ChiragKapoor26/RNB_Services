@@ -23,7 +23,7 @@ export const about = {
       heading: 'Who we are',
       paragraphs: [
         'R&B Services is an all-in-one app and marketplace for Afienya, Ghana and Edmonton, Canada. We connect everyday people with trusted local providers - suppliers, professionals, repairers, chefs, sellers and drivers.',
-        'We are a connector. The providers on our platform are independent, and they set their own prices. R&B introduces you to them and charges a small, transparent connection fee.',
+        'We are a connector. The providers on our platform are independent, and they set their own prices. R&B introduces you to them with no booking fee. We earn a commission from sellers and drivers, and a connection fee from other service providers.',
       ],
     },
     {
@@ -98,7 +98,7 @@ export const privacy: LegalDoc = {
 export const terms: LegalDoc = {
   title: 'Terms of use',
   description: 'The terms that apply when you use the R&B Services Online website.',
-  updated: 'Draft - last updated 17 November 2026',
+  updated: 'Draft - last updated 30 November 2026',
   reviewNotice: REVIEW_NOTICE,
   sections: [
     {
@@ -110,13 +110,13 @@ export const terms: LegalDoc = {
     {
       heading: 'What R&B does',
       paragraphs: [
-        'R&B is a connector and marketplace. We introduce you to independent local providers and charge a small connection fee. We are not the provider of the goods or services, and we are not a party to the agreement between you and the provider.',
+        'R&B is a connector and marketplace. We introduce you to independent local providers. We are not the provider of the goods or services, and we are not a party to the agreement between you and the provider.',
       ],
     },
     {
       heading: 'Fees',
       paragraphs: [
-        'A small connection fee applies when you book through R&B and will be shown to you before you confirm. The provider’s own price is agreed directly with you. This website does not take payments.',
+        'Customers pay R&B no fee to book through the platform. R&B charges a commission to sellers who sell their products on the platform and to drivers. Other service providers, such as repair workers and artisans, pay a connection fee to sell their services on the platform. The provider’s own price is agreed directly with you. This website does not take payments.',
       ],
     },
     {

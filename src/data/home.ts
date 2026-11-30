@@ -11,7 +11,7 @@ export const home = {
       { text: 'in one App', emphasis: false },
     ],
     subtitle:
-      'Supplies, professionals, repairs, food, cars, rentals and rides - from trusted local providers, for one small, transparent connection fee.',
+      'Supplies, professionals, repairs, food, cars, rentals and rides - from trusted local providers, with no booking fee.',
     primaryCta: 'Explore services',
     secondaryCta: 'Chat with RNB Bot',
     scrollHint: 'Scroll to explore',
@@ -32,7 +32,7 @@ export const home = {
       },
       {
         title: 'Agree & get it done',
-        text: "You agree the details and price directly with the provider, and pay a small, transparent connection fee. That's it.",
+        text: "You agree the details and price directly with the provider, and R&B charges you no booking fee. That's it.",
       },
     ],
   },
@@ -101,9 +101,9 @@ export const home = {
       },
       {
         icon: 'coins',
-        title: 'One small, clear fee',
-        text: 'A small connection fee is shown before you confirm. No hidden charges, no surprises.',
-        // the "How our fee works" box covers this right below it - skipped on phones to keep the page short
+        title: 'No booking fee',
+        text: 'You pay R&B nothing to book. We earn from sellers, drivers and service providers instead.',
+        // the "How R&B earns" box covers this right below it - skipped on phones to keep the page short
         desktopOnly: true,
       },
       {
@@ -118,11 +118,12 @@ export const home = {
       },
     ] as { icon: 'handshake' | 'coins' | 'shield' | 'map-pin'; title: string; text: string; desktopOnly?: boolean }[],
     feeBox: {
-      title: 'How our fee works',
+      title: 'How R&B earns',
       lines: [
-        "You pay a small connection fee when you book.",
+        'You pay no booking fee.',
+        'Sellers and drivers pay R&B a commission.',
+        'Other service providers, such as repair workers and artisans, pay a connection fee.',
         "The provider's own price is agreed directly with you.",
-        'You always see our fee before you confirm.',
       ],
     },
   },

@@ -7,7 +7,7 @@ export const faqs: FaqItem[] = [
   },
   {
     q: 'How much does R&B charge?',
-    a: "R&B is a connector, not the provider. You pay a small, transparent connection fee when you book. The provider's own price is agreed directly between you and the provider, and you always see our fee before you confirm.",
+    a: "Booking through R&B is free - customers pay us no fee. Sellers and drivers pay R&B a commission, and other service providers, such as repair workers and artisans, pay a connection fee to sell their services on the platform. The provider's own price is agreed directly between you and the provider.",
   },
   {
     q: 'Do I need to create an account?',
@@ -27,7 +27,7 @@ export const faqs: FaqItem[] = [
   },
   {
     q: 'Is R&B responsible for the work or goods provided?',
-    a: 'Providers are independent businesses and individuals. R&B introduces you to them and charges a connection fee, but the service, goods and warranty are provided by the provider. We encourage you to check credentials, inspect goods and agree details in writing.',
+    a: 'Providers are independent businesses and individuals. R&B introduces you to them, but the service, goods and warranty are provided by the provider. We encourage you to check credentials, inspect goods and agree details in writing.',
   },
   {
     q: 'When are the R&B apps available?',

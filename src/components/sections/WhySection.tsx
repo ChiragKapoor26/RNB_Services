@@ -80,7 +80,7 @@ export function WhySection() {
             ))}
           </ul>
 
-          {/* How the fee works */}
+          {/* How R&B earns */}
           <div className="flex flex-col justify-between rounded-[24px] bg-gradient-to-br from-royal to-royal-deep p-5 shadow-[0_40px_80px_-30px_rgba(47,95,224,0.6)] md:rounded-[32px] md:p-10 lg:col-span-2">
             <div>
               <h3 className="font-display text-2xl font-semibold text-white md:text-4xl">{w.feeBox.title}</h3>

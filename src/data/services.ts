@@ -16,7 +16,7 @@ const gh = (price: number, city: string, unit?: string): Offer => ({ price, city
 const ca = (price: number, city: string, unit?: string): Offer => ({ price, city, unit })
 
 const STANDARD_FEE =
-  "You pay a small connection fee when you book; the provider's own price is agreed directly."
+  "R&B charges you nothing to book. The provider's own price is agreed directly."
 
 export const services: Service[] = [
   // ---------------------------------------------------------------- 1
@@ -35,7 +35,7 @@ export const services: Service[] = [
     steps: [
       { title: 'Tell us what you need', text: 'Choose an item or describe your materials list and delivery location.' },
       { title: 'Get connected', text: 'We introduce you to a nearby supplier who has your items.' },
-      { title: 'Agree & receive', text: 'Confirm price and delivery with the supplier, and pay our small connection fee.' },
+      { title: 'Agree & receive', text: 'Confirm price and delivery with the supplier - with no booking fee.' },
     ],
     feeNote: STANDARD_FEE,
     items: [
@@ -106,7 +106,7 @@ export const services: Service[] = [
     steps: [
       { title: 'Describe your need', text: 'Pick a service and tell us a little about your situation and timeline.' },
       { title: 'Meet your professional', text: 'We connect you with a suitable provider for an initial conversation.' },
-      { title: 'Agree scope & fee', text: 'Confirm what is included with the provider, and pay our small connection fee.' },
+      { title: 'Agree scope & price', text: 'Confirm what is included with the provider - with no booking fee.' },
     ],
     feeNote: STANDARD_FEE,
     notice: {
@@ -184,7 +184,7 @@ export const services: Service[] = [
     steps: [
       { title: 'Choose a service', text: 'Pick the care you are looking for and your preferred time and place.' },
       { title: 'Get introduced', text: 'We connect you with an independent, registered practitioner near you.' },
-      { title: 'Confirm your appointment', text: 'Agree the visit and fee with the practitioner, and pay our small connection fee.' },
+      { title: 'Confirm your appointment', text: 'Agree the visit and price with the practitioner - with no booking fee.' },
     ],
     feeNote: STANDARD_FEE,
     notice: {
@@ -265,7 +265,7 @@ export const services: Service[] = [
     steps: [
       { title: 'Share your project', text: 'Tell us what you want built or fitted, with sizes or photos if you have them.' },
       { title: 'Meet your artisan', text: 'We connect you with a skilled local craftsperson for a quote.' },
-      { title: 'Agree & build', text: 'Confirm design, timeline and price with the artisan, and pay our small connection fee.' },
+      { title: 'Agree & build', text: 'Confirm design, timeline and price with the artisan - with no booking fee.' },
     ],
     feeNote: STANDARD_FEE,
     items: [
@@ -342,7 +342,7 @@ export const services: Service[] = [
     steps: [
       { title: 'Share your event', text: 'Tell us the date, venue, guest count and the feel you want.' },
       { title: 'Meet your team', text: 'We connect you with planners, decorators and vendors who fit your budget.' },
-      { title: 'Agree & celebrate', text: 'Confirm packages with each provider, and pay our small connection fee.' },
+      { title: 'Agree & celebrate', text: 'Confirm packages with each provider - with no booking fee.' },
     ],
     feeNote: STANDARD_FEE,
     items: [
@@ -415,7 +415,7 @@ export const services: Service[] = [
     steps: [
       { title: 'Tell us your dates', text: 'Share your city, dates and number of guests.' },
       { title: 'Meet your host', text: 'We connect you with a host whose property fits.' },
-      { title: 'Confirm your stay', text: 'Agree the rate and house rules with the host, and pay our small connection fee.' },
+      { title: 'Confirm your stay', text: 'Agree the rate and house rules with the host - with no booking fee.' },
     ],
     feeNote: STANDARD_FEE,
     notice: {
@@ -493,7 +493,7 @@ export const services: Service[] = [
     steps: [
       { title: 'Describe the problem', text: 'Pick the type of repair, add a few details and your address.' },
       { title: 'Meet your pro', text: 'We connect you with a nearby repairer who is available soon.' },
-      { title: 'Agree & get fixed', text: 'Confirm the call-out and price with the pro, and pay our small connection fee.' },
+      { title: 'Agree & get fixed', text: 'Confirm the call-out and price with the pro - with no booking fee.' },
     ],
     feeNote: STANDARD_FEE,
     items: [
@@ -570,7 +570,7 @@ export const services: Service[] = [
     steps: [
       { title: 'Pick a dish', text: 'Choose what you are hungry for and tell us your area.' },
       { title: 'Meet the kitchen', text: 'We connect you with a restaurant or home-chef nearby.' },
-      { title: 'Order & enjoy', text: 'Confirm price and delivery with the vendor, and pay our small connection fee.' },
+      { title: 'Order & enjoy', text: 'Confirm price and delivery with the vendor - with no booking fee.' },
     ],
     feeNote: STANDARD_FEE,
     notice: {
@@ -645,7 +645,7 @@ export const services: Service[] = [
     steps: [
       { title: 'Share your budget', text: 'Tell us the type of car, your budget and your city.' },
       { title: 'Meet the seller', text: 'We connect you with sellers who have matching vehicles.' },
-      { title: 'Inspect & agree', text: 'View the car, agree the price with the seller, and pay our small connection fee.' },
+      { title: 'Inspect & agree', text: 'View the car and agree the price with the seller - with no booking fee.' },
     ],
     feeNote: STANDARD_FEE,
     notice: {
@@ -726,7 +726,7 @@ export const services: Service[] = [
     steps: [
       { title: 'Describe your space', text: 'Tell us the type of space, budget, area and when you need it.' },
       { title: 'Meet the landlord', text: 'We connect you with landlords or agents with matching places.' },
-      { title: 'View & agree', text: 'Visit, agree the lease terms with the landlord, and pay our small connection fee.' },
+      { title: 'View & agree', text: 'Visit and agree the lease terms with the landlord - with no booking fee.' },
     ],
     feeNote: STANDARD_FEE,
     notice: {
@@ -794,7 +794,7 @@ export const services: Service[] = [
     slug: 'rides-and-parcels',
     title: 'Rides & Parcels',
     shortTitle: 'Rides & Parcels',
-    summary: 'R&B Runner, R&B Go and R&B Parcel Express - moving people and packages.',
+    summary: 'R&B Runner, R&B Ride and R&B Parcel Express - moving people and packages.',
     accent: 'orange',
     icon: 'taxi',
     featuredApp: 'runner',
@@ -805,13 +805,13 @@ export const services: Service[] = [
       height: 500,
     },
     intro: [
-      'Need to get somewhere - or get something delivered? Rides & Parcels brings together three R&B services: R&B Runner for classic taxi rides, R&B Go for everyday trips and R&B Parcel Express for home parcel pick-up and delivery.',
+      'Need to get somewhere - or get something delivered? Rides & Parcels brings together three R&B services: R&B Runner for classic taxi rides, R&B Ride for everyday trips and R&B Parcel Express for home parcel pick-up and delivery.',
       'Request a ride or parcel and we connect you with a nearby driver from the R&B Runner app network. You agree the fare directly with the driver.',
     ],
     steps: [
       { title: 'Tell us where', text: 'Choose a ride or a parcel, then add your pick-up and drop-off.' },
       { title: 'Meet your driver', text: 'We connect you with a nearby R&B driver or courier.' },
-      { title: 'Agree & go', text: 'Confirm the fare with the driver, and pay our small connection fee.' },
+      { title: 'Agree & go', text: 'Confirm the fare with the driver - with no booking fee.' },
     ],
     feeNote: STANDARD_FEE,
     subServices: [
@@ -821,7 +821,7 @@ export const services: Service[] = [
         icon: 'taxi',
       },
       {
-        name: 'R&B Go',
+        name: 'R&B Ride',
         description: 'Everyday rides around town - to work, the market, school or a night out.',
         icon: 'car',
       },
@@ -844,7 +844,7 @@ export const services: Service[] = [
         id: 'city-ride',
         title: 'City ride',
         description: 'Quick, everyday rides across town, whenever you need to be somewhere.',
-        tag: 'R&B Go',
+        tag: 'R&B Ride',
         offers: { ghana: gh(35, 'Afienya', 'per ride'), canada: ca(13, 'Edmonton', 'per ride') },
         details: ['On-demand', 'Short & medium trips'],
       },
@@ -868,7 +868,7 @@ export const services: Service[] = [
         id: 'scheduled-pickup',
         title: 'Scheduled pick-up',
         description: 'Book a ride or parcel collection for a set time - great for early starts.',
-        tag: 'R&B Go',
+        tag: 'R&B Ride',
         offers: { ghana: gh(60, 'Afienya', 'per pick-up'), canada: ca(22, 'Edmonton', 'per pick-up') },
         details: ['Book ahead', 'Recurring options'],
       },

@@ -4,9 +4,10 @@
 Marketing + enquiry website for R&B Services, a local "all-in-one" services
 marketplace in **Ghana and Canada**.
 R&B connects users with local providers (supplies, professionals, repairs,
-food, cars, rentals, rides...) and
-charges a **small, transparent connection fee**. We are a
-connector/marketplace, not the provider itself.
+food, cars, rentals, rides...).
+Customers pay **no booking fee**. **Sellers and drivers pay a commission**; other
+service providers (repair workers, artisans, etc.) pay a **connection fee** to
+sell their services. We are a connector/marketplace, not the provider itself.
 There is NO login, NO accounts, NO payments. Visitors browse, then send an
 enquiry by email or chat with RNB Bot.
 

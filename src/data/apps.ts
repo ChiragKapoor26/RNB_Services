@@ -35,14 +35,14 @@ export const apps: AppInfo[] = [
       android: 'https://play.google.com/store/apps/details?id=com.rnbservicesseller.sellerapp&hl=en_IN',
     },
     screenTitle: 'Your shop, near everyone',
-    screenLines: ['New enquiries', 'My listings', 'Opening hours', 'Connection fees'],
+    screenLines: ['New enquiries', 'My listings', 'Opening hours', 'Commission'],
   },
   {
     id: 'runner',
     name: 'R&B Runner',
     audience: 'For taxi drivers and parcel couriers',
     description:
-      'Accept ride and parcel requests from your area, see the route up front, and drive when it suits you with the R&B Runner, R&B Go and R&B Parcel Express network.',
+      'Accept ride and parcel requests from your area, see the route up front, and drive when it suits you with the R&B Runner, R&B Ride and R&B Parcel Express network.',
     logo: '/brand/rnb-runner.webp',
     logoSmall: '/brand/rnb-runner-sm.webp',
     accent: 'orange',
