@@ -15,6 +15,7 @@ export type IconName =
   | 'wrench'
   | 'utensils'
   | 'car'
+  | 'motorbike'
   | 'key'
   | 'taxi'
   | 'basket'

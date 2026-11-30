@@ -823,7 +823,7 @@ export const services: Service[] = [
       {
         name: 'R&B Ride',
         description: 'Everyday rides around town - to work, the market, school or a night out.',
-        icon: 'car',
+        icon: 'motorbike',
       },
       {
         name: 'R&B Parcel Express',
