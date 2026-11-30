@@ -11,16 +11,16 @@ const root = path.resolve(import.meta.dirname, '..')
 const m = manifest as unknown as Record<string, { hero?: string; items?: Record<string, string> }>
 
 const searchHints: Record<string, string> = {
-  'building-supplies': 'African carpenter, hardware store Accra, construction site Ghana, builders Toronto',
-  'professional-services': 'Black accountant at desk, African businesswoman consultation, Toronto office meeting',
+  'building-supplies': 'African carpenter, hardware store Ghana, construction site Ghana, builders Canada',
+  'professional-services': 'Black accountant at desk, African businesswoman consultation, office meeting Canada',
   'health-wellness': 'Black woman doctor, physiotherapist with patient, telehealth consultation',
   'artisan-carpenter': 'African carpenter workshop, tiler at work, welder making gate, Black craftsman',
   events: 'African wedding decor, traditional wedding Ghana, balloon arch, DJ and MC',
-  'property-booking': 'modern apartment interior, Accra skyline apartment, Toronto condo, townhouse exterior',
+  'property-booking': 'modern apartment interior, apartment in Ghana, Edmonton condo, townhouse exterior',
   'fixit-now': 'Black plumber, electrician repairing, phone repair technician, mobile mechanic',
   'good-to-eat': 'jollof rice, waakye, banku and tilapia, kelewele, poutine, suya skewers, Black chef cooking',
   'buy-any-car': 'Toyota Corolla, Honda Civic, Hyundai Elantra, Toyota RAV4, Nissan Rogue, Ford Ranger',
-  'rent-and-lease': 'apartment block Accra, townhouse Kumasi, shop front, small office, co-living room, warehouse',
+  'rent-and-lease': 'apartment block Ghana, townhouse Ghana, shop front, small office, co-living room, warehouse',
   'rides-and-parcels': 'Black taxi driver, airport pickup, parcel delivery rider, courier',
 }
 

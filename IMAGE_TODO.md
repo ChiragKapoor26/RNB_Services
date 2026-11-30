@@ -13,7 +13,7 @@ Until photos are supplied, the site shows clean branded placeholders. **7 of 77*
 
 ## Building Supplies & Home Hardware (`building-supplies`)
 
-Drop files in `_assets/photos/building-supplies/`.  Search ideas: African carpenter, hardware store Accra, construction site Ghana, builders Toronto
+Drop files in `_assets/photos/building-supplies/`.  Search ideas: African carpenter, hardware store Ghana, construction site Ghana, builders Canada
 
 | Done | File name | For |
 |---|---|---|
@@ -27,7 +27,7 @@ Drop files in `_assets/photos/building-supplies/`.  Search ideas: African carpen
 
 ## Professional Services (`professional-services`)
 
-Drop files in `_assets/photos/professional-services/`.  Search ideas: Black accountant at desk, African businesswoman consultation, Toronto office meeting
+Drop files in `_assets/photos/professional-services/`.  Search ideas: Black accountant at desk, African businesswoman consultation, office meeting Canada
 
 | Done | File name | For |
 |---|---|---|
@@ -83,17 +83,17 @@ Drop files in `_assets/photos/events/`.  Search ideas: African wedding decor, tr
 
 ## Property Booking (`property-booking`)
 
-Drop files in `_assets/photos/property-booking/`.  Search ideas: modern apartment interior, Accra skyline apartment, Toronto condo, townhouse exterior
+Drop files in `_assets/photos/property-booking/`.  Search ideas: modern apartment interior, apartment in Ghana, Edmonton condo, townhouse exterior
 
 | Done | File name | For |
 |---|---|---|
 | ✅ | `hero.jpg` | Hero image for the service page / home grid |
-| ✅ | `accra-serviced-apartment.jpg` | Serviced 2-bed apartment |
-| ✅ | `kumasi-guest-house.jpg` | Garden guest house |
-| ✅ | `takoradi-studio.jpg` | Coastal studio |
-| ✅ | `toronto-condo.jpg` | Downtown condo |
-| ✅ | `ottawa-townhouse.jpg` | Townhouse stay |
-| ✅ | `calgary-apartment.jpg` | Beltline apartment |
+| ✅ | `afienya-serviced-apartment.jpg` | Serviced 2-bed apartment |
+| ✅ | `afienya-guest-house.jpg` | Garden guest house |
+| ✅ | `afienya-studio.jpg` | Compact studio |
+| ✅ | `edmonton-condo.jpg` | Downtown condo |
+| ✅ | `edmonton-townhouse.jpg` | Townhouse stay |
+| ✅ | `edmonton-apartment.jpg` | Furnished apartment |
 
 ## Fix it Now: Book a Repair Pro (`fixit-now`)
 
@@ -139,17 +139,17 @@ Drop files in `_assets/photos/buy-any-car/`.  Search ideas: Toyota Corolla, Hond
 
 ## Rent & Lease (`rent-and-lease`)
 
-Drop files in `_assets/photos/rent-and-lease/`.  Search ideas: apartment block Accra, townhouse Kumasi, shop front, small office, co-living room, warehouse
+Drop files in `_assets/photos/rent-and-lease/`.  Search ideas: apartment block Ghana, townhouse Ghana, shop front, small office, co-living room, warehouse
 
 | Done | File name | For |
 |---|---|---|
 | ✅ | `hero.jpg` | Hero image for the service page / home grid |
-| ✅ | `accra-apartment-lease.jpg` | Two-bedroom apartment |
-| ✅ | `kumasi-townhouse-lease.jpg` | Family townhouse |
-| ✅ | `accra-shop-space.jpg` | Street-front shop space |
-| ✅ | `toronto-office.jpg` | Private small office |
-| ✅ | `ottawa-co-living-room.jpg` | Co-living room |
-| ✅ | `calgary-warehouse.jpg` | Light-industrial warehouse |
+| ✅ | `afienya-apartment-lease.jpg` | Two-bedroom apartment |
+| ✅ | `afienya-townhouse-lease.jpg` | Family townhouse |
+| ✅ | `afienya-shop-space.jpg` | Street-front shop space |
+| ✅ | `edmonton-office.jpg` | Private small office |
+| ✅ | `edmonton-co-living-room.jpg` | Co-living room |
+| ✅ | `edmonton-warehouse.jpg` | Light-industrial warehouse |
 
 ## Rides & Parcels (`rides-and-parcels`)
 

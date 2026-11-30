@@ -104,7 +104,9 @@ export interface OfficeLocation {
   hours: string
   lat: number
   lng: number
-  /** True until the client supplies the real details */
+  /** Google Maps share link for the office; without it, map links are built from the coordinates / city */
+  mapUrl?: string
+  /** True until the client supplies the real address */
   isPlaceholder: boolean
 }
 

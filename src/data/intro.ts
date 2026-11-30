@@ -1,7 +1,7 @@
 /**
  * Brand intro: the ~3 second animated splash shown when the site first loads on Home.
  *
- * The words on screen are derived from company.ts (name, tagline, countries). The choreography
+ * The words on screen are derived from company.ts (name, tagline, cities). The choreography
  * (timings, easing) lives in src/styles/index.css under ".intro-*"; the logic is in
  * src/components/layout/IntroSplash.tsx.
  */

@@ -172,7 +172,7 @@ Static-only hosts can't run Express. If you'd rather avoid a server, the two end
 
 ## 6. What the client still needs to supply
 
-- [ ] Real **addresses, phone numbers, opening hours** for the Ghana and Canada offices -> `src/data/locations.ts` (then set `isPlaceholder: false`)
+- [ ] **Phone numbers and opening hours** for the Ghana and Canada offices -> `src/data/locations.ts`
 - [ ] Public **email, WhatsApp number, social links** -> `src/data/company.ts`
 - [ ] **App Store / Google Play links** for the User, Seller and Runner apps -> `src/data/apps.ts`
 - [ ] **Real photos** (see IMAGE_TODO.md) and their credits

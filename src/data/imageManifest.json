@@ -56,12 +56,12 @@
   },
   "property-booking": {
     "items": {
-      "accra-serviced-apartment": "accra-serviced-apartment.webp",
-      "calgary-apartment": "calgary-apartment.webp",
-      "kumasi-guest-house": "kumasi-guest-house.webp",
-      "ottawa-townhouse": "ottawa-townhouse.webp",
-      "takoradi-studio": "takoradi-studio.webp",
-      "toronto-condo": "toronto-condo.webp"
+      "afienya-guest-house": "afienya-guest-house.webp",
+      "afienya-serviced-apartment": "afienya-serviced-apartment.webp",
+      "afienya-studio": "afienya-studio.webp",
+      "edmonton-apartment": "edmonton-apartment.webp",
+      "edmonton-condo": "edmonton-condo.webp",
+      "edmonton-townhouse": "edmonton-townhouse.webp"
     },
     "hero": "hero.webp"
   },
@@ -100,12 +100,12 @@
   },
   "rent-and-lease": {
     "items": {
-      "accra-apartment-lease": "accra-apartment-lease.webp",
-      "accra-shop-space": "accra-shop-space.webp",
-      "calgary-warehouse": "calgary-warehouse.webp",
-      "kumasi-townhouse-lease": "kumasi-townhouse-lease.webp",
-      "ottawa-co-living-room": "ottawa-co-living-room.webp",
-      "toronto-office": "toronto-office.webp"
+      "afienya-apartment-lease": "afienya-apartment-lease.webp",
+      "afienya-shop-space": "afienya-shop-space.webp",
+      "afienya-townhouse-lease": "afienya-townhouse-lease.webp",
+      "edmonton-co-living-room": "edmonton-co-living-room.webp",
+      "edmonton-office": "edmonton-office.webp",
+      "edmonton-warehouse": "edmonton-warehouse.webp"
     },
     "hero": "hero.webp"
   }

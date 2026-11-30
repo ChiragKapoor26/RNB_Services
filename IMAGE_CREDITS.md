@@ -22,8 +22,8 @@ Hero photos supplied for ten services (Property Booking, Fix it Now, Health & We
 > The six Health & Wellness listing photos are previews as well: `home-nursing` and `gp-telehealth` carry visible **Getty Images**
 > watermarks, `massage-therapy` shows a **Shutterstock** caption strip, and `physiotherapy` has faint repeating marks.
 > The six Buy Any Car listing photos have no watermark, but they look like web-search images (press, dealer and car-review photos)
-> of unknown origin, so their licence is unconfirmed too. The Rent & Lease photos are mixed: `accra-shop-space` carries a
-> visible **Getty Images** watermark, `accra-apartment-lease` has a faint repeating logo mark, and the hero plus the other four
+> of unknown origin, so their licence is unconfirmed too. The Rent & Lease photos are mixed: `afienya-shop-space` carries a
+> visible **Getty Images** watermark, `afienya-apartment-lease` has a faint repeating logo mark, and the hero plus the other four
 > have no watermark but an unknown source.
 > The Events hero has no watermark and is high-resolution, but its source is unknown and it shows an identifiable person (an event
 > stylist at work): confirm the licence, and that she and the photographer agreed to its use, or replace it.
@@ -47,7 +47,7 @@ Hero photos supplied for ten services (Property Booking, Fix it Now, Health & We
 > confirm the licence and that he agreed to its use, or replace it. It is also the first card of the desktop spotlight carousel.
 > The six Building Supplies listing photos have no watermark (checked with local-contrast enhancement) but an unknown source; they
 > look like online-shop / supplier product photos. Four things to know: `cement-50kg` shows a real brand (Empire Cement, "GS
-> 1118-1:2024", "Made in Ghana") next to a sample price, and it also appears beside the Toronto / CA$ price when the Canada toggle is
+> 1118-1:2024", "Made in Ghana") next to a sample price, and it also appears beside the Edmonton / CA$ price when the Canada toggle is
 > on - confirm the brand owner is happy to appear, or use an unbranded bag; `paint-20l` shows buckets labelled "Polyurethane
 > Waterproof Coating" (English and Chinese), a waterproofing product rather than the emulsion paint the listing describes;
 > `electrical-wiring-kit` shows an inverter-style generator / load / grid wiring panel rather than a room wiring kit; and
@@ -56,13 +56,13 @@ Hero photos supplied for ten services (Property Booking, Fix it Now, Health & We
 > it shows a real, recognisable house: confirm the licence and the owner's permission, or replace it. The site shows it as an
 > *illustrative* image - do not present it as an available listing or a host's property.
 >
-> The six Property Booking listing photos are mixed: `toronto-condo` is an **iStock** preview (credit overlay and ID on the
-> photo), `accra-serviced-apartment` is an **Alamy** preview (tiled watermarks plus a black ID banner), and the other four
-> show no watermark (checked with local-contrast enhancement) but have an unknown source. `ottawa-townhouse` and
-> `calgary-apartment` show identifiable people - confirm the licences and consent, or replace them. Some do not match their
-> listing: `calgary-apartment` is a street scene on a walking and cycling path (it may be Atlanta's BeltLine rather than
-> Calgary's Beltline), `ottawa-townhouse` shows a person in front of apartment blocks rather than a townhouse,
-> `takoradi-studio` is an artist's studio that looks AI-generated, and `kumasi-guest-house` features a swimming pool the
+> The six Property Booking listing photos are mixed: `edmonton-condo` is an **iStock** preview (credit overlay and ID on the
+> photo), `afienya-serviced-apartment` is an **Alamy** preview (tiled watermarks plus a black ID banner), and the other four
+> show no watermark (checked with local-contrast enhancement) but have an unknown source. `edmonton-townhouse` and
+> `edmonton-apartment` show identifiable people - confirm the licences and consent, or replace them. Some do not match their
+> listing: `edmonton-apartment` is a street scene on a walking and cycling path (it may be Atlanta's BeltLine rather than
+> a Canadian scene; the listing is an Edmonton apartment), `edmonton-townhouse` shows a person in front of apartment blocks rather than a townhouse,
+> `afienya-studio` is an artist's studio that looks AI-generated, and `afienya-guest-house` features a swimming pool the
 > listing does not offer. Never present any of them as the actual property or its host.
 >
 > Preview images are not licensed for commercial use. Buy/download the licensed originals (or use the client's own photos) and
@@ -110,12 +110,12 @@ Hero photos supplied for ten services (Property Booking, Fix it Now, Health & We
 | `artisan-carpenter/welding-metal-gates.webp` | `7.jpg` | Artisan & Carpenter: Welding & metal gates | Unknown source (supplied by client); no obvious watermark; welder in goggles and hard hat (face partly covered); portrait photo only 365 x 547 px | **Not confirmed - replace with licensed copy** |
 | `buy-any-car/hero.webp` | `7.jpg` | Buy Any Car | Vecteezy preview (tiled watermarks across the whole photo; supplied by client) | **Not confirmed - replace with licensed copy** |
 | `property-booking/hero.webp` | chat attachment (original file name unknown) | Property Booking | Unknown source (supplied by client); no visible watermark; exterior of a real two-storey house; portrait photo only 480 x 640 px | **Not confirmed - confirm the licence and the owner's permission, or replace** |
-| `property-booking/accra-serviced-apartment.webp` | chat attachment, 5 of 6 | Property Booking: Serviced 2-bed apartment | Alamy preview (tiled watermarks + black banner; ID 3DA7F7P; supplied by client); twin bedroom | **Not confirmed - replace with licensed copy** |
-| `property-booking/kumasi-guest-house.webp` | chat attachment, 6 of 6 | Property Booking: Garden guest house | Unknown source (supplied by client); no visible watermark; house, garden and swimming pool; 547 x 365 px | **Not confirmed - replace with licensed copy** |
-| `property-booking/takoradi-studio.webp` | chat attachment, 4 of 6 | Property Booking: Coastal studio | Unknown source (supplied by client); no visible watermark; looks AI-generated; artist's studio with a sea view | **Not confirmed - replace with licensed copy** |
-| `property-booking/toronto-condo.webp` | chat attachment, 3 of 6 | Property Booking: Downtown condo | iStock preview (watermarked; credit shown: Arpad Benedek; ID 635902374; supplied by client) | **Not confirmed - replace with licensed copy** |
-| `property-booking/ottawa-townhouse.webp` | chat attachment, 2 of 6 | Property Booking: Townhouse stay | Unknown source (supplied by client); no visible watermark; identifiable person in front of apartment blocks; 547 x 365 px | **Not confirmed - confirm the licence and the person's consent, or replace** |
-| `property-booking/calgary-apartment.webp` | chat attachment, 1 of 6 | Property Booking: Beltline apartment | Unknown source (supplied by client); no visible watermark; street scene with identifiable people, location unconfirmed; 597 x 335 px | **Not confirmed - replace with licensed copy** |
+| `property-booking/afienya-serviced-apartment.webp` | chat attachment, 5 of 6 | Property Booking: Serviced 2-bed apartment | Alamy preview (tiled watermarks + black banner; ID 3DA7F7P; supplied by client); twin bedroom | **Not confirmed - replace with licensed copy** |
+| `property-booking/afienya-guest-house.webp` | chat attachment, 6 of 6 | Property Booking: Garden guest house | Unknown source (supplied by client); no visible watermark; house, garden and swimming pool; 547 x 365 px | **Not confirmed - replace with licensed copy** |
+| `property-booking/afienya-studio.webp` | chat attachment, 4 of 6 | Property Booking: Compact studio | Unknown source (supplied by client); no visible watermark; looks AI-generated; artist's studio with a sea view | **Not confirmed - replace with licensed copy** |
+| `property-booking/edmonton-condo.webp` | chat attachment, 3 of 6 | Property Booking: Downtown condo | iStock preview (watermarked; credit shown: Arpad Benedek; ID 635902374; supplied by client) | **Not confirmed - replace with licensed copy** |
+| `property-booking/edmonton-townhouse.webp` | chat attachment, 2 of 6 | Property Booking: Townhouse stay | Unknown source (supplied by client); no visible watermark; identifiable person in front of apartment blocks; 547 x 365 px | **Not confirmed - confirm the licence and the person's consent, or replace** |
+| `property-booking/edmonton-apartment.webp` | chat attachment, 1 of 6 | Property Booking: Furnished apartment | Unknown source (supplied by client); no visible watermark; street scene with identifiable people, location unconfirmed; 597 x 335 px | **Not confirmed - replace with licensed copy** |
 | `rent-and-lease/hero.webp` | `14.jpg` | Rent & Lease | Unknown source (supplied by client); no watermark; only 239 x 192 px | **Not confirmed - replace with licensed copy** |
 | `events/hero.webp` | `21.webp` | Event Decor & Event Planning | Unknown source (supplied by client); no watermark; professional event photo of an identifiable person | **Not confirmed - confirm the licence and the person's consent, or replace** |
 | `good-to-eat/hero.webp` | `28.jpg` | Good to Eat | Vecteezy preview (tiled watermarks across the whole photo; supplied by client) | **Not confirmed - replace with licensed copy** |
@@ -145,12 +145,12 @@ Hero photos supplied for ten services (Property Booking, Fix it Now, Health & We
 | `buy-any-car/toyota-rav4-2017.webp` | `12.jpg` | Buy Any Car: Toyota RAV4 | Unknown source (supplied by client); no watermark | **Not confirmed - replace with licensed copy** |
 | `buy-any-car/nissan-rogue-2016.webp` | `11.jpg` | Buy Any Car: Nissan Rogue | Unknown source (supplied by client); no watermark | **Not confirmed - replace with licensed copy** |
 | `buy-any-car/ford-ranger-2015.webp` | `8.jpg` | Buy Any Car: Ford Ranger | Unknown source (supplied by client); no watermark; press-style photo of a Ranger Raptor (UK number plate visible) | **Not confirmed - replace with licensed copy** |
-| `rent-and-lease/accra-apartment-lease.webp` | `19.jpg` | Rent & Lease: Two-bedroom apartment | Unknown stock source (supplied by client); faint repeating logo watermark across the photo | **Not confirmed - replace with licensed copy** |
-| `rent-and-lease/kumasi-townhouse-lease.webp` | `16.jpg` | Rent & Lease: Family townhouse | Unknown source (supplied by client); no watermark | **Not confirmed - replace with licensed copy** |
-| `rent-and-lease/accra-shop-space.webp` | `15.jpg` | Rent & Lease: Street-front shop space | Getty Images preview (watermarked; credit shown: Mitch Diamond; ID 593432551; supplied by client) | **Not confirmed - replace with licensed copy** |
-| `rent-and-lease/toronto-office.webp` | `20.jpg` | Rent & Lease: Private small office | Unknown source (supplied by client); no watermark | **Not confirmed - replace with licensed copy** |
-| `rent-and-lease/ottawa-co-living-room.webp` | `17.jpg` | Rent & Lease: Co-living room | Unknown source (supplied by client); no watermark | **Not confirmed - replace with licensed copy** |
-| `rent-and-lease/calgary-warehouse.webp` | `18.jpg` | Rent & Lease: Light-industrial warehouse | Unknown source (supplied by client); no watermark; black-and-white image | **Not confirmed - replace with licensed copy** |
+| `rent-and-lease/afienya-apartment-lease.webp` | `19.jpg` | Rent & Lease: Two-bedroom apartment | Unknown stock source (supplied by client); faint repeating logo watermark across the photo | **Not confirmed - replace with licensed copy** |
+| `rent-and-lease/afienya-townhouse-lease.webp` | `16.jpg` | Rent & Lease: Family townhouse | Unknown source (supplied by client); no watermark | **Not confirmed - replace with licensed copy** |
+| `rent-and-lease/afienya-shop-space.webp` | `15.jpg` | Rent & Lease: Street-front shop space | Getty Images preview (watermarked; credit shown: Mitch Diamond; ID 593432551; supplied by client) | **Not confirmed - replace with licensed copy** |
+| `rent-and-lease/edmonton-office.webp` | `20.jpg` | Rent & Lease: Private small office | Unknown source (supplied by client); no watermark | **Not confirmed - replace with licensed copy** |
+| `rent-and-lease/edmonton-co-living-room.webp` | `17.jpg` | Rent & Lease: Co-living room | Unknown source (supplied by client); no watermark | **Not confirmed - replace with licensed copy** |
+| `rent-and-lease/edmonton-warehouse.webp` | `18.jpg` | Rent & Lease: Light-industrial warehouse | Unknown source (supplied by client); no watermark; black-and-white image | **Not confirmed - replace with licensed copy** |
 | `events/wedding-planning.webp` | `27.jpg` | Events: Wedding planning | Unknown source (supplied by client); no watermark; wedding portrait of identifiable people | **Not confirmed - confirm the licence and the couple's consent, or replace** |
 | `events/stage-backdrop-decor.webp` | `26.jpg` | Events: Stage & backdrop decor | Unknown source (supplied by client); no watermark | **Not confirmed - replace with licensed copy** |
 | `events/balloon-floral-decor.webp` | `25.jpg` | Events: Balloon & floral decor | Unknown stock source (supplied by client); faint repeating watermark (looks like Dreamstime) | **Not confirmed - replace with licensed copy** |

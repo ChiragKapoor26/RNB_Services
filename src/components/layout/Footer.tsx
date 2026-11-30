@@ -84,7 +84,13 @@ export function Footer() {
                   <p className="font-semibold text-white">{l.label}</p>
                   <p className="mt-1 flex gap-2 text-white/70">
                     <MapPin size={16} className="mt-1 shrink-0" aria-hidden="true" />
-                    <span>{l.address}</span>
+                    {l.mapUrl ? (
+                      <a href={l.mapUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-white">
+                        {l.address}
+                      </a>
+                    ) : (
+                      <span>{l.address}</span>
+                    )}
                   </p>
                   {l.phone && (
                     <p className="mt-1 flex gap-2 text-white/70">

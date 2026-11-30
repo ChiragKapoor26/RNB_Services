@@ -4,34 +4,38 @@ import type { OfficeLocation } from './types'
  * Office locations used by the "Where we operate" map, the contact page, the footer
  * and JSON-LD.
  *
- * TODO(client): replace the placeholder addresses, coordinates, phone numbers and
- * opening hours with the real ones, then set `isPlaceholder: false`.
- * Coordinates below are the city centres of Accra and Toronto.
+ * TODO(client): phone numbers and opening hours are still needed for both offices.
+ * The Ghana pin has no street address in Google Maps, so its address is the Plus Code.
+ *
+ * `mapUrl` (optional) is the office's own Google Maps share link. When set, the
+ * directions / "Open in Google Maps" links and the footer address use it.
  */
 export const locations: OfficeLocation[] = [
   {
     id: 'ghana',
     country: 'Ghana',
-    city: 'Accra',
+    city: 'Afienya',
     label: 'Ghana office',
-    address: 'Accra, Ghana - exact street address to be confirmed',
+    address: 'QXPJ+3J2 Afienya, Ghana',
     phone: '', // TODO(client)
     hours: 'Opening hours to be confirmed', // TODO(client) e.g. "Mon-Fri 9:00-17:00 GMT"
-    lat: 5.6037,
-    lng: -0.187,
-    isPlaceholder: true,
+    lat: 5.78514,
+    lng: -0.018488,
+    mapUrl: 'https://www.google.com/maps/search/?api=1&query=5.785140,-0.018488',
+    isPlaceholder: false,
   },
   {
     id: 'canada',
     country: 'Canada',
-    city: 'Toronto',
+    city: 'Edmonton',
     label: 'Canada office',
-    address: 'Toronto, Ontario, Canada - exact street address to be confirmed',
+    address: '9008 51 Ave NW, Edmonton, AB T6E 5X4, Canada',
     phone: '', // TODO(client)
-    hours: 'Opening hours to be confirmed', // TODO(client) e.g. "Mon-Fri 9:00-17:00 ET"
-    lat: 43.6532,
-    lng: -79.3832,
-    isPlaceholder: true,
+    hours: 'Opening hours to be confirmed', // TODO(client) e.g. "Mon-Fri 9:00-17:00 MT"
+    lat: 53.4890385,
+    lng: -113.4645115,
+    mapUrl: 'https://maps.app.goo.gl/3sTR8Xop77xMftGA7?g_st=ac',
+    isPlaceholder: false,
   },
 ]
 

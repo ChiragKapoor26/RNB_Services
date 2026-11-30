@@ -16,13 +16,13 @@ const REVIEW_NOTICE =
 
 export const about = {
   title: 'About R&B Services',
-  description: 'R&B Services is an all-in-one services marketplace connecting people in Ghana and Canada with trusted local providers.',
+  description: 'R&B Services is an all-in-one services marketplace connecting people in Afienya, Ghana and Edmonton, Canada with trusted local providers.',
   lead: 'We make finding trusted local help simple - wherever home is.',
   sections: [
     {
       heading: 'Who we are',
       paragraphs: [
-        'R&B Services is an all-in-one app and marketplace for Ghana and Canada. We connect everyday people with trusted local providers - suppliers, professionals, repairers, chefs, sellers and drivers.',
+        'R&B Services is an all-in-one app and marketplace for Afienya, Ghana and Edmonton, Canada. We connect everyday people with trusted local providers - suppliers, professionals, repairers, chefs, sellers and drivers.',
         'We are a connector. The providers on our platform are independent, and they set their own prices. R&B introduces you to them and charges a small, transparent connection fee.',
       ],
     },

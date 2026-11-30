@@ -87,7 +87,7 @@ export function LocationsSection() {
                 )}
 
                 <div className="mt-auto pt-5 md:pt-8">
-                  <Button variant="sun" href={mapsDirectionsUrl(loc.lat, loc.lng)}>
+                  <Button variant="sun" href={loc.mapUrl ?? mapsDirectionsUrl(loc.lat, loc.lng)}>
                     <Navigation size={17} aria-hidden="true" />
                     {mapCopy.directions}
                   </Button>

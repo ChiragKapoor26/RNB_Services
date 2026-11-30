@@ -86,7 +86,7 @@ export default function Contact() {
                       )}
                       <p className="mt-1.5 text-[15px] text-white/60">{l.hours}</p>
                       <a
-                        href={mapsDirectionsUrl(l.lat, l.lng)}
+                        href={l.mapUrl ?? mapsDirectionsUrl(l.lat, l.lng)}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-sun hover:text-white"

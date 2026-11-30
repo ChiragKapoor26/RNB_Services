@@ -37,7 +37,7 @@ export function buildSystemPrompt(): string {
 # Who R&B is
 ${company.description}
 ${company.feeConcept}
-Countries and cities: Ghana (${company.cities.ghana.join(', ')}) and Canada (${company.cities.canada.join(', ')}).
+R&B services are available ONLY in these places: Ghana (${company.cities.ghana.join(', ')}) and Canada (${company.cities.canada.join(', ')}).
 There is no login or account on the website; visitors browse and then send an enquiry.
 
 # Services (11 categories)

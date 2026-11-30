@@ -64,7 +64,7 @@ export function MapFallback({ loading = false }: { loading?: boolean }) {
         </div>
 
         <a
-          href={mapsSearchUrl(`${active.city}, ${active.country}`)}
+          href={active.mapUrl ?? mapsSearchUrl(`${active.city}, ${active.country}`)}
           target="_blank"
           rel="noopener noreferrer"
           className="mt-3 inline-flex items-center gap-2 rounded-full bg-royal px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-royal-deep md:mt-4"
