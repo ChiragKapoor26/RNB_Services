@@ -57,7 +57,7 @@ Handy while testing the UI before SMTP is set up: set `EMAIL_DRY_RUN=true` in `s
 
 ### DeepSeek (RNB Bot)
 1. Create a key at https://platform.deepseek.com and **set a monthly spend cap** on their dashboard.
-2. Put it in `server/.env` -> `DEEPSEEK_API_KEY=`. Check the current model name/pricing in DeepSeek's docs (`DEEPSEEK_MODEL`, default `deepseek-chat`).
+2. Put it in `server/.env` -> `DEEPSEEK_API_KEY=`. Check the current model name/pricing in DeepSeek's docs (`DEEPSEEK_MODEL`, default `deepseek-flash`).
 3. Test it: `npm run bot:test` runs 10 questions including prompt-injection attempts. **Read the answers** - the bot should answer from the company facts only, never invent prices, and politely refuse the injection attempts.
 
 ### Enquiry email (SMTP)

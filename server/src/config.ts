@@ -34,7 +34,7 @@ export const config = {
 
   deepseek: {
     apiKey: str('DEEPSEEK_API_KEY'),
-    model: str('DEEPSEEK_MODEL', 'deepseek-chat'),
+    model: str('DEEPSEEK_MODEL', 'deepseek-flash'),
     baseUrl: str('DEEPSEEK_BASE_URL', 'https://api.deepseek.com').replace(/\/$/, ''),
   },
 

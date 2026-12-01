@@ -45,6 +45,8 @@ chatRouter.post('/chat', burst, hourly, async (req, res) => {
       body: JSON.stringify({
         model: config.deepseek.model,
         stream: true,
+        // DeepSeek thinks by default, which delays the first visible words and ignores `temperature`
+        thinking: { type: 'disabled' },
         temperature: 0.3,
         max_tokens: 600,
         messages: [
