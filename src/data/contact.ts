@@ -3,7 +3,7 @@ export const contactCopy = {
   seo: {
     title: 'Contact & enquiries',
     description:
-      'Send an enquiry to R&B Services - tell us what you need in Afienya or Edmonton and we will connect you with a trusted local provider.',
+      'Send an enquiry to R&B Services - tell us what you need in Ghana or Canada and we will connect you with a trusted local provider.',
   },
   eyebrow: 'Contact',
   title: 'Tell us what you need.',

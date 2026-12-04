@@ -14,7 +14,6 @@ export const locations: OfficeLocation[] = [
   {
     id: 'ghana',
     country: 'Ghana',
-    city: 'Afienya',
     label: 'Ghana office',
     address: 'QXPJ+3J2 Afienya, Ghana',
     phone: '', // TODO(client)
@@ -27,7 +26,6 @@ export const locations: OfficeLocation[] = [
   {
     id: 'canada',
     country: 'Canada',
-    city: 'Edmonton',
     label: 'Canada office',
     address: '9008 51 Ave NW, Edmonton, AB T6E 5X4, Canada',
     phone: '', // TODO(client)

@@ -58,7 +58,7 @@ export function LocationsSection() {
               >
                 <p className="text-xs font-bold uppercase tracking-[0.2em] text-sun">{loc.label}</p>
                 <h3 className="mt-2 font-display text-2xl font-semibold leading-tight md:mt-3 md:text-4xl">
-                  {loc.city}, {loc.country}
+                  {loc.country}
                 </h3>
 
                 <dl className="mt-4 space-y-3 text-[15px] md:mt-8 md:space-y-5">

@@ -11,7 +11,7 @@ interface Props {
   jsonLd?: object | object[]
 }
 
-const DEFAULT_TITLE = `${company.name} | ${company.tagline} in Afienya & Edmonton`
+const DEFAULT_TITLE = `${company.name} | ${company.tagline} in Ghana & Canada`
 
 export function Seo({ title, description, path = '/', image = '/og-image.png', noindex, jsonLd }: Props) {
   const fullTitle = title ? `${title} | ${company.name}` : DEFAULT_TITLE

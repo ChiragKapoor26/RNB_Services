@@ -99,12 +99,12 @@ export function ItemCard({ service, item, country, index }: Props) {
               <p className="font-display text-xl font-semibold leading-none text-ink md:text-2xl">
                 {formatPrice(offer.price, offerCountry)}
               </p>
-              {/* phones: unit and city share one line (saves a row per card); desktop: stacked as before */}
+              {/* phones: unit and place share one line (saves a row per card); desktop: stacked as before */}
               <div className="mt-1 flex flex-wrap items-center gap-x-2.5 gap-y-0.5 md:mt-0 md:block">
                 {offer.unit && <p className="text-[11px] text-muted md:mt-1 md:text-xs">{offer.unit}</p>}
                 <p className="flex items-center gap-1 text-[11px] font-medium text-ink/70 md:mt-2 md:text-xs">
                   <MapPin size={13} aria-hidden="true" />
-                  {offer.city}
+                  {offer.place}
                 </p>
               </div>
             </div>

@@ -83,7 +83,7 @@ Drop files in `_assets/photos/events/`.  Search ideas: African wedding decor, tr
 
 ## Property Booking (`property-booking`)
 
-Drop files in `_assets/photos/property-booking/`.  Search ideas: modern apartment interior, apartment in Ghana, Edmonton condo, townhouse exterior
+Drop files in `_assets/photos/property-booking/`.  Search ideas: modern apartment interior, apartment in Ghana, Canada condo, townhouse exterior
 
 | Done | File name | For |
 |---|---|---|

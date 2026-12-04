@@ -28,12 +28,13 @@ export type IconName =
   | 'zap'
   | 'handshake'
 
-/** A price + city for ONE country. Price is in that country's currency. */
+/** A price + place label for ONE country. Price is in that country's currency. */
 export interface Offer {
   price: number
   /** e.g. "per 50kg bag", "per night", "per month" */
   unit?: string
-  city: string
+  /** Short location label shown beside the price, e.g. "Ghana" */
+  place: string
 }
 
 export interface ServiceItem {
@@ -98,14 +99,13 @@ export interface AppInfo {
 export interface OfficeLocation {
   id: CountryCode
   country: string
-  city: string
   label: string
   address: string
   phone: string
   hours: string
   lat: number
   lng: number
-  /** Google Maps share link for the office; without it, map links are built from the coordinates / city */
+  /** Google Maps share link for the office; without it, map links are built from the coordinates / country */
   mapUrl?: string
   /** True until the client supplies the real address */
   isPlaceholder: boolean

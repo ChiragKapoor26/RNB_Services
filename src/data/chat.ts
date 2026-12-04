@@ -8,8 +8,8 @@ export const chatCopy = {
   closeLabel: 'Close chat',
   panelLabel: 'RNB Bot chat',
   greeting:
-    "Hi, I'm RNB Bot! I can tell you about R&B services, how booking works, and where we operate in Afienya and Edmonton. What can I help you with?",
-  chips: ['What services do you offer?', 'Is there a booking fee?', 'Which cities do you cover?'],
+    "Hi, I'm RNB Bot! I can tell you about R&B services, how booking works, and where we operate in Ghana and Canada. What can I help you with?",
+  chips: ['What services do you offer?', 'Is there a booking fee?', 'Which countries do you cover?'],
   placeholder: 'Type your question…',
   send: 'Send message',
   maxChars: CHAT_MAX_CHARS,

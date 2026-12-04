@@ -40,7 +40,7 @@ export function MapFallback({ loading = false }: { loading?: boolean }) {
             <img src="/brand/rnb-main.webp" alt="" width={64} height={64} className="h-9 w-9 rounded-full md:h-[52px] md:w-[52px]" />
           </div>
         </div>
-        <p className="mt-2 font-display text-xl font-semibold text-ink sm:text-2xl md:mt-3 md:text-3xl">{active.city}, {active.country}</p>
+        <p className="mt-2 font-display text-xl font-semibold text-ink sm:text-2xl md:mt-3 md:text-3xl">{active.country}</p>
         <p className="mt-0.5 flex items-center gap-1.5 text-sm text-muted md:mt-1">
           <MapPin size={14} aria-hidden="true" />
           {loading ? home.map.loading : home.map.staticLabel}
@@ -58,13 +58,13 @@ export function MapFallback({ loading = false }: { loading?: boolean }) {
                 l.id === country ? 'bg-ink text-white' : 'bg-white text-ink hover:bg-paper',
               )}
             >
-              {l.city}
+              {l.country}
             </button>
           ))}
         </div>
 
         <a
-          href={active.mapUrl ?? mapsSearchUrl(`${active.city}, ${active.country}`)}
+          href={active.mapUrl ?? mapsSearchUrl(active.country)}
           target="_blank"
           rel="noopener noreferrer"
           className="mt-3 inline-flex items-center gap-2 rounded-full bg-royal px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-royal-deep md:mt-4"

@@ -3,7 +3,7 @@ import type { FaqItem } from './types'
 export const faqs: FaqItem[] = [
   {
     q: 'What is R&B Services?',
-    a: 'R&B Services is an all-in-one services marketplace for Afienya, Ghana and Edmonton, Canada. We connect you with trusted local providers - building supplies, professionals, repairs, food, cars, rentals, rides and more - so you do not have to search around.',
+    a: 'R&B Services is an all-in-one services marketplace for Ghana and Canada. We connect you with trusted local providers - building supplies, professionals, repairs, food, cars, rentals, rides and more - so you do not have to search around.',
   },
   {
     q: 'How much does R&B charge?',
@@ -14,8 +14,8 @@ export const faqs: FaqItem[] = [
     a: 'No. There is no login on this website. Browse the services, then send an enquiry using the form or chat with RNB Bot, and our team will take it from there.',
   },
   {
-    q: 'Which countries and cities do you cover?',
-    a: 'Our services are currently available only in Afienya, Ghana and Edmonton, Canada.',
+    q: 'Which countries do you cover?',
+    a: 'Our services are currently available only in Ghana and Canada.',
   },
   {
     q: 'Are the listings and prices on the website real?',

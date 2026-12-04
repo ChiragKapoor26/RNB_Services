@@ -9,11 +9,11 @@ import type { Offer, Service, ServiceSlug } from './types'
  * - No real people, phone numbers or reviews are invented here. Vendors are described
  *   generically (e.g. "Home-chef kitchen").
  * - Item `id` doubles as the image file name: /images/<slug>/<id>.webp  (hero: hero.webp)
- * - Services are offered ONLY in Afienya (Ghana) and Edmonton (Canada).
+ * - Services are offered ONLY in Ghana and Canada.
  */
 
-const gh = (price: number, city: string, unit?: string): Offer => ({ price, city, unit })
-const ca = (price: number, city: string, unit?: string): Offer => ({ price, city, unit })
+const gh = (price: number, place: string, unit?: string): Offer => ({ price, place, unit })
+const ca = (price: number, place: string, unit?: string): Offer => ({ price, place, unit })
 
 const STANDARD_FEE =
   "R&B charges you nothing to book. The provider's own price is agreed directly."
@@ -29,7 +29,7 @@ export const services: Service[] = [
     icon: 'hardhat',
     imageFocus: '50% 0%', // top-aligned: his head is only ~3% from the top of this photo, so the wide (16:10) crops must not trim the top
     intro: [
-      'Building or renovating should not mean driving across town comparing prices. R&B connects you with trusted local suppliers of cement, roofing, tools, paint, plumbing and electrical materials in Afienya and Edmonton.',
+      'Building or renovating should not mean driving across town comparing prices. R&B connects you with trusted local suppliers of cement, roofing, tools, paint, plumbing and electrical materials in Ghana and Canada.',
       'Tell us what you need and where your site is. We introduce you to nearby suppliers so you can confirm stock, price and delivery directly with them.',
     ],
     steps: [
@@ -44,7 +44,7 @@ export const services: Service[] = [
         title: 'Cement (50kg bag)',
         description: 'Portland cement for foundations, blocks and plastering. Bulk and pallet orders welcome.',
         tag: 'Materials',
-        offers: { ghana: gh(95, 'Afienya', 'per bag'), canada: ca(19, 'Edmonton', 'per bag') },
+        offers: { ghana: gh(95, 'Ghana', 'per bag'), canada: ca(19, 'Canada', 'per bag') },
         details: ['50kg bag', 'Bulk pricing on request'],
         imageFocus: '50% 30%', // tall photo: keeps the "Empire Cement" title banner + crest in the wide card (and the full label in the square phone thumbnail)
       },
@@ -53,7 +53,7 @@ export const services: Service[] = [
         title: 'Roofing sheets',
         description: 'Long-span aluminium and galvanised roofing sheets in several gauges and colours.',
         tag: 'Roofing',
-        offers: { ghana: gh(210, 'Afienya', 'per sheet'), canada: ca(48, 'Edmonton', 'per sheet') },
+        offers: { ghana: gh(210, 'Ghana', 'per sheet'), canada: ca(48, 'Canada', 'per sheet') },
         details: ['Multiple gauges', 'Cut-to-length available'],
       },
       {
@@ -61,7 +61,7 @@ export const services: Service[] = [
         title: 'Power drill set',
         description: 'Cordless drill with batteries, charger and a starter bit set in a carry case.',
         tag: 'Tools',
-        offers: { ghana: gh(560, 'Afienya'), canada: ca(99, 'Edmonton') },
+        offers: { ghana: gh(560, 'Ghana'), canada: ca(99, 'Canada') },
         details: ['Cordless', 'Bit set included'],
       },
       {
@@ -69,7 +69,7 @@ export const services: Service[] = [
         title: 'Paint (20L)',
         description: 'Premium emulsion paint for interior and exterior walls, with a wide colour range.',
         tag: 'Paint',
-        offers: { ghana: gh(780, 'Afienya', 'per 20L'), canada: ca(159, 'Edmonton', 'per 20L') },
+        offers: { ghana: gh(780, 'Ghana', 'per 20L'), canada: ca(159, 'Canada', 'per 20L') },
         details: ['Interior / exterior', 'Colour matching'],
       },
       {
@@ -77,7 +77,7 @@ export const services: Service[] = [
         title: 'Plumbing pipes & fittings',
         description: 'PVC and PPR pipes, elbows, valves and fittings for new builds and repairs.',
         tag: 'Plumbing',
-        offers: { ghana: gh(180, 'Afienya', 'starter kit'), canada: ca(54, 'Edmonton', 'starter kit') },
+        offers: { ghana: gh(180, 'Ghana', 'starter kit'), canada: ca(54, 'Canada', 'starter kit') },
         details: ['PVC & PPR', 'Fittings kit'],
       },
       {
@@ -85,7 +85,7 @@ export const services: Service[] = [
         title: 'Electrical wiring kit',
         description: 'Cable, switches, sockets and breakers sized for a room or small-home installation.',
         tag: 'Electrical',
-        offers: { ghana: gh(420, 'Afienya', 'per kit'), canada: ca(110, 'Edmonton', 'per kit') },
+        offers: { ghana: gh(420, 'Ghana', 'per kit'), canada: ca(110, 'Canada', 'per kit') },
         details: ['Certified components', 'Installer referral available'],
       },
     ],
@@ -100,7 +100,7 @@ export const services: Service[] = [
     accent: 'blue',
     icon: 'briefcase',
     intro: [
-      'Whether you are starting a business, filing taxes or planning a build, the right professional saves time and money. R&B connects you with independent professionals in Afienya and Edmonton.',
+      'Whether you are starting a business, filing taxes or planning a build, the right professional saves time and money. R&B connects you with independent professionals in Ghana and Canada.',
       'Describe what you need and we will introduce you to a provider who handles it. You agree scope and fees directly - we simply make the introduction.',
     ],
     steps: [
@@ -119,7 +119,7 @@ export const services: Service[] = [
         title: 'Accountant & tax filing',
         description: 'Bookkeeping, annual returns and tax filing for individuals and small businesses.',
         tag: 'Finance',
-        offers: { ghana: gh(450, 'Afienya', 'per filing'), canada: ca(129, 'Edmonton', 'per filing') },
+        offers: { ghana: gh(450, 'Ghana', 'per filing'), canada: ca(129, 'Canada', 'per filing') },
         details: ['Individuals & SMEs', 'Annual returns'],
         imageFocus: '70% 50%', // the advisor's face + the document he is holding (the client's blurred head is at the left)
       },
@@ -128,7 +128,7 @@ export const services: Service[] = [
         title: 'Legal consultation',
         description: 'A first conversation with an independent legal professional about contracts, property or disputes.',
         tag: 'Legal',
-        offers: { ghana: gh(380, 'Afienya', 'per 30 min'), canada: ca(150, 'Edmonton', 'per 30 min') },
+        offers: { ghana: gh(380, 'Ghana', 'per 30 min'), canada: ca(150, 'Canada', 'per 30 min') },
         details: ['Initial consultation', 'In person or online'],
         imageFocus: '15% 50%', // keeps the gavel + scales (at the left of this photo) in the square phone thumbnail
       },
@@ -137,7 +137,7 @@ export const services: Service[] = [
         title: 'Web & IT support',
         description: 'Websites, email setup, Wi-Fi, devices and day-to-day IT help for homes and small offices.',
         tag: 'Technology',
-        offers: { ghana: gh(260, 'Afienya', 'per hour'), canada: ca(75, 'Edmonton', 'per hour') },
+        offers: { ghana: gh(260, 'Ghana', 'per hour'), canada: ca(75, 'Canada', 'per hour') },
         details: ['Remote or on-site', 'Home & small office'],
       },
       {
@@ -145,7 +145,7 @@ export const services: Service[] = [
         title: 'Business registration consultant',
         description: 'Guidance through registering a company or sole proprietorship and getting tax-ready.',
         tag: 'Business',
-        offers: { ghana: gh(950, 'Afienya', 'package'), canada: ca(320, 'Edmonton', 'package') },
+        offers: { ghana: gh(950, 'Ghana', 'package'), canada: ca(320, 'Canada', 'package') },
         details: ['Registration paperwork', 'Tax set-up guidance'],
         imageFocus: '65% 50%', // both faces stay in frame in the square phone thumbnail
       },
@@ -154,7 +154,7 @@ export const services: Service[] = [
         title: 'Architect & drafting',
         description: 'House plans, permit drawings and renovation layouts from experienced drafters and architects.',
         tag: 'Design',
-        offers: { ghana: gh(1800, 'Afienya', 'per drawing set'), canada: ca(480, 'Edmonton', 'per drawing set') },
+        offers: { ghana: gh(1800, 'Ghana', 'per drawing set'), canada: ca(480, 'Canada', 'per drawing set') },
         details: ['Permit drawings', 'Renovation layouts'],
       },
       {
@@ -162,7 +162,7 @@ export const services: Service[] = [
         title: 'Immigration & documentation help',
         description: 'Help organising forms, supporting documents and applications with a qualified consultant.',
         tag: 'Documents',
-        offers: { ghana: gh(520, 'Afienya', 'per consultation'), canada: ca(210, 'Edmonton', 'per consultation') },
+        offers: { ghana: gh(520, 'Ghana', 'per consultation'), canada: ca(210, 'Canada', 'per consultation') },
         details: ['Document checklists', 'Application support'],
       },
     ],
@@ -178,7 +178,7 @@ export const services: Service[] = [
     icon: 'heart-pulse',
     imageFocus: '50% 30%',
     intro: [
-      'Looking after your health should be simple. R&B connects you with licensed independent practitioners in Afienya and Edmonton - from telehealth consultations to physiotherapy and home nursing.',
+      'Looking after your health should be simple. R&B connects you with licensed independent practitioners in Ghana and Canada - from telehealth consultations to physiotherapy and home nursing.',
       'Choose a service and tell us when and where. We introduce you to a practitioner and you agree the appointment and fee directly with them.',
     ],
     steps: [
@@ -197,7 +197,7 @@ export const services: Service[] = [
         title: 'GP / telehealth consultation',
         description: 'A video or phone consultation with a registered general practitioner for everyday concerns.',
         tag: 'Consultation',
-        offers: { ghana: gh(220, 'Afienya', 'per consult'), canada: ca(65, 'Edmonton', 'per consult') },
+        offers: { ghana: gh(220, 'Ghana', 'per consult'), canada: ca(65, 'Canada', 'per consult') },
         details: ['Video or phone', 'Registered GPs'],
         imageFocus: '47% 50%',
       },
@@ -206,7 +206,7 @@ export const services: Service[] = [
         title: 'Physiotherapy',
         description: 'Assessment and treatment for injuries, back pain and recovery after surgery.',
         tag: 'Rehab',
-        offers: { ghana: gh(320, 'Afienya', 'per session'), canada: ca(110, 'Edmonton', 'per session') },
+        offers: { ghana: gh(320, 'Ghana', 'per session'), canada: ca(110, 'Canada', 'per session') },
         details: ['Clinic or home visit', 'Injury & recovery'],
         imageFocus: '50% 15%', // tall photo: keep the therapist's face + the leg stretch in a landscape card
       },
@@ -215,7 +215,7 @@ export const services: Service[] = [
         title: 'Massage therapy',
         description: 'Relaxation and therapeutic massage from qualified therapists, in clinic or at home.',
         tag: 'Wellness',
-        offers: { ghana: gh(260, 'Afienya', 'per hour'), canada: ca(98, 'Edmonton', 'per hour') },
+        offers: { ghana: gh(260, 'Ghana', 'per hour'), canada: ca(98, 'Canada', 'per hour') },
         details: ['60-minute sessions', 'Clinic or mobile'],
         imageFocus: '12% 50%',
       },
@@ -224,7 +224,7 @@ export const services: Service[] = [
         title: 'Nutrition coaching',
         description: 'Practical eating plans built around your goals, budget and the foods you love.',
         tag: 'Nutrition',
-        offers: { ghana: gh(290, 'Afienya', 'per session'), canada: ca(95, 'Edmonton', 'per session') },
+        offers: { ghana: gh(290, 'Ghana', 'per session'), canada: ca(95, 'Canada', 'per session') },
         details: ['Personalised plan', 'Online or in person'],
         imageFocus: '85% 50%',
       },
@@ -233,7 +233,7 @@ export const services: Service[] = [
         title: 'Mental-wellness counselling',
         description: 'Confidential, supportive conversations with a trained counsellor.',
         tag: 'Counselling',
-        offers: { ghana: gh(350, 'Afienya', 'per session'), canada: ca(135, 'Edmonton', 'per session') },
+        offers: { ghana: gh(350, 'Ghana', 'per session'), canada: ca(135, 'Canada', 'per session') },
         details: ['Confidential', 'Online or in person'],
         imageFocus: '40% 40%',
       },
@@ -242,7 +242,7 @@ export const services: Service[] = [
         title: 'Home nursing care',
         description: 'Qualified nurses for wound care, post-operative support and elder care at home.',
         tag: 'Home care',
-        offers: { ghana: gh(480, 'Afienya', 'per visit'), canada: ca(90, 'Edmonton', 'per hour') },
+        offers: { ghana: gh(480, 'Ghana', 'per visit'), canada: ca(90, 'Canada', 'per hour') },
         details: ['Qualified nurses', 'Visit or longer shifts'],
         imageFocus: '45% 40%',
       },
@@ -259,7 +259,7 @@ export const services: Service[] = [
     icon: 'hammer',
     imageFocus: '25% 40%',
     intro: [
-      'Good craftsmanship is built on trust. R&B connects you with skilled carpenters, fitters, tilers, painters and welders in Afienya and Edmonton who take pride in their work.',
+      'Good craftsmanship is built on trust. R&B connects you with skilled carpenters, fitters, tilers, painters and welders in Ghana and Canada who take pride in their work.',
       'Share your measurements, photos or ideas and we introduce you to an artisan near you. You agree the design, timeline and price directly.',
     ],
     steps: [
@@ -275,7 +275,7 @@ export const services: Service[] = [
         description: 'Beds, wardrobes, dining sets and office desks made to your size and style.',
         tag: 'Carpentry',
         imageFocus: '66% 50%', // the carved figure + the chair, together, in both the wide card and the square thumbnail
-        offers: { ghana: gh(2800, 'Afienya', 'per piece'), canada: ca(650, 'Edmonton', 'per piece') },
+        offers: { ghana: gh(2800, 'Ghana', 'per piece'), canada: ca(650, 'Canada', 'per piece') },
         details: ['Made to measure', 'Choice of timber & finish'],
       },
       {
@@ -284,7 +284,7 @@ export const services: Service[] = [
         description: 'Supply and professional fitting of timber, aluminium and steel doors and windows.',
         tag: 'Fitting',
         imageFocus: '65% 40%', // him (face + the window handle) in the middle of the frame, window panes either side
-        offers: { ghana: gh(650, 'Afienya', 'per opening'), canada: ca(190, 'Edmonton', 'per opening') },
+        offers: { ghana: gh(650, 'Ghana', 'per opening'), canada: ca(190, 'Canada', 'per opening') },
         details: ['Supply & fit', 'Timber, aluminium, steel'],
       },
       {
@@ -293,7 +293,7 @@ export const services: Service[] = [
         description: 'Fitted kitchen cabinets and worktops designed around your space and budget.',
         tag: 'Kitchens',
         imageFocus: '55% 50%', // the sink run + the built-in ovens (the hob at the far left is what the square thumbnail drops)
-        offers: { ghana: gh(6500, 'Afienya', 'per kitchen'), canada: ca(2600, 'Edmonton', 'per kitchen') },
+        offers: { ghana: gh(6500, 'Ghana', 'per kitchen'), canada: ca(2600, 'Canada', 'per kitchen') },
         details: ['Design & install', 'Worktops available'],
       },
       {
@@ -302,7 +302,7 @@ export const services: Service[] = [
         description: 'Floor and wall tiling, laminate and vinyl flooring with clean, level finishes.',
         tag: 'Finishing',
         imageFocus: '30% 50%', // the tiler at the left + the tiles he is levelling (the bucket at the far left is what the square thumbnail drops)
-        offers: { ghana: gh(65, 'Afienya', 'per m²'), canada: ca(9, 'Edmonton', 'per sq ft') },
+        offers: { ghana: gh(65, 'Ghana', 'per m²'), canada: ca(9, 'Canada', 'per sq ft') },
         details: ['Floors & walls', 'Labour or supply & fit'],
       },
       {
@@ -311,7 +311,7 @@ export const services: Service[] = [
         description: 'Interior and exterior painting and smooth plastering for homes and shops.',
         tag: 'Finishing',
         imageFocus: '57% 50%', // his smile (with the hard hat) + the roller and paint tray
-        offers: { ghana: gh(38, 'Afienya', 'per m²'), canada: ca(3.5, 'Edmonton', 'per sq ft') },
+        offers: { ghana: gh(38, 'Ghana', 'per m²'), canada: ca(3.5, 'Canada', 'per sq ft') },
         details: ['Interior & exterior', 'Surface preparation'],
       },
       {
@@ -320,7 +320,7 @@ export const services: Service[] = [
         description: 'Gates, burglar-proofing, railings and custom steelwork fabricated and installed.',
         tag: 'Metalwork',
         imageFocus: '50% 30%', // tall photo: keeps the hard hat + goggles and the cutting torch in a landscape card (sparks are the part trimmed)
-        offers: { ghana: gh(2400, 'Afienya', 'per gate'), canada: ca(850, 'Edmonton', 'per gate') },
+        offers: { ghana: gh(2400, 'Ghana', 'per gate'), canada: ca(850, 'Canada', 'per gate') },
         details: ['Gates & railings', 'Fabricate & install'],
       },
     ],
@@ -351,7 +351,7 @@ export const services: Service[] = [
         title: 'Wedding planning',
         description: 'Full or partial planning for traditional, white and destination weddings.',
         tag: 'Planning',
-        offers: { ghana: gh(5500, 'Afienya', 'per event'), canada: ca(2100, 'Edmonton', 'per event') },
+        offers: { ghana: gh(5500, 'Ghana', 'per event'), canada: ca(2100, 'Canada', 'per event') },
         details: ['Full or partial', 'Day-of coordination'],
         imageFocus: '50% 6%', // tall photo: keep both faces (with headroom) in a landscape card
       },
@@ -360,7 +360,7 @@ export const services: Service[] = [
         title: 'Stage & backdrop decor',
         description: 'Stage design, draping and statement backdrops for ceremonies and receptions.',
         tag: 'Decor',
-        offers: { ghana: gh(2600, 'Afienya', 'per event'), canada: ca(950, 'Edmonton', 'per event') },
+        offers: { ghana: gh(2600, 'Ghana', 'per event'), canada: ca(950, 'Canada', 'per event') },
         details: ['Stage & draping', 'Custom backdrops'],
       },
       {
@@ -368,7 +368,7 @@ export const services: Service[] = [
         title: 'Balloon & floral decor',
         description: 'Balloon arches, centrepieces and fresh or faux floral arrangements.',
         tag: 'Decor',
-        offers: { ghana: gh(1300, 'Afienya', 'per event'), canada: ca(420, 'Edmonton', 'per event') },
+        offers: { ghana: gh(1300, 'Ghana', 'per event'), canada: ca(420, 'Canada', 'per event') },
         details: ['Arches & centrepieces', 'Fresh or faux florals'],
       },
       {
@@ -376,7 +376,7 @@ export const services: Service[] = [
         title: 'Catering coordination',
         description: 'We help you shortlist caterers and menus that suit your guests and budget.',
         tag: 'Catering',
-        offers: { ghana: gh(65, 'Afienya', 'per guest'), canada: ca(30, 'Edmonton', 'per guest') },
+        offers: { ghana: gh(65, 'Ghana', 'per guest'), canada: ca(30, 'Canada', 'per guest') },
         details: ['Menu shortlisting', 'Local & continental dishes'],
       },
       {
@@ -384,7 +384,7 @@ export const services: Service[] = [
         title: 'Photography & video',
         description: 'Photographers and videographers to capture the moments that matter.',
         tag: 'Media',
-        offers: { ghana: gh(2100, 'Afienya', 'per event'), canada: ca(780, 'Edmonton', 'per event') },
+        offers: { ghana: gh(2100, 'Ghana', 'per event'), canada: ca(780, 'Canada', 'per event') },
         details: ['Photo & film', 'Edited gallery'],
         imageFocus: '10% 50%', // the photographer is at the left of this photo
       },
@@ -393,7 +393,7 @@ export const services: Service[] = [
         title: 'Sound, DJ & MC',
         description: 'Sound systems, DJs and MCs to keep the energy right from start to finish.',
         tag: 'Entertainment',
-        offers: { ghana: gh(1600, 'Afienya', 'per event'), canada: ca(540, 'Edmonton', 'per event') },
+        offers: { ghana: gh(1600, 'Ghana', 'per event'), canada: ca(540, 'Canada', 'per event') },
         details: ['PA & lighting', 'DJ & MC'],
       },
     ],
@@ -404,12 +404,12 @@ export const services: Service[] = [
     slug: 'property-booking',
     title: 'Property Booking',
     shortTitle: 'Property Booking',
-    summary: 'Short-stay apartments, guest houses and serviced homes in Afienya and Edmonton.',
+    summary: 'Short-stay apartments, guest houses and serviced homes in Ghana and Canada.',
     accent: 'blue',
     icon: 'building',
     imageFocus: '50% 26%', // tall photo: keeps the roof (with a little sky) down to the doors in the wide crops
     intro: [
-      'Need somewhere to stay for a night, a week or a month? R&B connects you with hosts of short-stay and serviced properties in Afienya and Edmonton.',
+      'Need somewhere to stay for a night, a week or a month? R&B connects you with hosts of short-stay and serviced properties in Ghana and Canada.',
       'Tell us your dates, guests and area. We introduce you to a host and you confirm availability, the nightly rate and house rules directly.',
     ],
     steps: [
@@ -428,7 +428,7 @@ export const services: Service[] = [
         title: 'Serviced 2-bed apartment',
         description: 'Bright serviced apartment with backup power, Wi-Fi and secure parking.',
         tag: 'Apartment',
-        offers: { ghana: gh(750, 'Afienya', 'per night') },
+        offers: { ghana: gh(750, 'Ghana', 'per night') },
         details: ['2 beds', '2 baths', 'Sleeps 4'],
         imageFocus: '30% 50%', // both beds + the lamp stay in the square phone thumbnail
       },
@@ -437,7 +437,7 @@ export const services: Service[] = [
         title: 'Garden guest house',
         description: 'Quiet three-bedroom guest house with a shaded garden, ideal for families.',
         tag: 'House',
-        offers: { ghana: gh(520, 'Afienya', 'per night') },
+        offers: { ghana: gh(520, 'Ghana', 'per night') },
         details: ['3 beds', '2 baths', 'Sleeps 6'],
       },
       {
@@ -445,7 +445,7 @@ export const services: Service[] = [
         title: 'Compact studio',
         description: 'Compact, comfortable studio, well suited to a short stay.',
         tag: 'Studio',
-        offers: { ghana: gh(380, 'Afienya', 'per night') },
+        offers: { ghana: gh(380, 'Ghana', 'per night') },
         details: ['1 bed', '1 bath', 'Sleeps 2'],
         imageFocus: '55% 50%', // the sea window with both easels in the 4:3 card
       },
@@ -454,7 +454,7 @@ export const services: Service[] = [
         title: 'Downtown condo',
         description: 'Modern one-bedroom condo steps from transit and cafés.',
         tag: 'Condo',
-        offers: { canada: ca(145, 'Edmonton', 'per night') },
+        offers: { canada: ca(145, 'Canada', 'per night') },
         details: ['1 bed', '1 bath', 'Sleeps 3'],
       },
       {
@@ -462,7 +462,7 @@ export const services: Service[] = [
         title: 'Townhouse stay',
         description: 'Two-storey townhouse with a full kitchen and parking, close to the city centre.',
         tag: 'Townhouse',
-        offers: { canada: ca(170, 'Edmonton', 'per night') },
+        offers: { canada: ca(170, 'Canada', 'per night') },
         details: ['2 beds', '1.5 baths', 'Sleeps 5'],
       },
       {
@@ -470,7 +470,7 @@ export const services: Service[] = [
         title: 'Furnished apartment',
         description: 'Furnished two-bedroom apartment with a balcony, close to restaurants and public transit.',
         tag: 'Apartment',
-        offers: { canada: ca(155, 'Edmonton', 'per night') },
+        offers: { canada: ca(155, 'Canada', 'per night') },
         details: ['2 beds', '1 bath', 'Sleeps 4'],
         imageFocus: '75% 50%', // the apartment blocks at the right + the people on the path
       },
@@ -487,7 +487,7 @@ export const services: Service[] = [
     icon: 'wrench',
     imageFocus: '68% 40%',
     intro: [
-      'A leaking pipe, a dead fridge or a phone that will not charge - Fix it Now gets a repair pro on the way. R&B connects you with vetted independent repairers near you in Afienya and Edmonton.',
+      'A leaking pipe, a dead fridge or a phone that will not charge - Fix it Now gets a repair pro on the way. R&B connects you with vetted independent repairers near you in Ghana and Canada.',
       'Describe the problem and your location, and we introduce you to a pro who can help. You agree the call-out and repair cost directly.',
     ],
     steps: [
@@ -503,7 +503,7 @@ export const services: Service[] = [
         description: 'Leaks, blocked drains, taps, toilets and water-heater fixes.',
         tag: 'Plumbing',
         imageFocus: '42% 50%', // the sink trap + his face and hands (wide photo) stay in the square phone thumbnail
-        offers: { ghana: gh(150, 'Afienya', 'call-out'), canada: ca(95, 'Edmonton', 'call-out') },
+        offers: { ghana: gh(150, 'Ghana', 'call-out'), canada: ca(95, 'Canada', 'call-out') },
         details: ['Emergency call-outs', 'Residential & small commercial'],
       },
       {
@@ -512,7 +512,7 @@ export const services: Service[] = [
         description: 'Faults, rewiring, sockets, lighting and consumer-unit repairs.',
         tag: 'Electrical',
         imageFocus: '40% 20%', // keeps the hard hat (with headroom) + his face and the screwdriver hand in frame
-        offers: { ghana: gh(180, 'Afienya', 'call-out'), canada: ca(110, 'Edmonton', 'call-out') },
+        offers: { ghana: gh(180, 'Ghana', 'call-out'), canada: ca(110, 'Canada', 'call-out') },
         details: ['Fault finding', 'Safe, tidy work'],
       },
       {
@@ -521,7 +521,7 @@ export const services: Service[] = [
         description: 'Servicing, gas top-ups and repairs for air conditioners, fridges and freezers.',
         tag: 'Cooling',
         imageFocus: '45% 40%', // his smile + the screwdriver at the AC panel (they are far apart in the square thumbnail)
-        offers: { ghana: gh(260, 'Afienya', 'per visit'), canada: ca(125, 'Edmonton', 'per visit') },
+        offers: { ghana: gh(260, 'Ghana', 'per visit'), canada: ca(125, 'Canada', 'per visit') },
         details: ['Servicing & gas', 'Home & shop units'],
       },
       {
@@ -530,7 +530,7 @@ export const services: Service[] = [
         description: 'Cracked screens, batteries, charging ports and software issues.',
         tag: 'Devices',
         imageFocus: '30% 50%', // the open circuit board + tweezers (the screwdriver at the right is the part cropped in the square thumbnail)
-        offers: { ghana: gh(120, 'Afienya', 'diagnosis'), canada: ca(70, 'Edmonton', 'diagnosis') },
+        offers: { ghana: gh(120, 'Ghana', 'diagnosis'), canada: ca(70, 'Canada', 'diagnosis') },
         details: ['Screens & batteries', 'Same-day options'],
       },
       {
@@ -539,7 +539,7 @@ export const services: Service[] = [
         description: 'A mechanic comes to you for diagnostics, servicing and common repairs.',
         tag: 'Vehicles',
         imageFocus: '47% 50%', // his face + the wrench above him, centred
-        offers: { ghana: gh(320, 'Afienya', 'call-out'), canada: ca(125, 'Edmonton', 'call-out') },
+        offers: { ghana: gh(320, 'Ghana', 'call-out'), canada: ca(125, 'Canada', 'call-out') },
         details: ['Mobile service', 'Diagnostics & servicing'],
       },
       {
@@ -548,7 +548,7 @@ export const services: Service[] = [
         description: 'Washing machines, cookers, microwaves, TVs and other household appliances.',
         tag: 'Appliances',
         imageFocus: '70% 50%', // the washer drum + his face and the control panel he is pointing at (wide photo)
-        offers: { ghana: gh(200, 'Afienya', 'per visit'), canada: ca(100, 'Edmonton', 'per visit') },
+        offers: { ghana: gh(200, 'Ghana', 'per visit'), canada: ca(100, 'Canada', 'per visit') },
         details: ['Washers, cookers, TVs', 'Parts sourced locally'],
       },
     ],
@@ -564,7 +564,7 @@ export const services: Service[] = [
     icon: 'utensils',
     imageFocus: '35% 40%', // keeps as many of the four friends' faces in frame as the narrower crops allow
     intro: [
-      'From smoky jollof to crispy poutine, Good to Eat connects you with restaurants and home-chef kitchens serving the dishes you crave in Afienya and Edmonton.',
+      'From smoky jollof to crispy poutine, Good to Eat connects you with restaurants and home-chef kitchens serving the dishes you crave in Ghana and Canada.',
       'Pick a dish and your area. We introduce you to a nearby vendor and you confirm the menu, price and pick-up or delivery directly.',
     ],
     steps: [
@@ -583,7 +583,7 @@ export const services: Service[] = [
         title: 'Jollof rice & grilled chicken',
         description: 'Smoky party-style jollof with spiced grilled chicken, shito and salad.',
         tag: 'Ghanaian classic',
-        offers: { ghana: gh(85, 'Afienya', 'per plate'), canada: ca(19, 'Edmonton', 'per plate') },
+        offers: { ghana: gh(85, 'Ghana', 'per plate'), canada: ca(19, 'Canada', 'per plate') },
         vendor: 'Sample restaurant kitchen',
       },
       {
@@ -591,7 +591,7 @@ export const services: Service[] = [
         title: 'Waakye',
         description: 'Rice and beans with spaghetti, gari, egg, fish or meat and the full works.',
         tag: 'Street-food favourite',
-        offers: { ghana: gh(45, 'Afienya', 'per plate') },
+        offers: { ghana: gh(45, 'Ghana', 'per plate') },
         vendor: 'Sample home-chef kitchen',
       },
       {
@@ -599,7 +599,7 @@ export const services: Service[] = [
         title: 'Banku & tilapia',
         description: 'Fermented corn-and-cassava banku with grilled tilapia, pepper sauce and onions.',
         tag: 'Grill & fish',
-        offers: { ghana: gh(120, 'Afienya', 'per plate') },
+        offers: { ghana: gh(120, 'Ghana', 'per plate') },
         vendor: 'Sample grill spot',
       },
       {
@@ -607,7 +607,7 @@ export const services: Service[] = [
         title: 'Kelewele',
         description: 'Ginger-spiced fried plantain cubes - sweet, spicy and perfect with groundnuts.',
         tag: 'Snack',
-        offers: { ghana: gh(30, 'Afienya', 'per portion'), canada: ca(9, 'Edmonton', 'per portion') },
+        offers: { ghana: gh(30, 'Ghana', 'per portion'), canada: ca(9, 'Canada', 'per portion') },
         vendor: 'Sample snack stall',
       },
       {
@@ -615,7 +615,7 @@ export const services: Service[] = [
         title: 'Poutine',
         description: 'Crispy fries, squeaky cheese curds and hot gravy - a Canadian comfort classic.',
         tag: 'Canadian classic',
-        offers: { canada: ca(12, 'Edmonton', 'per serving') },
+        offers: { canada: ca(12, 'Canada', 'per serving') },
         vendor: 'Sample diner',
       },
       {
@@ -623,7 +623,7 @@ export const services: Service[] = [
         title: 'Suya skewers',
         description: 'Peppery grilled beef skewers with yaji spice, sliced onions and tomatoes.',
         tag: 'Grill',
-        offers: { ghana: gh(60, 'Afienya', 'per 5 skewers'), canada: ca(16, 'Edmonton', 'per 5 skewers') },
+        offers: { ghana: gh(60, 'Ghana', 'per 5 skewers'), canada: ca(16, 'Canada', 'per 5 skewers') },
         vendor: 'Sample grill vendor',
       },
     ],
@@ -634,12 +634,12 @@ export const services: Service[] = [
     slug: 'buy-any-car',
     title: 'Buy Any Car',
     shortTitle: 'Buy Any Car',
-    summary: 'Find a quality second-hand car from local sellers in Afienya and Edmonton.',
+    summary: 'Find a quality second-hand car from local sellers in Ghana and Canada.',
     accent: 'blue',
     icon: 'car',
     imageFocus: '55% 30%', // keeps the smiling face + the raised car key in frame in every crop (page hero, home tile, spotlight)
     intro: [
-      'Buying a car is a big decision. R&B connects you with local sellers of second-hand cars, SUVs and pickups in Afienya and Edmonton, so you can compare options and talk to sellers directly.',
+      'Buying a car is a big decision. R&B connects you with local sellers of second-hand cars, SUVs and pickups in Ghana and Canada, so you can compare options and talk to sellers directly.',
       'Tell us your budget, body type and city. We introduce you to sellers with matching vehicles; you agree viewing, price and paperwork directly.',
     ],
     steps: [
@@ -658,7 +658,7 @@ export const services: Service[] = [
         title: 'Toyota Corolla',
         description: 'Fuel-efficient family saloon with a clean interior and full service history.',
         tag: 'Saloon',
-        offers: { ghana: gh(118000, 'Afienya') },
+        offers: { ghana: gh(118000, 'Ghana') },
         details: ['2016', '98,000 km', 'Automatic', 'Petrol'],
         imageFocus: '50% 55%',
       },
@@ -667,7 +667,7 @@ export const services: Service[] = [
         title: 'Honda Civic',
         description: 'Sporty, reliable compact with a smooth CVT and modern safety features.',
         tag: 'Saloon',
-        offers: { canada: ca(19500, 'Edmonton') },
+        offers: { canada: ca(19500, 'Canada') },
         details: ['2018', '82,000 km', 'Automatic (CVT)', 'Petrol'],
         imageFocus: '45% 50%',
       },
@@ -676,7 +676,7 @@ export const services: Service[] = [
         title: 'Hyundai Elantra',
         description: 'Comfortable and economical, popular with ride-hailing and families alike.',
         tag: 'Saloon',
-        offers: { ghana: gh(96000, 'Afienya') },
+        offers: { ghana: gh(96000, 'Ghana') },
         details: ['2017', '76,000 km', 'Automatic', 'Petrol'],
         imageFocus: '50% 75%', // tall photo: keep the car, not the sky
       },
@@ -685,7 +685,7 @@ export const services: Service[] = [
         title: 'Toyota RAV4',
         description: 'Spacious all-wheel-drive SUV, trusted for winter roads and long trips.',
         tag: 'SUV',
-        offers: { canada: ca(24900, 'Edmonton') },
+        offers: { canada: ca(24900, 'Canada') },
         details: ['2017', '112,000 km', 'Automatic', 'AWD'],
         imageFocus: '48% 50%',
       },
@@ -694,7 +694,7 @@ export const services: Service[] = [
         title: 'Nissan Rogue',
         description: 'Roomy crossover with a quiet cabin and comfortable ride.',
         tag: 'SUV',
-        offers: { canada: ca(17800, 'Edmonton') },
+        offers: { canada: ca(17800, 'Canada') },
         details: ['2016', '120,000 km', 'Automatic', 'AWD'],
         imageFocus: '100% 50%', // the front (grille + badge) is at the right edge of this photo
       },
@@ -703,7 +703,7 @@ export const services: Service[] = [
         title: 'Ford Ranger',
         description: 'Tough double-cab pickup for work, roads and rougher terrain.',
         tag: 'Pickup',
-        offers: { ghana: gh(185000, 'Afienya') },
+        offers: { ghana: gh(185000, 'Ghana') },
         details: ['2015', '140,000 km', 'Manual', 'Diesel'],
         imageFocus: '40% 50%',
       },
@@ -720,7 +720,7 @@ export const services: Service[] = [
     icon: 'key',
     imageFocus: '50% 36%', // both faces + the documents stay in frame in the wide (16:10) crops
     intro: [
-      'Looking for a home, a shop or an office for the long term? R&B connects you with local landlords and agents offering rentals and leases in Afienya and Edmonton.',
+      'Looking for a home, a shop or an office for the long term? R&B connects you with local landlords and agents offering rentals and leases in Ghana and Canada.',
       'Share what you need, your budget and preferred area. We introduce you to matching landlords and you agree viewing, terms and lease details directly.',
     ],
     steps: [
@@ -739,7 +739,7 @@ export const services: Service[] = [
         title: 'Two-bedroom apartment',
         description: 'Secure gated apartment with water storage, parking and reliable internet nearby.',
         tag: 'Apartment',
-        offers: { ghana: gh(6500, 'Afienya', 'per month') },
+        offers: { ghana: gh(6500, 'Ghana', 'per month') },
         details: ['12-month lease', '2 beds', '2 baths'],
         imageFocus: '15% 50%', // the man on the sofa is at the left of this photo
       },
@@ -748,7 +748,7 @@ export const services: Service[] = [
         title: 'Family townhouse',
         description: 'Three-bedroom townhouse in a quiet estate with a compound and security.',
         tag: 'Townhouse',
-        offers: { ghana: gh(5200, 'Afienya', 'per month') },
+        offers: { ghana: gh(5200, 'Ghana', 'per month') },
         details: ['12-month lease', '3 beds', '2 baths'],
         imageFocus: '75% 40%', // keeps all three faces in the square phone thumbnail
       },
@@ -757,7 +757,7 @@ export const services: Service[] = [
         title: 'Street-front shop space',
         description: 'Ground-floor retail unit with good foot traffic and shutter security.',
         tag: 'Shop space',
-        offers: { ghana: gh(4800, 'Afienya', 'per month') },
+        offers: { ghana: gh(4800, 'Ghana', 'per month') },
         details: ['24-month lease', '45 m²'],
       },
       {
@@ -765,7 +765,7 @@ export const services: Service[] = [
         title: 'Private small office',
         description: 'Furnished private office for 2-4 people with meeting-room access.',
         tag: 'Office',
-        offers: { canada: ca(1850, 'Edmonton', 'per month') },
+        offers: { canada: ca(1850, 'Canada', 'per month') },
         details: ['12-month lease', 'Up to 4 desks'],
         imageFocus: '80% 45%',
       },
@@ -774,7 +774,7 @@ export const services: Service[] = [
         title: 'Co-living room',
         description: 'Furnished private bedroom in a shared house with utilities and Wi-Fi included.',
         tag: 'Co-living',
-        offers: { canada: ca(950, 'Edmonton', 'per month') },
+        offers: { canada: ca(950, 'Canada', 'per month') },
         details: ['6-month lease', 'Utilities included'],
         imageFocus: '42% 50%', // the room: window light, the couple and the bed
       },
@@ -783,7 +783,7 @@ export const services: Service[] = [
         title: 'Light-industrial warehouse',
         description: 'Clear-span warehouse unit with a loading door, yard and office space.',
         tag: 'Warehouse',
-        offers: { canada: ca(3400, 'Edmonton', 'per month') },
+        offers: { canada: ca(3400, 'Canada', 'per month') },
         details: ['36-month lease', '280 m²'],
       },
     ],
@@ -837,7 +837,7 @@ export const services: Service[] = [
         title: 'Airport transfer',
         description: 'Meet-and-greet pick-ups and drop-offs, with flight-time monitoring.',
         tag: 'R&B Runner',
-        offers: { ghana: gh(240, 'Afienya to Kotoka (ACC)', 'per trip'), canada: ca(68, 'Edmonton - International (YEG)', 'per trip') },
+        offers: { ghana: gh(240, 'Ghana - Kotoka Airport (ACC)', 'per trip'), canada: ca(68, 'Canada - Airport (YEG)', 'per trip') },
         details: ['Door to terminal', 'Luggage friendly'],
       },
       {
@@ -845,7 +845,7 @@ export const services: Service[] = [
         title: 'City ride',
         description: 'Quick, everyday rides across town, whenever you need to be somewhere.',
         tag: 'R&B Ride',
-        offers: { ghana: gh(35, 'Afienya', 'per ride'), canada: ca(13, 'Edmonton', 'per ride') },
+        offers: { ghana: gh(35, 'Ghana', 'per ride'), canada: ca(13, 'Canada', 'per ride') },
         details: ['On-demand', 'Short & medium trips'],
       },
       {
@@ -853,7 +853,7 @@ export const services: Service[] = [
         title: 'Intercity trip',
         description: 'Comfortable long-distance rides to other cities with experienced drivers.',
         tag: 'R&B Runner',
-        offers: { ghana: gh(1300, 'From Afienya', 'per trip'), canada: ca(430, 'From Edmonton', 'per trip') },
+        offers: { ghana: gh(1300, 'Ghana', 'per trip'), canada: ca(430, 'Canada', 'per trip') },
         details: ['Pre-booked', 'Door to door'],
       },
       {
@@ -861,7 +861,7 @@ export const services: Service[] = [
         title: 'Same-day parcel',
         description: 'Pick-up from your door and delivery across the city on the same day.',
         tag: 'R&B Parcel Express',
-        offers: { ghana: gh(45, 'Afienya', 'per parcel'), canada: ca(16, 'Edmonton', 'per parcel') },
+        offers: { ghana: gh(45, 'Ghana', 'per parcel'), canada: ca(16, 'Canada', 'per parcel') },
         details: ['Door-to-door', 'Same-day'],
       },
       {
@@ -869,7 +869,7 @@ export const services: Service[] = [
         title: 'Scheduled pick-up',
         description: 'Book a ride or parcel collection for a set time - great for early starts.',
         tag: 'R&B Ride',
-        offers: { ghana: gh(60, 'Afienya', 'per pick-up'), canada: ca(22, 'Edmonton', 'per pick-up') },
+        offers: { ghana: gh(60, 'Ghana', 'per pick-up'), canada: ca(22, 'Canada', 'per pick-up') },
         details: ['Book ahead', 'Recurring options'],
       },
       {
@@ -877,7 +877,7 @@ export const services: Service[] = [
         title: 'Business courier',
         description: 'Regular document and parcel runs for shops, offices and online sellers.',
         tag: 'R&B Parcel Express',
-        offers: { ghana: gh(280, 'Afienya', 'per week'), canada: ca(95, 'Edmonton', 'per week') },
+        offers: { ghana: gh(280, 'Ghana', 'per week'), canada: ca(95, 'Canada', 'per week') },
         details: ['Weekly plans', 'Multiple stops'],
       },
     ],

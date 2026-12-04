@@ -100,7 +100,7 @@ export function WhySection() {
         </div>
 
         {/* Stats counters */}
-        <dl className="mt-8 grid grid-cols-2 gap-y-6 border-t border-white/10 pt-8 md:mt-16 md:gap-y-10 md:pt-12 lg:grid-cols-4">
+        <dl className="mt-8 grid grid-cols-2 gap-y-6 border-t border-white/10 pt-8 md:mt-16 md:gap-y-10 md:pt-12 lg:grid-cols-3">
           {home.stats.items.map((s) => (
             <div key={s.label} className="flex flex-col-reverse justify-end">
               <dt className="mt-2 text-xs font-semibold uppercase tracking-[0.14em] text-white/60 md:mt-3 md:text-sm">{s.label}</dt>

@@ -3,7 +3,7 @@ import type { ServiceSlug } from './types'
 /** Copy for the Home page and shared section headings. Components must not hardcode copy. */
 export const home = {
   hero: {
-    eyebrow: 'Afienya  ·  Edmonton',
+    eyebrow: 'Ghana  ·  Canada',
     // The headline is set on three lines; `emphasis` lines are shown in italic brand blue.
     titleParts: [
       { text: 'Everything you need', emphasis: false },
@@ -79,7 +79,7 @@ export const home = {
 
   map: {
     eyebrow: 'Where we operate',
-    title: 'Local in Afienya. Local in Edmonton.',
+    title: 'Local in Ghana. Local in Canada.',
     subtitle: 'Switch countries to see where to find us.',
     directions: 'Get directions',
     openInMaps: 'Open in Google Maps',
@@ -114,7 +114,7 @@ export const home = {
       {
         icon: 'map-pin',
         title: 'Truly local',
-        text: 'Real providers in Afienya, Ghana and Edmonton, Canada.',
+        text: 'Real providers in Ghana and Canada.',
       },
     ] as { icon: 'handshake' | 'coins' | 'shield' | 'map-pin'; title: string; text: string; desktopOnly?: boolean }[],
     feeBox: {
@@ -132,7 +132,6 @@ export const home = {
     items: [
       { value: 11, suffix: '', label: 'Service categories' },
       { value: 2, suffix: '', label: 'Countries' },
-      { value: 2, suffix: '', label: 'Launch cities' },
       { value: 3, suffix: '', label: 'Apps in the R&B family' },
     ],
   },

@@ -39,7 +39,7 @@ export const ui = {
   servicesMenu: 'Services',
   menuOpen: 'Open menu',
   menuClose: 'Close menu',
-  footerBlurb: 'All in one app. Connecting people in Afienya, Ghana and Edmonton, Canada with trusted local providers.',
+  footerBlurb: 'All in one app. Connecting people in Ghana and Canada with trusted local providers.',
   footerFee: 'R&B is a connector, not the provider. No booking fee for customers.',
   footerCopyright: 'R&B Services Online. All rights reserved.',
   footerApps: 'The R&B apps',

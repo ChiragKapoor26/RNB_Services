@@ -31,13 +31,12 @@ export function homeJsonLd() {
       ...locations.map((l) => ({
         '@type': 'LocalBusiness',
         '@id': `${company.url}/#${l.id}`,
-        name: `${company.shortName} - ${l.city}`,
+        name: `${company.shortName} - ${l.country}`,
         url: company.url,
         image: `${company.url}/brand/rnb-main.png`,
         parentOrganization: { '@id': `${company.url}/#org` },
         address: {
           '@type': 'PostalAddress',
-          addressLocality: l.city,
           addressCountry: countryCode[l.id],
         },
         // only publish coordinates / phone once the client has confirmed real details

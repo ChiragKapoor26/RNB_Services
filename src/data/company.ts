@@ -13,18 +13,14 @@ export const company = {
   url: 'https://rnbservices.online',
   tagline: 'All in one app',
   description:
-    'R&B Services connects everyday people in Afienya, Ghana and Edmonton, Canada with trusted local providers - supplies, professionals, repairs, food, cars, rentals and rides - with no booking fee for customers.',
+    'R&B Services connects everyday people in Ghana and Canada with trusted local providers - supplies, professionals, repairs, food, cars, rentals and rides - with no booking fee for customers.',
 
   /** How R&B makes money (client-confirmed) - used by the bot; keep the site copy in line with it */
   feeConcept:
     "R&B is a connector, not the provider. Booking is free for customers. Sellers and drivers pay R&B a commission, and other service providers, such as repair workers and artisans, pay a connection fee to sell their services on the platform. The provider's own price is agreed directly with you.",
 
-  countries: ['Ghana', 'Canada'] as const,
   /** The ONLY places services are offered (client-confirmed) */
-  cities: {
-    ghana: ['Afienya'],
-    canada: ['Edmonton'],
-  } satisfies Record<CountryCode, string[]>,
+  countries: ['Ghana', 'Canada'] as const,
 
   // TODO(client): supply real contact details
   contact: {

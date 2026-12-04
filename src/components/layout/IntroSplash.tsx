@@ -34,7 +34,7 @@ const FAILSAFE_MS = intro.maxAssetWaitMs + 5000
 /** "R&B Services Online" -> big wordmark "R&B" + small line "Services Online" */
 const [mark, ...nameWords] = company.name.split(' ')
 const subName = nameWords.join(' ')
-const tagline = [company.tagline, ...company.cities.ghana, ...company.cities.canada].join(' · ')
+const tagline = [company.tagline, ...company.countries].join(' · ')
 
 /**
  * Resting pose of each app card in the fan - mirrors the Hero's static fan:

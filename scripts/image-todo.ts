@@ -16,7 +16,7 @@ const searchHints: Record<string, string> = {
   'health-wellness': 'Black woman doctor, physiotherapist with patient, telehealth consultation',
   'artisan-carpenter': 'African carpenter workshop, tiler at work, welder making gate, Black craftsman',
   events: 'African wedding decor, traditional wedding Ghana, balloon arch, DJ and MC',
-  'property-booking': 'modern apartment interior, apartment in Ghana, Edmonton condo, townhouse exterior',
+  'property-booking': 'modern apartment interior, apartment in Ghana, Canada condo, townhouse exterior',
   'fixit-now': 'Black plumber, electrician repairing, phone repair technician, mobile mechanic',
   'good-to-eat': 'jollof rice, waakye, banku and tilapia, kelewele, poutine, suya skewers, Black chef cooking',
   'buy-any-car': 'Toyota Corolla, Honda Civic, Hyundai Elantra, Toyota RAV4, Nissan Rogue, Ford Ranger',

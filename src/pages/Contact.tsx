@@ -73,7 +73,7 @@ export default function Contact() {
                   {locations.map((l) => (
                     <li key={l.id}>
                       <p className="text-xs font-bold uppercase tracking-[0.2em] text-sun">{l.label}</p>
-                      <p className="mt-1 text-lg font-semibold">{l.city}, {l.country}</p>
+                      <p className="mt-1 text-lg font-semibold">{l.country}</p>
                       <p className="mt-2 flex gap-2 text-[15px] text-white/75">
                         <MapPin size={16} className="mt-1 shrink-0" aria-hidden="true" />
                         {l.address}
