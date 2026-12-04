@@ -63,7 +63,7 @@ export const ui = {
     from: 'from',
     onlyIn: 'Available in',
     related: 'More services',
-    subServicesTitle: 'Three services, one network',
+    subServicesTitle: 'Four services, one network',
     featuredApp: 'Drivers use the R&B Runner app',
   },
 }

@@ -22,6 +22,7 @@ export type IconName =
   | 'user'
   | 'cart'
   | 'parcel'
+  | 'truck'
   | 'map-pin'
   | 'shield'
   | 'coins'

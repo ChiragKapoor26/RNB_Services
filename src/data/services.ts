@@ -794,7 +794,7 @@ export const services: Service[] = [
     slug: 'rides-and-parcels',
     title: 'Rides & Parcels',
     shortTitle: 'Rides & Parcels',
-    summary: 'R&B Runner, R&B Ride and R&B Parcel Express - moving people and packages.',
+    summary: 'R&B Runner, R&B Ride, R&B Parcel Express and Loading Trucks - moving people and goods.',
     accent: 'orange',
     icon: 'taxi',
     featuredApp: 'runner',
@@ -805,11 +805,11 @@ export const services: Service[] = [
       height: 500,
     },
     intro: [
-      'Need to get somewhere - or get something delivered? Rides & Parcels brings together three R&B services: R&B Runner for classic taxi rides, R&B Ride for everyday trips and R&B Parcel Express for home parcel pick-up and delivery.',
+      'Need to get somewhere - or get something delivered or moved? Rides & Parcels brings together four R&B services: R&B Runner for classic taxi rides, R&B Ride for everyday trips, R&B Parcel Express for home parcel pick-up and delivery, and Loading Trucks for heavy or bulky loads.',
       'Request a ride or parcel and we connect you with a nearby driver from the R&B Runner app network. You agree the fare directly with the driver.',
     ],
     steps: [
-      { title: 'Tell us where', text: 'Choose a ride or a parcel, then add your pick-up and drop-off.' },
+      { title: 'Tell us where', text: 'Choose a ride, a parcel or a loading truck, then add your pick-up and drop-off.' },
       { title: 'Meet your driver', text: 'We connect you with a nearby R&B driver or courier.' },
       { title: 'Agree & go', text: 'Confirm the fare with the driver - with no booking fee.' },
     ],
@@ -829,6 +829,11 @@ export const services: Service[] = [
         name: 'R&B Parcel Express',
         description: 'Home parcel pick-up and delivery, same-day or scheduled, for people and businesses.',
         icon: 'parcel',
+      },
+      {
+        name: 'Loading Trucks',
+        description: 'Hire a truck and driver to move furniture, goods, building materials and other heavy or bulky loads.',
+        icon: 'truck',
       },
     ],
     items: [

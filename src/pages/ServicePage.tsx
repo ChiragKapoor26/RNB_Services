@@ -203,7 +203,8 @@ export default function ServicePage() {
             <h2 id="sub-title" className="text-3xl font-semibold text-ink sm:text-4xl md:text-5xl">
               {ui.service.subServicesTitle}
             </h2>
-            <ul className="mt-5 grid gap-3 md:mt-10 md:grid-cols-3 md:gap-5">
+            {/* phones: stacked rows; tablet: 2 x 2; wide desktop: one row of four */}
+            <ul className="mt-5 grid gap-3 md:mt-10 md:grid-cols-2 md:gap-5 xl:grid-cols-4">
               {service.subServices.map((s) => (
                 <li key={s.name} className="flex gap-4 rounded-[22px] bg-taxi-soft p-4 md:block md:rounded-[28px] md:p-7">
                   <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-taxi text-ink md:h-12 md:w-12 md:rounded-2xl">
