@@ -10,6 +10,7 @@ import { useCountry } from '@/context/countryContext'
 import { accentStyles } from '@/lib/accent'
 import { cn } from '@/lib/cn'
 import { enquiryHref, sortItemsForCountry } from '@/lib/format'
+import { getServiceLogo } from '@/lib/images'
 import { breadcrumbJsonLd } from '@/lib/jsonld'
 import { ItemCard } from '@/components/cards/ItemCard'
 import { Seo } from '@/components/layout/Seo'
@@ -79,9 +80,13 @@ export default function ServicePage() {
                 <li aria-current="page" className="font-semibold text-ink">{service.shortTitle}</li>
               </ol>
             </nav>
-            <span className={cn('mb-4 inline-flex h-12 w-12 items-center justify-center rounded-2xl md:mb-5 md:h-14 md:w-14', accent.soft)}>
-              <Icon name={service.icon} size={26} />
-            </span>
+            <div className="mb-4 flex items-center gap-3 md:mb-5 md:gap-4">
+              <span className={cn('inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl md:h-14 md:w-14', accent.soft)}>
+                <Icon name={service.icon} size={26} />
+              </span>
+              {/* the app's logo is the hero tile on the right; this just says which app it is */}
+              {featuredApp && <span className="text-sm font-semibold leading-snug text-ink md:text-base">{ui.service.featuredApp}</span>}
+            </div>
             <h1 id="service-title" className="text-balance text-4xl font-semibold text-ink sm:text-6xl lg:text-7xl">
               {service.title}
             </h1>
@@ -112,13 +117,9 @@ export default function ServicePage() {
               height={800}
               priority
               focus={service.imageFocus}
+              logo={getServiceLogo(service)}
+              logoSizes="(min-width: 768px) 520px, 240px"
             />
-            {featuredApp && (
-              <div className="absolute bottom-4 left-4 flex items-center gap-3 rounded-2xl bg-white/95 p-2.5 pr-4 shadow-xl backdrop-blur">
-                <img src={featuredApp.logoSmall} alt={`${featuredApp.name} logo`} width={64} height={56} className="h-14 w-16 rounded-xl object-cover" />
-                <span className="text-sm font-semibold text-ink">{ui.service.featuredApp}</span>
-              </div>
-            )}
           </m.div>
         </div>
       </section>

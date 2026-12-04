@@ -4,6 +4,7 @@ import { ui } from '@/data/nav'
 import type { Service } from '@/data/types'
 import { accentStyles } from '@/lib/accent'
 import { cn } from '@/lib/cn'
+import { getServiceLogo } from '@/lib/images'
 import { Icon } from '@/components/ui/Icon'
 import { SmartImage } from '@/components/ui/SmartImage'
 import { TiltCard3D } from './TiltCard3D'
@@ -34,6 +35,7 @@ export function ServiceCard({ service, index }: { service: Service; index: numbe
             width={640}
             height={400}
             focus={service.imageFocus}
+            logo={getServiceLogo(service)}
           />
         </div>
         <div className="mt-3 flex flex-1 flex-col px-0.5 [transform:translateZ(20px)] md:mt-5 md:px-1">

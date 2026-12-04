@@ -75,7 +75,7 @@ export interface Service {
   notice?: { title: string; text: string }
   /** Sub-brands (Rides & Parcels) */
   subServices?: { name: string; description: string; icon: IconName }[]
-  /** Which app logo to feature on this service page */
+  /** Which app logo to feature on this service page - also used as its cover tile on the Home cards */
   featuredApp?: 'runner' | 'seller' | 'user'
   /** Wide promo artwork shown uncropped under the intro. It carries its own text, so `alt` must repeat it. */
   banner?: { src: string; alt: string; width: number; height: number }

@@ -1,4 +1,4 @@
-import { getServiceImage } from '@/lib/images'
+import { getServiceImage, type ServiceLogo } from '@/lib/images'
 import { accentStyles } from '@/lib/accent'
 import { cn } from '@/lib/cn'
 import type { Accent, IconName } from '@/data/types'
@@ -19,13 +19,18 @@ interface Props {
   iconAlign?: 'center' | 'top'
   /** CSS object-position for real photos (keeps faces in frame when the box crops the image) */
   focus?: string
+  /** An app logo to show on the branded tile instead of the icon (see getServiceLogo). A real photo still wins. */
+  logo?: ServiceLogo
+  /** rendered width of the logo, for srcSet selection - the default suits the small card tiles */
+  logoSizes?: string
 }
 
 /**
  * Renders the real photo when one exists in the image manifest, otherwise a clean branded
- * placeholder (see IMAGE_TODO.md). Width/height are always set so there is no layout shift.
+ * tile (see IMAGE_TODO.md): the app logo when `logo` is given, else the service icon.
+ * Width/height are always set so there is no layout shift.
  */
-export function SmartImage({ slug, name, alt, accent, icon, width, height, className, priority, iconAlign = 'center', focus }: Props) {
+export function SmartImage({ slug, name, alt, accent, icon, width, height, className, priority, iconAlign = 'center', focus, logo, logoSizes = '220px' }: Props) {
   const src = getServiceImage(slug, name)
   const style = { aspectRatio: `${width} / ${height}` }
 
@@ -41,6 +46,36 @@ export function SmartImage({ slug, name, alt, accent, icon, width, height, class
         style={focus ? { ...style, objectPosition: focus } : style}
         className={cn('h-full w-full object-cover', className)}
       />
+    )
+  }
+
+  if (logo) {
+    // The logo files are flattened onto white, so `mix-blend-multiply` over the tinted tile makes the
+    // white disappear and leaves the mark sitting on the soft accent colour (no white box around it).
+    return (
+      <div
+        style={style}
+        className={cn(
+          'relative isolate flex h-full w-full justify-center overflow-hidden',
+          accentStyles[accent].soft,
+          iconAlign === 'top' ? 'items-start pt-[5%]' : 'items-center',
+          className,
+        )}
+      >
+        <div aria-hidden="true" className="absolute inset-0 bg-[radial-gradient(circle_at_25%_20%,rgba(255,255,255,0.7),transparent_60%)]" />
+        <img
+          src={logo.src}
+          srcSet={logo.srcSet}
+          sizes={logoSizes}
+          // a decorative clone (alt="") stays decorative
+          alt={alt === '' ? '' : logo.alt}
+          width={480}
+          height={416}
+          loading={priority ? 'eager' : 'lazy'}
+          decoding="async"
+          className={cn('relative w-auto mix-blend-multiply', iconAlign === 'top' ? 'h-[38%]' : 'h-[94%]')}
+        />
+      </div>
     )
   }
 

@@ -5,6 +5,7 @@ import { home } from '@/data/home'
 import { getService } from '@/data/services'
 import type { Service } from '@/data/types'
 import { cn } from '@/lib/cn'
+import { getServiceLogo } from '@/lib/images'
 import { Icon } from '@/components/ui/Icon'
 import { SectionHeading } from '@/components/ui/SectionHeading'
 import { SmartImage } from '@/components/ui/SmartImage'
@@ -88,6 +89,7 @@ export function SpotlightCarousel() {
                           height={1100}
                           iconAlign="top"
                           focus={s.imageFocus}
+                          logo={getServiceLogo(s)}
                           className="!aspect-auto h-full"
                         />
                       </div>
