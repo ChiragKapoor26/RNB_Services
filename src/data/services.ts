@@ -27,7 +27,7 @@ export const services: Service[] = [
     summary: 'Cement, roofing, tools, paint and fittings from suppliers near your site.',
     accent: 'amber',
     icon: 'hardhat',
-    imageFocus: '50% 0%', // top-aligned: his head is only ~3% from the top of this photo, so the wide (16:10) crops must not trim the top
+    imageFocus: '68% 0%', // 16:9 site photo: both workers sit at ~55-82% across with hard hats at the very top, so bias right and never trim the top
     intro: [
       'Building or renovating should not mean driving across town comparing prices. R&B connects you with trusted local suppliers of cement, roofing, tools, paint, plumbing and electrical materials in Ghana and Canada.',
       'Tell us what you need and where your site is. We introduce you to nearby suppliers so you can confirm stock, price and delivery directly with them.',

@@ -42,9 +42,10 @@ Hero photos supplied for ten services (Property Booking, Fix it Now, Health & We
 > unknown source. Five show identifiable people (`legal-consultation` shows only hands) - confirm the licences and that the
 > people agreed to their use when you replace them. They are shown as illustrative images, so never caption them as real
 > providers or clients.
-> The Building Supplies hero has only a very faint watermark across the shirt (it looks like Dreamstime's wordmark and swirl logo;
-> barely visible at normal size). Its source is unknown and it shows an identifiable person (a man posing in a hardware store):
-> confirm the licence and that he agreed to its use, or replace it. It is also the first card of the desktop spotlight carousel.
+> The Building Supplies hero (replaced 2026-12-04) is a construction-site scene of two workers in hard hats reading a plan beside
+> stacked rebar, blocks, bricks and cement bags. No watermark is visible at normal size, but its source is unknown and it shows
+> identifiable people: confirm the licence and that they agreed to its use, or replace it. The bags carry a made-up-looking brand
+> ("GENT 50kg"), so check it is not a real mark. It is also the first card of the desktop spotlight carousel.
 > The six Building Supplies listing photos have no watermark (checked with local-contrast enhancement) but an unknown source; they
 > look like online-shop / supplier product photos. Four things to know: `cement-50kg` shows a real brand (Empire Cement, "GS
 > 1118-1:2024", "Made in Ghana") next to a sample price, and it also appears beside the Edmonton / CA$ price when the Canada toggle is
@@ -85,7 +86,7 @@ Hero photos supplied for ten services (Property Booking, Fix it Now, Health & We
 > hero is a portrait photo of 480 x 640 px (about 1.2x enlarged in the desktop hero spot and cropped top and bottom), and the
 > Property Booking listing photos are 547-733 px wide. The Professional Services
 > hero is 525 x 350 px (about 1.3x enlarged in the desktop hero spot), the Buy Any Car and Good to Eat heroes are 678 x 452 px and
-> the Building Supplies hero is 800 x 533 px (sharp on standard screens). The other listing photos are 400-611 px (Health &
+> the Building Supplies hero is 738 x 414 px (sharp on standard screens, soft on retina). The other listing photos are 400-611 px (Health &
 > Wellness), 494-700 px (cars), 540-693 px (Rent & Lease), 468-738 px (Events), 440-738 px (Good to Eat), 547-678 px (Professional
 > Services) and 451-680 px (Building Supplies) wide. The Fix it Now listing photos are 539-678 px wide. The Artisan & Carpenter listing photos are 365-678 px wide (`welding-metal-gates`
 > is a portrait photo only 365 x 547 px, so it is the softest and is cropped hardest in the landscape card). Everything looks soft on high-density (retina) screens. Listing cards need
@@ -119,7 +120,7 @@ Hero photos supplied for ten services (Property Booking, Fix it Now, Health & We
 | `rent-and-lease/hero.webp` | `14.jpg` | Rent & Lease | Unknown source (supplied by client); no watermark; only 239 x 192 px | **Not confirmed - replace with licensed copy** |
 | `events/hero.webp` | `21.webp` | Event Decor & Event Planning | Unknown source (supplied by client); no watermark; professional event photo of an identifiable person | **Not confirmed - confirm the licence and the person's consent, or replace** |
 | `good-to-eat/hero.webp` | `28.jpg` | Good to Eat | Vecteezy preview (tiled watermarks across the whole photo; supplied by client) | **Not confirmed - replace with licensed copy** |
-| `building-supplies/hero.webp` | `43.webp` | Building Supplies & Home Hardware | Unknown source (supplied by client); very faint watermark across the shirt (looks like Dreamstime); identifiable person | **Not confirmed - confirm the licence and the person's consent, or replace** |
+| `building-supplies/hero.webp` | `1.jpg` (Dec 2026 replacement) | Building Supplies & Home Hardware | Unknown source (supplied by client); no watermark visible; construction-site scene with two identifiable people | **Not confirmed - confirm the licence and the people's consent, or replace** |
 | `professional-services/hero.webp` | `35.jpg` | Professional Services | Unknown source (supplied by client); no watermark; team portrait of identifiable people | **Not confirmed - confirm the licence and the people's consent, or replace** |
 | `professional-services/accountant-tax.webp` | `41.jpg` | Professional Services: Accountant & tax filing | Unknown source (supplied by client); no watermark; staged business meeting with identifiable people | **Not confirmed - replace with licensed copy** |
 | `professional-services/legal-consultation.webp` | `40.jpg` | Professional Services: Legal consultation | Unknown source (supplied by client); no watermark; gavel, scales and hands only (no faces) | **Not confirmed - replace with licensed copy** |
@@ -190,7 +191,7 @@ The six Good to Eat listing photos were supplied as `29.jpg` - `34.jpg`; the unm
 The Professional Services hero was supplied as `35.jpg`; the unmodified file is `_assets/photos/professional-services/hero.jpg`.
 The six Professional Services listing photos were supplied as `36.jpg` - `41.jpg`; the unmodified files sit in
 `_assets/photos/professional-services/` under their listing ids (see the "Supplied as" column).
-The Building Supplies hero was supplied as `43.webp`; the unmodified file is `_assets/photos/building-supplies/hero.webp`.
+The Building Supplies hero was replaced on 2026-12-04 with a client-supplied `1.jpg` (the earlier `43.webp` was removed); the unmodified file is `_assets/photos/building-supplies/hero.jpg`.
 The six Building Supplies listing photos were supplied as `44.jpg` - `49.jpg` (`45.webp` is a WebP); the unmodified files sit in
 `_assets/photos/building-supplies/` under their listing ids (see the "Supplied as" column).
 
