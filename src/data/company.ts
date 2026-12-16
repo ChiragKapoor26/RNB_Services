@@ -26,7 +26,7 @@ export const company = {
   contact: {
     email: '', // e.g. hello@rnbservices.online
     phone: '', // e.g. +233 ...
-    whatsapp: '', // international format, digits only, e.g. 233200000000
+    whatsapp: '233552029005', // Ghana WhatsApp. International format, digits only (no +, no 00)
   },
 
   social: {

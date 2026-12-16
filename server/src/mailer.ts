@@ -1,22 +1,77 @@
-import nodemailer, { type Transporter } from 'nodemailer'
+import { randomUUID } from 'node:crypto'
 import type { EnquiryInput } from '../../shared/enquirySchema'
 import { company, countryMeta } from '../../src/data/company'
 import { getService } from '../../src/data/services'
 import { config, emailConfigured } from './config'
 import { cleanMultiline, escapeHtml, oneLine } from './sanitize'
 
-let transporter: Transporter | null = null
+// Email goes out through Resend's HTTP API (https://resend.com/docs/api-reference/emails/send-email).
+// Plain fetch on purpose - the same way the DeepSeek call is made, and no extra dependency.
+const RESEND_URL = 'https://api.resend.com/emails'
+const REQUEST_TIMEOUT_MS = 10_000
 
-function getTransporter(): Transporter {
-  if (!transporter) {
-    transporter = nodemailer.createTransport({
-      host: config.smtp.host,
-      port: config.smtp.port,
-      secure: config.smtp.secure, // true for 465, false for 587 (STARTTLS)
-      auth: { user: config.smtp.user, pass: config.smtp.pass },
-    })
+interface ResendEmail {
+  from: string
+  to: string[]
+  reply_to?: string
+  subject: string
+  text: string
+  html: string
+}
+
+const sleep = (ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms))
+
+/** Human-readable failure for the server log. Never contains the visitor's details: e-mail addresses are masked. */
+async function describeFailure(res: Response): Promise<string> {
+  let name = 'error'
+  let message = ''
+  try {
+    const body = (await res.json()) as { name?: unknown; message?: unknown }
+    if (typeof body.name === 'string') name = body.name
+    if (typeof body.message === 'string') message = body.message
+  } catch {
+    /* not JSON */
   }
-  return transporter
+  const safe = oneLine(message.replace(/[^\s<>"'(),;]+@[^\s<>"'(),;]+/g, '[email]'), 200)
+  return `resend ${res.status} ${name}${safe ? `: ${safe}` : ''}`
+}
+
+/**
+ * POSTs one email to Resend. Retries once on a rate limit (Resend allows ~2 requests/second and we send 2 emails per
+ * enquiry), a 5xx or a network error. Both attempts share one Idempotency-Key, so a retry can never deliver a duplicate.
+ */
+async function sendViaResend(email: ResendEmail): Promise<void> {
+  const idempotencyKey = randomUUID()
+  for (let attempt = 1; ; attempt++) {
+    const last = attempt >= 2
+    let res: Response
+    try {
+      res = await fetch(RESEND_URL, {
+        method: 'POST',
+        headers: {
+          Authorization: `Bearer ${config.resend.apiKey}`,
+          'Content-Type': 'application/json',
+          'Idempotency-Key': idempotencyKey,
+        },
+        body: JSON.stringify(email),
+        signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
+      })
+    } catch (err) {
+      if (!last) {
+        await sleep(500)
+        continue
+      }
+      const e = err as Error & { cause?: { code?: string } }
+      throw new Error(`resend request failed: ${e.name}${e.cause?.code ? ` (${e.cause.code})` : ''}`, { cause: err })
+    }
+    if (res.ok) return
+    if (!last && (res.status === 429 || res.status >= 500)) {
+      const wait = Math.min(Number(res.headers.get('retry-after')) || 1, 2)
+      await sleep(wait * 1000)
+      continue
+    }
+    throw new Error(await describeFailure(res))
+  }
 }
 
 export function serviceLabel(slug: string): string {
@@ -31,7 +86,6 @@ const row = (label: string, value: string) =>
 /** Sends the enquiry to the client + a short auto-confirmation to the visitor. */
 export async function sendEnquiryEmails(data: EnquiryInput): Promise<void> {
   if (!emailConfigured) throw new Error('email_not_configured')
-  const t = getTransporter()
 
   // display name used in headers: single line, no angle brackets / quotes
   const name = oneLine(data.name, 100).replace(/[<>"]/g, '').trim() || 'Visitor'
@@ -73,10 +127,13 @@ export async function sendEnquiryEmails(data: EnquiryInput): Promise<void> {
     .filter((l, i, a) => l !== '' || a[i - 1] !== '')
     .join('\n')
 
-  await t.sendMail({
-    from: { name: `${company.shortName} website`, address: config.smtp.from },
-    to: config.clientEmail,
-    replyTo: { name, address: data.email },
+  // CLIENT_EMAIL may list several inboxes, separated by commas
+  const clientInboxes = config.clientEmail.split(',').map((a) => a.trim()).filter(Boolean)
+
+  await sendViaResend({
+    from: `${company.shortName} website <${config.resend.from}>`,
+    to: clientInboxes,
+    reply_to: data.email,
     subject: oneLine(`New enquiry: ${service} - ${name} (${country})`, 180),
     text,
     html,
@@ -84,9 +141,9 @@ export async function sendEnquiryEmails(data: EnquiryInput): Promise<void> {
 
   // 2) short auto-confirmation to the visitor (best effort - never fails the request)
   try {
-    await t.sendMail({
-      from: { name: company.name, address: config.smtp.from },
-      to: { name, address: data.email },
+    await sendViaResend({
+      from: `${company.name} <${config.resend.from}>`,
+      to: [data.email],
       subject: `We received your enquiry - ${company.shortName}`,
       text:
         `Hi ${name},\n\nThanks for contacting ${company.name}. We have received your enquiry about "${service}" ` +

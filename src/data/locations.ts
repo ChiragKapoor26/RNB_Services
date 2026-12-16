@@ -4,7 +4,8 @@ import type { OfficeLocation } from './types'
  * Office locations used by the "Where we operate" map, the contact page, the footer
  * and JSON-LD.
  *
- * TODO(client): phone numbers and opening hours are still needed for both offices.
+ * TODO(client): the Canada office still needs a phone number.
+ * Both offices: "Open 24 hours", as given by the client - confirm whether that is every day of the week.
  * The Ghana pin has no street address in Google Maps, so its address is the Plus Code.
  *
  * `mapUrl` (optional) is the office's own Google Maps share link. When set, the
@@ -16,8 +17,8 @@ export const locations: OfficeLocation[] = [
     country: 'Ghana',
     label: 'Ghana office',
     address: 'QXPJ+3J2 Afienya, Ghana',
-    phone: '', // TODO(client)
-    hours: 'Opening hours to be confirmed', // TODO(client) e.g. "Mon-Fri 9:00-17:00 GMT"
+    phone: '+233 55 219 1115',
+    hours: 'Open 24 hours',
     lat: 5.78514,
     lng: -0.018488,
     mapUrl: 'https://www.google.com/maps/search/?api=1&query=5.785140,-0.018488',
@@ -29,7 +30,7 @@ export const locations: OfficeLocation[] = [
     label: 'Canada office',
     address: '9008 51 Ave NW, Edmonton, AB T6E 5X4, Canada',
     phone: '', // TODO(client)
-    hours: 'Opening hours to be confirmed', // TODO(client) e.g. "Mon-Fri 9:00-17:00 MT"
+    hours: 'Open 24 hours',
     lat: 53.4890385,
     lng: -113.4645115,
     mapUrl: 'https://maps.app.goo.gl/3sTR8Xop77xMftGA7?g_st=ac',

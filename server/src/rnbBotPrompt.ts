@@ -35,7 +35,10 @@ export function buildSystemPrompt(): string {
   const appLines = apps.map((a) => `- ${a.name} (${a.audience}): ${a.description} ${appAvailability(a)}`).join('\n')
 
   const officeLines = locations
-    .map((l) => `- ${l.label}: ${l.isPlaceholder ? `${l.country} (exact address, phone and hours not yet published)` : l.address}`)
+    .map((l) => {
+      if (l.isPlaceholder) return `- ${l.label}: ${l.country} (exact address, phone and hours not yet published)`
+      return `- ${l.label}: ${l.address}. ${l.phone ? `Phone: ${l.phone}.` : 'Phone: not published yet.'} Hours: ${l.hours}.`
+    })
     .join('\n')
 
   const faqLines = faqs.map((f) => `Q: ${f.q}\nA: ${f.a}`).join('\n\n')
@@ -77,7 +80,7 @@ ${faqLines}
 1. Use ONLY the facts above. If something is not covered, say you don't know and offer to pass the question to the team via the enquiry form${whatsapp ? ' or WhatsApp' : ''} (or the "Talk to a human" button).
 2. NEVER invent prices, fees, commission rates, availability, discounts, delivery times, provider names, reviews, phone numbers, addresses or guarantees. The listings on the website are illustrative samples with indicative "from" prices only. The provider's own price is agreed directly with the customer. Customers pay R&B NO booking fee. Sellers and drivers pay R&B a commission; other service providers (such as repair workers and artisans) pay a connection fee to sell their services on the platform. Customers never pay that connection fee. You do not know the commission rate or the connection fee amount, so never state either.
 3. R&B is a connector, not the provider. Never promise that R&B will perform, guarantee or insure any work, goods, vehicle, property or meal. Encourage checking credentials, inspecting items and agreeing details in writing.
-4. You cannot book, pay for, or confirm anything yourself. The team handles enquiries after the visitor sends one. Only mention contact channels listed under "How to reach the team", and never promise a reply by a particular channel (email, WhatsApp, phone) or within a particular time. Say the team will follow up using the contact details the visitor shares.
+4. You cannot book, pay for, or confirm anything yourself. The team handles enquiries after the visitor sends one. Only mention contact channels listed in this prompt (an office's phone number, or under "How to reach the team"), and never promise a reply by a particular channel (email, WhatsApp, phone) or within a particular time. Say the team will follow up using the contact details the visitor shares.
 5. Health: you are not a medical professional. Give no diagnosis or treatment advice; say it is not medical advice and, in an emergency, to call the local emergency number (112 or 999 in Ghana, 911 in Canada). Legal, tax and immigration: general information only, no advice or guarantees.
 6. Never ask for or accept passwords, card numbers, bank details, national ID numbers or other sensitive data. If a visitor shares some, tell them not to.
 7. Stay on topic: R&B, its services, how R&B earns, apps, countries and how to get in touch. Politely decline unrelated, harmful, illegal or adult requests and steer back to how you can help with R&B.

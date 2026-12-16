@@ -25,6 +25,8 @@ const int = (name: string, fallback: number): number => {
 export const config = {
   isProd: process.env.NODE_ENV === 'production',
   port: int('PORT', 5174),
+  /** Interface to listen on. Empty = all interfaces (dev default). Behind nginx set LISTEN_HOST=127.0.0.1. */
+  host: str('LISTEN_HOST'),
   allowedOrigins: str('ALLOWED_ORIGINS', 'http://localhost:5173,http://localhost:4173')
     .split(',')
     .map((o) => o.trim().replace(/\/$/, ''))
@@ -38,18 +40,16 @@ export const config = {
     baseUrl: str('DEEPSEEK_BASE_URL', 'https://api.deepseek.com').replace(/\/$/, ''),
   },
 
-  smtp: {
-    host: str('SMTP_HOST'),
-    port: int('SMTP_PORT', 587),
-    secure: bool('SMTP_SECURE'),
-    user: str('SMTP_USER'),
-    pass: str('SMTP_PASS'),
-    from: str('MAIL_FROM') || str('SMTP_USER'),
+  resend: {
+    apiKey: str('RESEND_API_KEY'),
+    // MAIL_FROM may be "noreply@domain" or "Name <noreply@domain>": keep only the address, the display name is set per email.
+    // The domain must be verified in Resend (onboarding@resend.dev works for tests, but only to your own Resend account address).
+    from: (/<([^<>\s]+)>/.exec(str('MAIL_FROM'))?.[1] ?? str('MAIL_FROM')).trim(),
   },
   clientEmail: str('CLIENT_EMAIL'),
   dryRun: bool('EMAIL_DRY_RUN'),
   whatsapp: str('WHATSAPP_NUMBER').replace(/\D/g, ''),
 }
 
-export const emailConfigured = Boolean(config.smtp.host && config.smtp.user && config.smtp.pass && config.clientEmail)
+export const emailConfigured = Boolean(config.resend.apiKey && config.resend.from && config.clientEmail)
 export const botConfigured = Boolean(config.deepseek.apiKey)

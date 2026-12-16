@@ -34,19 +34,19 @@ Two env files already exist (git-ignored) with **empty slots ready to fill**. Ex
 | File | Holds | Public? |
 |---|---|---|
 | [`.env`](.env) | `VITE_GOOGLE_MAPS_API_KEY` | Yes - it ships to the browser by design, so **restrict it** (see below) |
-| [`server/.env`](server/.env) | `DEEPSEEK_API_KEY`, `SMTP_*`, `MAIL_FROM`, `CLIENT_EMAIL`, `ALLOWED_ORIGINS`, ... | **No - secrets. Never commit, never put in the frontend** |
+| [`server/.env`](server/.env) | `DEEPSEEK_API_KEY`, `RESEND_API_KEY`, `MAIL_FROM`, `CLIENT_EMAIL`, `ALLOWED_ORIGINS`, ... | **No - secrets. Never commit, never put in the frontend** |
 
-DeepSeek and SMTP are called **only from the Express server**. Restart `npm run dev` after editing an env file.
+DeepSeek and Resend are called **only from the Express server**. Restart `npm run dev` after editing an env file.
 
 **What happens while a key is empty** (nothing crashes):
 
 | Missing | Behaviour |
 |---|---|
 | Google Maps key | An elegant static map card with an "Open in Google Maps" link |
-| SMTP / `CLIENT_EMAIL` | Enquiry form validates, then shows a polite "email isn't available right now" message (HTTP 503) |
+| `RESEND_API_KEY` / `MAIL_FROM` / `CLIENT_EMAIL` | Enquiry form validates, then shows a polite "email isn't available right now" message (HTTP 503) |
 | `DEEPSEEK_API_KEY` | RNB Bot replies that it's unavailable and offers "Talk to a human" |
 
-Handy while testing the UI before SMTP is set up: set `EMAIL_DRY_RUN=true` in `server/.env` - enquiries are logged
+Handy while testing the UI before Resend is set up: set `EMAIL_DRY_RUN=true` in `server/.env` - enquiries are logged
 (without personal details) and reported as sent, but **nothing is emailed**. Switch it back to `false` for real use.
 
 ### Google Maps key
@@ -60,24 +60,29 @@ Handy while testing the UI before SMTP is set up: set `EMAIL_DRY_RUN=true` in `s
 2. Put it in `server/.env` -> `DEEPSEEK_API_KEY=`. Check the current model name/pricing in DeepSeek's docs (`DEEPSEEK_MODEL`, default `deepseek-flash`).
 3. Test it: `npm run bot:test` runs 10 questions including prompt-injection attempts. **Read the answers** - the bot should answer from the company facts only, never invent prices, and politely refuse the injection attempts.
 
-### Enquiry email (SMTP)
-**Gmail (easiest)**
-1. Use a Google account with **2-Step Verification** turned on.
-2. Go to https://myaccount.google.com/apppasswords -> create an app password (name it "R&B website") -> copy the 16 characters.
+### Enquiry email (Resend)
+The server sends two emails per enquiry through [Resend](https://resend.com)'s HTTP API (no SMTP, so no mail ports to open):
+the enquiry to `CLIENT_EMAIL` (Reply-To = the visitor) and a short auto-confirmation to the visitor.
+
+1. Create a Resend account. **Domains -> Add Domain** -> `rnbservices.online`, then add the DNS records Resend shows at the
+   domain's DNS provider (GoDaddy: enter only the part before `.rnbservices.online` in the *Name* field) and press **Verify**.
+2. **API Keys -> Create API Key** (permission: *Sending access*, domain: `rnbservices.online`). Copy it - Resend shows it once.
 3. In `server/.env`:
    ```
-   SMTP_HOST=smtp.gmail.com
-   SMTP_PORT=465
-   SMTP_SECURE=true
-   SMTP_USER=you@gmail.com
-   SMTP_PASS=<the 16-character app password>
-   MAIL_FROM=you@gmail.com
-   CLIENT_EMAIL=<inbox that should receive enquiries>
+   RESEND_API_KEY=re_...
+   MAIL_FROM=noreply@rnbservices.online     # any address on the verified domain
+   CLIENT_EMAIL=<inbox that should receive enquiries>   # several inboxes: separate with commas
    ```
+4. Restart the API. `GET /api/health` should now report `"email":true`.
 
-**Resend (alternative, better for a custom domain)**: verify your domain at resend.com, then
-`SMTP_HOST=smtp.resend.com`, `SMTP_PORT=465`, `SMTP_SECURE=true`, `SMTP_USER=resend`, `SMTP_PASS=<Resend API key>`,
-`MAIL_FROM=hello@yourdomain`.
+**Quick test before the domain is verified:** `MAIL_FROM=onboarding@resend.dev` and `CLIENT_EMAIL=<the e-mail address of your own Resend account>`.
+Resend only delivers that sender to your own address, so the enquiry email arrives but the visitor's auto-confirmation is
+rejected (it is best-effort: it is logged as a warning and never fails the form).
+
+**Notes:** replies to the visitor's auto-confirmation go to `MAIL_FROM`, so use an address that has a mailbox if you want them.
+A 429 (Resend allows about 2 requests/second) or a network error is retried once, and the retry can never send a duplicate.
+If sending fails, the API log shows the Resend error name (e.g. `resend 403 validation_error: ... domain is not verified`)
+with e-mail addresses masked - never the visitor's details.
 
 **Test the endpoint** (with `npm run dev` running):
 ```bash
@@ -133,6 +138,9 @@ Prefer real photos of the client's team, vehicles and offices. Don't label stock
 
 ## 4. Deployment
 
+**Own server (Hostinger KVM or any Ubuntu VPS):** follow the step-by-step guide in [`deploy/DEPLOY.md`](deploy/DEPLOY.md)
+(nginx + systemd + free HTTPS, one process serves the site and the API). The two options below are the alternatives for managed hosts.
+
 The React app uses client-side routing, so every host needs the **SPA fallback** (deep links like `/services/events`
 must serve `index.html`). Configs are included: `public/_redirects` (Netlify), `netlify.toml`, `vercel.json`.
 
@@ -143,7 +151,7 @@ npm ci && npm run build
 SERVE_STATIC=true NODE_ENV=production npm start      # PORT defaults to 5174
 ```
 Set in the host's environment (or `server/.env`): `SERVE_STATIC=true`, `ALLOWED_ORIGINS=https://rnbservices.online`,
-plus the DeepSeek/SMTP values. Point the domain `rnbservices.online` at it.
+plus the DeepSeek/Resend values. Point the domain `rnbservices.online` at it.
 
 ### Option B - static host for the site + Node host for the API
 1. Deploy `dist/` (build command `npm run build`, publish dir `dist`) to Netlify/Vercel.
@@ -172,8 +180,8 @@ Static-only hosts can't run Express. If you'd rather avoid a server, the two end
 
 ## 6. What the client still needs to supply
 
-- [ ] **Phone numbers and opening hours** for the Ghana and Canada offices -> `src/data/locations.ts`
-- [ ] Public **email, WhatsApp number, social links** -> `src/data/company.ts`
+- [ ] **Canada office phone number** -> `src/data/locations.ts` (opening hours for both offices: done - "Open 24 hours"; Ghana phone: done)
+- [ ] Public **email and social links** -> `src/data/company.ts` (Ghana WhatsApp number: done; there is one WhatsApp slot - add per-country numbers if Canada gets its own)
 - [ ] **App Store / Google Play links** for the User, Seller and Runner apps -> `src/data/apps.ts`
 - [ ] **Real photos** (see IMAGE_TODO.md) and their credits
 - [ ] **Legal review** of `/privacy` and `/terms` (placeholders, flagged in the UI and in `src/data/legal.ts`) - Ghana's Data Protection Act and Canada's PIPEDA apply to collected enquiries

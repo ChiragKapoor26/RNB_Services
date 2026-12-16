@@ -16,7 +16,7 @@ Frontend: React 18 + TypeScript + Vite, React Router, Tailwind CSS, three.js
 (@react-three/fiber, drei),
 GSAP + ScrollTrigger, Lenis, Framer Motion, react-helmet-async, zod.
 Backend: small Node + Express server in /server (TypeScript) for email
-(nodemailer) and the DeepSeek chatbot.
+(Resend email API, plain fetch - no SMTP/nodemailer) and the DeepSeek chatbot.
 NOT Next.js. Do not introduce Next.js.
 
 ## Project layout
@@ -40,11 +40,11 @@ scroll-driven motion.
 
 ## Rules
 - Content/data lives in /src/data/*.ts. Components never hardcode copy.
-- Secrets only in server/.env (DEEPSEEK_API_KEY, SMTP_*, CLIENT_EMAIL).
+- Secrets only in server/.env (DEEPSEEK_API_KEY, RESEND_API_KEY, MAIL_FROM, CLIENT_EMAIL).
 Frontend .env may only hold VITE_GOOGLE_MAPS_API_KEY
   (public, referrer-restricted). Never commit .env files. Keep .env.example
 files updated.
-- DeepSeek and SMTP are called ONLY from the Express server. Never from the
+- DeepSeek and Resend are called ONLY from the Express server. Never from the
 browser.
 - Lazy-load routes and the 3D scenes (React.lazy / dynamic import) to keep
 the first load light.
@@ -65,7 +65,7 @@ numbers or reviews.
 - Photos: drop files in /_assets/photos/<slug>/ then run `npm run photos` (converts to WebP, writes src/data/imageManifest.json). `npm run image-todo` regenerates IMAGE_TODO.md.
 - Logos: `npx tsx scripts/process-logos.ts` regenerates /public/brand from /_assets/logos.
 - Stack versions: React 18 -> @react-three/fiber 8 + drei 9 (v9/v10 of those need React 19). Tailwind v4 (CSS-first config in src/styles/index.css).
-- Env files: `.env` (VITE_GOOGLE_MAPS_API_KEY) and `server/.env` (DeepSeek, SMTP, CLIENT_EMAIL, ALLOWED_ORIGINS...) exist with EMPTY values on purpose; the app degrades gracefully without them. `EMAIL_DRY_RUN=true` logs enquiries instead of emailing.
+- Env files: `.env` (VITE_GOOGLE_MAPS_API_KEY) and `server/.env` (DeepSeek, Resend, MAIL_FROM, CLIENT_EMAIL, ALLOWED_ORIGINS...) exist with EMPTY values on purpose; the app degrades gracefully without them. `EMAIL_DRY_RUN=true` logs enquiries instead of emailing.
 - GSAP gotchas: `gsap.matchMedia` only runs its callback when AT LEAST ONE condition matches, so `useScrollAnimation` includes an always-true `always` query. GSAP/ScrollTrigger/Lenis are loaded lazily (`src/lib/loadGsap.ts`) - never import `@/lib/gsap` statically from layout/entry code.
 - Framer Motion: use the lightweight `m` component (not `motion`); features load lazily via `<LazyMotion strict>` in App.tsx.
 - Tailwind gotcha: a component that sets its own `display` (e.g. Button `inline-flex`) is NOT hidden by a `hidden` class passed in - wrap it in a `<div className="hidden md:block">` instead.
