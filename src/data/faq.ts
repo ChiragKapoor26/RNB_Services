@@ -23,7 +23,7 @@ export const faqs: FaqItem[] = [
   },
   {
     q: 'How do I get help from a person?',
-    a: 'Send an enquiry from the contact page, or open RNB Bot and choose "Talk to a human". We will reply by email or WhatsApp.',
+    a: 'Send an enquiry from the contact page, or open RNB Bot and choose "Talk to a human". Our team will follow up using the contact details you share.',
   },
   {
     q: 'Is R&B responsible for the work or goods provided?',
@@ -31,6 +31,7 @@ export const faqs: FaqItem[] = [
   },
   {
     q: 'When are the R&B apps available?',
-    a: 'The R&B User, Seller and Runner apps are coming soon. Until then you can enquire through this website.',
+    // Keep in step with the store links in apps.ts (all three on Google Play; only the User app on the App Store so far).
+    a: 'The R&B User app is available on the App Store for iPhone and on Google Play for Android. The R&B Seller and Runner apps are available on Google Play, and their iPhone versions are coming soon. You can also send an enquiry through this website at any time.',
   },
 ]

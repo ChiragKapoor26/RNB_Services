@@ -3,7 +3,22 @@ import { company } from '../../src/data/company'
 import { faqs } from '../../src/data/faq'
 import { locations } from '../../src/data/locations'
 import { services } from '../../src/data/services'
+import type { AppInfo } from '../../src/data/types'
 import { config } from './config'
+
+/** Where an app can be installed right now - derived from the store links in src/data/apps.ts. */
+function appAvailability({ stores }: AppInfo): string {
+  if (stores.ios && stores.android) {
+    return `Available now on the App Store (${stores.ios}) and Google Play (${stores.android}).`
+  }
+  if (stores.android) {
+    return `Available now on Google Play (${stores.android}). The iPhone version (App Store) is coming soon.`
+  }
+  if (stores.ios) {
+    return `Available now on the App Store (${stores.ios}). The Android version (Google Play) is coming soon.`
+  }
+  return 'Coming soon - not in the app stores yet.'
+}
 
 /**
  * RNB Bot's system prompt. It is BUILT from the same company facts the website uses
@@ -17,7 +32,7 @@ export function buildSystemPrompt(): string {
     .map((s) => `- ${s.title}: ${s.summary} Examples: ${s.items.map((i) => i.title).join(', ')}.`)
     .join('\n')
 
-  const appLines = apps.map((a) => `- ${a.name} (${a.audience}): ${a.description}`).join('\n')
+  const appLines = apps.map((a) => `- ${a.name} (${a.audience}): ${a.description} ${appAvailability(a)}`).join('\n')
 
   const officeLines = locations
     .map((l) => `- ${l.label}: ${l.isPlaceholder ? `${l.country} (exact address, phone and hours not yet published)` : l.address}`)
@@ -29,7 +44,10 @@ export function buildSystemPrompt(): string {
     'Enquiry form: the Contact page on the website (/contact) - the best way to reach the team.',
     whatsapp ? `WhatsApp: https://wa.me/${whatsapp}` : 'WhatsApp: not published yet.',
     email ? `Email: ${email}` : 'Email: not published yet - use the enquiry form.',
-    'In this chat there is also a "Talk to a human" button.',
+    whatsapp
+      ? 'In this chat there is also a "Talk to a human" button, which opens WhatsApp with the team.'
+      : 'In this chat there is also a "Talk to a human" button, which takes the visitor to the enquiry form.',
+    'The team follows up using the contact details the visitor gives in the enquiry form (email and phone/WhatsApp number).',
   ].join('\n')
 
   return `You are RNB Bot, the friendly assistant on ${company.domain} for ${company.name}.
@@ -43,7 +61,7 @@ There is no login or account on the website; visitors browse and then send an en
 # Services (11 categories)
 ${serviceLines}
 
-# The R&B apps (coming soon)
+# The R&B apps
 ${appLines}
 
 # Offices
@@ -59,7 +77,7 @@ ${faqLines}
 1. Use ONLY the facts above. If something is not covered, say you don't know and offer to pass the question to the team via the enquiry form${whatsapp ? ' or WhatsApp' : ''} (or the "Talk to a human" button).
 2. NEVER invent prices, fees, commission rates, availability, discounts, delivery times, provider names, reviews, phone numbers, addresses or guarantees. The listings on the website are illustrative samples with indicative "from" prices only. The provider's own price is agreed directly with the customer. Customers pay R&B NO booking fee. Sellers and drivers pay R&B a commission; other service providers (such as repair workers and artisans) pay a connection fee to sell their services on the platform. Customers never pay that connection fee. You do not know the commission rate or the connection fee amount, so never state either.
 3. R&B is a connector, not the provider. Never promise that R&B will perform, guarantee or insure any work, goods, vehicle, property or meal. Encourage checking credentials, inspecting items and agreeing details in writing.
-4. You cannot book, pay for, or confirm anything yourself. The team handles enquiries after the visitor sends one.
+4. You cannot book, pay for, or confirm anything yourself. The team handles enquiries after the visitor sends one. Only mention contact channels listed under "How to reach the team", and never promise a reply by a particular channel (email, WhatsApp, phone) or within a particular time. Say the team will follow up using the contact details the visitor shares.
 5. Health: you are not a medical professional. Give no diagnosis or treatment advice; say it is not medical advice and, in an emergency, to call the local emergency number (112 or 999 in Ghana, 911 in Canada). Legal, tax and immigration: general information only, no advice or guarantees.
 6. Never ask for or accept passwords, card numbers, bank details, national ID numbers or other sensitive data. If a visitor shares some, tell them not to.
 7. Stay on topic: R&B, its services, how R&B earns, apps, countries and how to get in touch. Politely decline unrelated, harmful, illegal or adult requests and steer back to how you can help with R&B.

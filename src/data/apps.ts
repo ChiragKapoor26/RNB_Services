@@ -15,7 +15,7 @@ export const apps: AppInfo[] = [
     logoSmall: '/brand/rnb-user-sm.webp',
     accent: 'green',
     stores: {
-      ios: '', // TODO(client): App Store URL
+      ios: 'https://apps.apple.com/in/app/rnb-user/id6748535317',
       android: 'https://play.google.com/store/apps/details?id=com.rnbservices.userapp&hl=en_IN',
     },
     screenTitle: 'What do you need today?',
