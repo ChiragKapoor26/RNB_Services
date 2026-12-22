@@ -898,7 +898,7 @@ export const services: Service[] = [
     accent: 'blue',
     icon: 'ship',
     intro: [
-      'Sending goods home should not be a puzzle. Through R&B you can reach SA Shipping & Logistics, which ships from Edmonton, Alberta to Ghana and Nigeria by sea and by air, with land transport to move your cargo. The service is one way only: it does not ship from Ghana or Nigeria to Canada.',
+      'Sending goods home should not be a puzzle. Through R&B you can reach SA Shipping & Logistics, which ships from Edmonton, Alberta to Ghana and Nigeria by sea and by air, with land freight to move your goods. The service is one way only: it does not ship from Ghana or Nigeria to Canada.',
       'Tell us what you are sending, roughly how big and heavy it is, and where it needs to go. You confirm the rate, schedule and paperwork directly with the shipping team.',
     ],
     steps: [
@@ -926,11 +926,11 @@ export const services: Service[] = [
       whatsapp: '587-635-6673',
       email: 'info.shippinglogistics@gmail.com',
     },
-    subServicesTitle: 'Three ways to move your cargo',
+    subServicesTitle: 'Three ways to send your goods',
     subServices: [
-      { name: 'Sea freight', description: 'For bulk and heavy cargo, such as household goods, appliances and business stock, when cost matters more than speed.', icon: 'ship' },
+      { name: 'Sea freight', description: 'For large and heavy items, such as household goods, appliances and business stock, when cost matters more than speed.', icon: 'ship' },
       { name: 'Air freight', description: 'For documents, parcels and urgent or lighter shipments that need to arrive sooner.', icon: 'plane' },
-      { name: 'Land transport', description: 'Road transport to get your goods between pick-up points, warehouses, ports and airports.', icon: 'truck' },
+      { name: 'Land freight', description: 'Road transport to get your goods between pick-up points, warehouses, ports and airports.', icon: 'truck' },
     ],
     items: [],
   },

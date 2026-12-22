@@ -88,7 +88,7 @@ export interface Service {
   feeNote: string
   /** Optional safety/disclaimer callout shown on the page */
   notice?: { title: string; text: string }
-  /** Sub-brands (Rides & Parcels) or modes of transport (Shipping & Logistics) */
+  /** Sub-brands (Rides & Parcels) or freight types (Shipping & Logistics) */
   subServices?: { name: string; description: string; icon: IconName }[]
   /** Heading above `subServices` */
   subServicesTitle?: string
