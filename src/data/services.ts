@@ -193,6 +193,15 @@ export const services: Service[] = [
     },
     items: [
       {
+        id: 'home-nursing',
+        title: 'Home nursing care',
+        description: 'Qualified nurses for wound care, post-operative support and elder care at home.',
+        tag: 'Home care',
+        offers: { ghana: gh(480, 'Ghana', 'per visit'), canada: ca(90, 'Canada', 'per hour') },
+        details: ['Qualified nurses', 'Visit or longer shifts'],
+        imageFocus: '45% 40%',
+      },
+      {
         id: 'gp-telehealth',
         title: 'GP / telehealth consultation',
         description: 'A video or phone consultation with a registered general practitioner for everyday concerns.',
@@ -209,15 +218,6 @@ export const services: Service[] = [
         offers: { ghana: gh(320, 'Ghana', 'per session'), canada: ca(110, 'Canada', 'per session') },
         details: ['Clinic or home visit', 'Injury & recovery'],
         imageFocus: '50% 15%', // tall photo: keep the therapist's face + the leg stretch in a landscape card
-      },
-      {
-        id: 'massage-therapy',
-        title: 'Massage therapy',
-        description: 'Relaxation and therapeutic massage from qualified therapists, in clinic or at home.',
-        tag: 'Wellness',
-        offers: { ghana: gh(260, 'Ghana', 'per hour'), canada: ca(98, 'Canada', 'per hour') },
-        details: ['60-minute sessions', 'Clinic or mobile'],
-        imageFocus: '12% 50%',
       },
       {
         id: 'nutrition-coaching',
@@ -238,13 +238,13 @@ export const services: Service[] = [
         imageFocus: '40% 40%',
       },
       {
-        id: 'home-nursing',
-        title: 'Home nursing care',
-        description: 'Qualified nurses for wound care, post-operative support and elder care at home.',
-        tag: 'Home care',
-        offers: { ghana: gh(480, 'Ghana', 'per visit'), canada: ca(90, 'Canada', 'per hour') },
-        details: ['Qualified nurses', 'Visit or longer shifts'],
-        imageFocus: '45% 40%',
+        id: 'massage-therapy',
+        title: 'Massage therapy',
+        description: 'Relaxation and therapeutic massage from qualified therapists, in clinic or at home.',
+        tag: 'Wellness',
+        offers: { ghana: gh(260, 'Ghana', 'per hour'), canada: ca(98, 'Canada', 'per hour') },
+        details: ['60-minute sessions', 'Clinic or mobile'],
+        imageFocus: '12% 50%',
       },
     ],
   },
