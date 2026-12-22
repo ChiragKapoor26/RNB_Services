@@ -39,8 +39,8 @@ export const home = {
 
   services: {
     eyebrow: 'Services',
-    title: 'Eleven ways we make life easier.',
-    subtitle: 'Pick a service to see how it works and browse sample listings.',
+    title: 'Twelve ways we make life easier.',
+    subtitle: 'Pick a service to see how it works and what is on offer.',
   },
 
   spotlight: {
@@ -130,7 +130,7 @@ export const home = {
 
   stats: {
     items: [
-      { value: 11, suffix: '', label: 'Service categories' },
+      { value: 12, suffix: '', label: 'Service categories' },
       { value: 2, suffix: '', label: 'Countries' },
       { value: 3, suffix: '', label: 'Apps in the R&B family' },
     ],

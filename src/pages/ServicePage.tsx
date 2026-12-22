@@ -1,7 +1,7 @@
 import { useMemo } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { m } from 'framer-motion'
-import { ArrowRight, Info } from 'lucide-react'
+import { ArrowRight, Info, Mail, MapPin, MessageCircle, Phone } from 'lucide-react'
 import { apps } from '@/data/apps'
 import { company, countryMeta } from '@/data/company'
 import { ui } from '@/data/nav'
@@ -34,6 +34,17 @@ export default function ServicePage() {
   const related = services.filter((s) => s.slug !== service.slug).slice(0, 3)
   const featuredApp = service.featuredApp ? apps.find((a) => a.id === service.featuredApp) : undefined
   const path = `/services/${service.slug}`
+  const { provider } = service
+  const hasItems = service.items.length > 0
+  // a partner shipping out of Canada takes enquiries from senders there, whatever the toggle says
+  const enquiryCountry = provider ? 'canada' : country
+  const contacts = provider
+    ? [
+        { label: ui.service.call, value: provider.phone, href: `tel:+1${provider.phone.replace(/\D/g, '')}`, Glyph: Phone },
+        { label: ui.service.whatsapp, value: provider.whatsapp, href: `https://wa.me/1${provider.whatsapp.replace(/\D/g, '')}`, Glyph: MessageCircle },
+        { label: ui.service.email, value: provider.email, href: `mailto:${provider.email}`, Glyph: Mail },
+      ]
+    : []
 
   const jsonLd = [
     {
@@ -92,12 +103,12 @@ export default function ServicePage() {
             </h1>
             <p className="mt-4 max-w-xl text-base leading-relaxed text-muted sm:text-xl md:mt-6">{service.summary}</p>
             <div className="mt-6 flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3 md:mt-9">
-              <Button to={enquiryHref({ service: service.slug, country })} size="md" className="w-full sm:h-14 sm:w-auto sm:px-8 sm:text-base">
+              <Button to={enquiryHref({ service: service.slug, country: enquiryCountry })} size="md" className="w-full sm:h-14 sm:w-auto sm:px-8 sm:text-base">
                 {ui.service.enquireAbout}
                 <ArrowRight size={18} aria-hidden="true" />
               </Button>
-              <Button to={{ pathname: path, hash: '#listings' }} variant="outline" size="md" className="w-full sm:h-14 sm:w-auto sm:px-8 sm:text-base">
-                {ui.service.itemsTitle}
+              <Button to={{ pathname: path, hash: hasItems ? '#listings' : '#provider' }} variant="outline" size="md" className="w-full sm:h-14 sm:w-auto sm:px-8 sm:text-base">
+                {hasItems ? ui.service.itemsTitle : ui.service.contactDetails}
               </Button>
             </div>
           </m.div>
@@ -150,7 +161,7 @@ export default function ServicePage() {
         </div>
       </section>
 
-      {/* ---------- Promo banner (Rides & Parcels) ---------- */}
+      {/* ---------- Promo banner (Rides & Parcels, Shipping) ---------- */}
       {service.banner && (
         <div className="container-x pb-10 md:pb-16 lg:pb-24">
           {/* capped at the artwork's own width so it is never stretched, and never cropped because its text is baked in */}
@@ -164,6 +175,40 @@ export default function ServicePage() {
             className="mx-auto h-auto w-full max-w-5xl rounded-2xl bg-white ring-1 ring-ink/[0.07] shadow-[0_24px_48px_-28px_rgba(11,15,26,0.3)] md:rounded-[36px]"
           />
         </div>
+      )}
+
+      {/* ---------- Partner contact details ---------- */}
+      {provider && (
+        <section id="provider" className="scroll-mt-24 pb-10 md:pb-16 lg:pb-24" aria-labelledby="provider-title">
+          <div className="container-x">
+            <div className="mx-auto max-w-5xl rounded-[24px] bg-white p-5 ring-1 ring-ink/[0.07] shadow-[0_24px_48px_-28px_rgba(11,15,26,0.3)] md:rounded-[36px] md:p-10">
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-royal">{ui.service.providerEyebrow}</p>
+              <h2 id="provider-title" className="mt-2 text-2xl font-semibold text-ink md:text-4xl">{provider.name}</h2>
+              <p className="mt-1 text-base italic text-muted md:text-lg">{provider.tagline}</p>
+              <p className="mt-3 flex items-start gap-2 text-sm font-semibold text-ink md:text-base">
+                <MapPin size={18} className="mt-0.5 shrink-0 text-royal" aria-hidden="true" />
+                {provider.route}
+              </p>
+              <ul className="mt-5 grid grid-cols-1 gap-3 md:mt-7 lg:grid-cols-[1fr_1fr_1.6fr]">
+                {contacts.map(({ label, value, href, Glyph }) => (
+                  <li key={label}>
+                    <a
+                      href={href}
+                      {...(href.startsWith('https') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                      className="flex h-full items-center gap-3 rounded-2xl bg-royal-soft p-4 text-royal-deep transition-shadow hover:shadow-md"
+                    >
+                      <Glyph size={20} className="shrink-0" aria-hidden="true" />
+                      <span className="min-w-0">
+                        <span className="block text-xs font-bold uppercase tracking-wider">{label}</span>
+                        <span className="block font-semibold text-ink [overflow-wrap:anywhere]">{value}</span>
+                      </span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </section>
       )}
 
       {/* ---------- How it works ---------- */}
@@ -196,18 +241,18 @@ export default function ServicePage() {
         </div>
       </section>
 
-      {/* ---------- Sub-services (Rides & Parcels) ---------- */}
+      {/* ---------- Sub-services (Rides & Parcels, Shipping) ---------- */}
       {service.subServices && (
         <section className="pb-10 md:pb-16 lg:pb-24" aria-labelledby="sub-title">
           <div className="container-x">
             <h2 id="sub-title" className="text-3xl font-semibold text-ink sm:text-4xl md:text-5xl">
-              {ui.service.subServicesTitle}
+              {service.subServicesTitle}
             </h2>
-            {/* phones: stacked rows; tablet: 2 x 2; wide desktop: one row of four */}
-            <ul className="mt-5 grid gap-3 md:mt-10 md:grid-cols-2 md:gap-5 xl:grid-cols-4">
+            {/* phones: stacked rows; wider screens: 2 columns, or one row of three / four */}
+            <ul className={cn('mt-5 grid gap-3 md:mt-10 md:gap-5', service.subServices.length === 3 ? 'md:grid-cols-3' : 'md:grid-cols-2 xl:grid-cols-4')}>
               {service.subServices.map((s) => (
-                <li key={s.name} className="flex gap-4 rounded-[22px] bg-taxi-soft p-4 md:block md:rounded-[28px] md:p-7">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-taxi text-ink md:h-12 md:w-12 md:rounded-2xl">
+                <li key={s.name} className={cn('flex gap-4 rounded-[22px] p-4 md:block md:rounded-[28px] md:p-7', accent.soft)}>
+                  <span className={cn('flex h-10 w-10 shrink-0 items-center justify-center rounded-xl md:h-12 md:w-12 md:rounded-2xl', accent.solid)}>
                     <Icon name={s.icon} size={22} />
                   </span>
                   <div>
@@ -222,29 +267,31 @@ export default function ServicePage() {
       )}
 
       {/* ---------- Items ---------- */}
-      <section id="listings" className="scroll-mt-24 pb-12 md:pb-20 lg:pb-28" aria-labelledby="items-title">
-        <div className="container-x">
-          <div className="flex flex-wrap items-end justify-between gap-4 md:gap-6">
-            <div id="items-title">
-              <SectionHeading title={ui.service.itemsTitle} subtitle={ui.service.itemsSubtitle} />
+      {hasItems && (
+        <section id="listings" className="scroll-mt-24 pb-12 md:pb-20 lg:pb-28" aria-labelledby="items-title">
+          <div className="container-x">
+            <div className="flex flex-wrap items-end justify-between gap-4 md:gap-6">
+              <div id="items-title">
+                <SectionHeading title={ui.service.itemsTitle} subtitle={ui.service.itemsSubtitle} />
+              </div>
+              <div className="flex flex-col items-start gap-2 sm:items-end">
+                <CountryToggle />
+                <p className="text-xs text-muted">
+                  Prices shown in {countryMeta[country].currencySymbol} where available
+                </p>
+              </div>
             </div>
-            <div className="flex flex-col items-start gap-2 sm:items-end">
-              <CountryToggle />
-              <p className="text-xs text-muted">
-                Prices shown in {countryMeta[country].currencySymbol} where available
-              </p>
-            </div>
+            {/* phones: one compact row per listing (see ItemCard) so all six can be compared at a glance */}
+            <ul className="mt-6 grid gap-3 md:mt-12 md:grid-cols-2 md:gap-7 lg:grid-cols-3">
+              {items.map((item, i) => (
+                <li key={item.id}>
+                  <ItemCard service={service} item={item} country={country} index={i} />
+                </li>
+              ))}
+            </ul>
           </div>
-          {/* phones: one compact row per listing (see ItemCard) so all six can be compared at a glance */}
-          <ul className="mt-6 grid gap-3 md:mt-12 md:grid-cols-2 md:gap-7 lg:grid-cols-3">
-            {items.map((item, i) => (
-              <li key={item.id}>
-                <ItemCard service={service} item={item} country={country} index={i} />
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
+        </section>
+      )}
 
       {/* ---------- Related ---------- */}
       <section className="bg-ink py-12 text-white md:py-20 lg:py-28" aria-labelledby="related-title">

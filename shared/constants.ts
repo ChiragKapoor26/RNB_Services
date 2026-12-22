@@ -15,6 +15,7 @@ export const SERVICE_SLUGS = [
   'buy-any-car',
   'rent-and-lease',
   'rides-and-parcels',
+  'shipping-logistics',
 ] as const
 
 export type ServiceSlug = (typeof SERVICE_SLUGS)[number]

@@ -1,7 +1,7 @@
 import type { Offer, Service, ServiceSlug } from './types'
 
 /**
- * The 11 R&B services. Each has exactly 6 items.
+ * The 12 R&B services. Each has exactly 6 items, except those run by a named `provider`.
  *
  * - All items are SAMPLE / illustrative listings - prices are indicative "from" prices
  *   in local currency (GH₵ for Ghana, CA$ for Canada). The provider's own price is
@@ -798,6 +798,7 @@ export const services: Service[] = [
     accent: 'orange',
     icon: 'taxi',
     featuredApp: 'runner',
+    subServicesTitle: 'Four services, one network',
     banner: {
       src: '/brand/runner-banner.webp',
       alt: 'Runner: book rides, deliver orders, move anything. A white car, the Runner app on a phone and a delivery rider on a scooter, above the words Ride Booking, Food Delivery and Parcel Delivery.',
@@ -886,6 +887,52 @@ export const services: Service[] = [
         details: ['Weekly plans', 'Multiple stops'],
       },
     ],
+  },
+
+  // ---------------------------------------------------------------- 12
+  {
+    slug: 'shipping-logistics',
+    title: 'Shipping & Logistics',
+    shortTitle: 'Shipping',
+    summary: 'One-way sea, air and land freight from Edmonton, Alberta to Ghana and Nigeria.',
+    accent: 'blue',
+    icon: 'ship',
+    intro: [
+      'Sending goods home should not be a puzzle. Through R&B you can reach SA Shipping & Logistics, which ships from Edmonton, Alberta to Ghana and Nigeria by sea and by air, with land transport to move your cargo. The service is one way only: it does not ship from Ghana or Nigeria to Canada.',
+      'Tell us what you are sending, roughly how big and heavy it is, and where it needs to go. You confirm the rate, schedule and paperwork directly with the shipping team.',
+    ],
+    steps: [
+      { title: 'Describe your shipment', text: 'What you are sending, its size or weight, and the destination in Ghana or Nigeria.' },
+      { title: 'Get a quote', text: 'The shipping team advises on sea or air freight, timing and cost.' },
+      { title: 'Hand over & ship', text: 'Agree the price and drop-off or pick-up with the provider - with no booking fee.' },
+    ],
+    feeNote: STANDARD_FEE,
+    notice: {
+      title: 'One way only: Edmonton to Ghana & Nigeria',
+      text: 'Shipments can only be sent from Edmonton, not from Ghana or Nigeria back to Canada. Confirm rates, transit times, restricted items, customs duties and insurance with the provider before handing over your goods.',
+    },
+    banner: {
+      src: '/brand/shipping-banner.webp',
+      alt: 'SA Shipping & Logistics: Your shipment our commitment. Sea freight, air freight and land transport, shipping from Edmonton, Alberta to Nigeria and Ghana. Phone 587-501-3006, WhatsApp 587-635-6673, email info.shippinglogistics@gmail.com.',
+      width: 1600,
+      height: 914,
+    },
+    provider: {
+      name: 'SA Shipping & Logistics',
+      tagline: 'Your shipment, our commitment.',
+      route: 'One way: from Edmonton, Alberta to Ghana & Nigeria',
+      enquiryNote: 'Shipping is one way only, from Edmonton, Alberta to Ghana or Nigeria. We cannot arrange shipments to Canada.',
+      phone: '587-501-3006',
+      whatsapp: '587-635-6673',
+      email: 'info.shippinglogistics@gmail.com',
+    },
+    subServicesTitle: 'Three ways to move your cargo',
+    subServices: [
+      { name: 'Sea freight', description: 'For bulk and heavy cargo, such as household goods, appliances and business stock, when cost matters more than speed.', icon: 'ship' },
+      { name: 'Air freight', description: 'For documents, parcels and urgent or lighter shipments that need to arrive sooner.', icon: 'plane' },
+      { name: 'Land transport', description: 'Road transport to get your goods between pick-up points, warehouses, ports and airports.', icon: 'truck' },
+    ],
+    items: [],
   },
 ]
 

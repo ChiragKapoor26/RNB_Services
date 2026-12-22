@@ -108,5 +108,9 @@
       "edmonton-warehouse": "edmonton-warehouse.webp"
     },
     "hero": "hero.webp"
+  },
+  "shipping-logistics": {
+    "items": {},
+    "hero": "hero.webp"
   }
 }

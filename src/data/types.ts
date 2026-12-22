@@ -23,6 +23,8 @@ export type IconName =
   | 'cart'
   | 'parcel'
   | 'truck'
+  | 'ship'
+  | 'plane'
   | 'map-pin'
   | 'shield'
   | 'coins'
@@ -58,6 +60,18 @@ export interface HowStep {
   text: string
 }
 
+export interface ProviderInfo {
+  name: string
+  tagline: string
+  route: string
+  /** Shown on the enquiry form when this service is picked */
+  enquiryNote: string
+  /** Numbers as displayed; they are North American, so links prefix +1 */
+  phone: string
+  whatsapp: string
+  email: string
+}
+
 export interface Service {
   slug: ServiceSlug
   title: string
@@ -74,12 +88,17 @@ export interface Service {
   feeNote: string
   /** Optional safety/disclaimer callout shown on the page */
   notice?: { title: string; text: string }
-  /** Sub-brands (Rides & Parcels) */
+  /** Sub-brands (Rides & Parcels) or modes of transport (Shipping & Logistics) */
   subServices?: { name: string; description: string; icon: IconName }[]
+  /** Heading above `subServices` */
+  subServicesTitle?: string
+  /** A named partner business, with its own published contact details (supplied by the client) */
+  provider?: ProviderInfo
   /** Which app logo to feature on this service page - also used as its cover tile on the Home cards */
   featuredApp?: 'runner' | 'seller' | 'user'
   /** Wide promo artwork shown uncropped under the intro. It carries its own text, so `alt` must repeat it. */
   banner?: { src: string; alt: string; width: number; height: number }
+  /** Sample listings - empty for a service run by a named `provider` (we never invent a real business's prices) */
   items: ServiceItem[]
 }
 

@@ -23,15 +23,15 @@ export function ServicesGrid() {
               <ServiceCard service={service} index={i} />
             </li>
           ))}
-          {/* 12th tile keeps the grid even and nudges people to ask for help */}
-          <li>
-            <TiltCard3D index={services.length} maxTilt={8} radiusClass="rounded-[22px] md:rounded-[28px]">
-              <div className="flex h-full flex-col justify-between rounded-[22px] bg-ink p-4 text-white shadow-[0_24px_48px_-24px_rgba(11,15,26,0.5)] md:min-h-[320px] md:rounded-[28px] md:p-8">
+          {/* full-width closing strip: keeps the grid even and nudges people to ask for help */}
+          <li className="col-span-full">
+            <TiltCard3D index={services.length} maxTilt={2} radiusClass="rounded-[22px] md:rounded-[28px]">
+              <div className="flex h-full flex-col justify-between rounded-[22px] bg-ink p-4 text-white shadow-[0_24px_48px_-24px_rgba(11,15,26,0.5)] md:flex-row md:items-center md:gap-8 md:rounded-[28px] md:p-8">
                 <div>
                   <h3 className="font-display text-xl font-semibold leading-tight md:text-3xl">{home.cta.title}</h3>
                   <p className="mt-3 hidden text-[15px] leading-relaxed text-white/70 md:block">{home.cta.text}</p>
                 </div>
-                <div className="mt-4 flex flex-wrap gap-3 md:mt-8">
+                <div className="mt-4 flex shrink-0 flex-wrap gap-3 md:mt-0">
                   <Button variant="sun" size="sm" onClick={openChat} className="max-md:w-full">
                     <MessageCircle size={16} aria-hidden="true" />
                     {home.cta.secondary}

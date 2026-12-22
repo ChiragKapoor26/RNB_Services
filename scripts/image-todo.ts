@@ -22,6 +22,7 @@ const searchHints: Record<string, string> = {
   'buy-any-car': 'Toyota Corolla, Honda Civic, Hyundai Elantra, Toyota RAV4, Nissan Rogue, Ford Ranger',
   'rent-and-lease': 'apartment block Ghana, townhouse Ghana, shop front, small office, co-living room, warehouse',
   'rides-and-parcels': 'Black taxi driver, airport pickup, parcel delivery rider, courier',
+  'shipping-logistics': 'cargo ship, air freight, delivery truck',
 }
 
 let missing = 0

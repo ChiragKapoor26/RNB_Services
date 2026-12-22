@@ -11,8 +11,8 @@ import { TiltCard3D } from './TiltCard3D'
 
 /**
  * Overview card for the Home services grid.
- * On phones it becomes a compact tile (photo + short title + 2-line summary) so all eleven
- * services fit in two columns instead of eleven full-width cards.
+ * On phones it becomes a compact tile (photo + short title + 2-line summary) so all the
+ * services fit in two columns instead of a long stack of full-width cards.
  */
 export function ServiceCard({ service, index }: { service: Service; index: number }) {
   const accent = accentStyles[service.accent]

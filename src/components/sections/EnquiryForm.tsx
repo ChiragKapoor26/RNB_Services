@@ -89,6 +89,7 @@ export function EnquiryForm() {
   const [status, setStatus] = useState<'idle' | 'sending' | 'success'>('idle')
   const [toast, setToast] = useState<ToastState | null>(null)
   const f = contactCopy.form
+  const shippingNote = services.find((s) => s.slug === values.service)?.provider?.enquiryNote
 
   const showToast = (t: ToastState) => {
     window.clearTimeout(toastTimer.current)
@@ -285,6 +286,12 @@ export function EnquiryForm() {
             <option value="general">{f.serviceGeneral}</option>
           </select>
         </Field>
+
+        {shippingNote && (
+          <p role="status" className="rounded-2xl bg-royal-soft px-4 py-3 text-sm font-medium text-royal-deep">
+            {shippingNote}
+          </p>
+        )}
 
         {values.item && (
           <p className="rounded-2xl bg-royal-soft px-4 py-3 text-sm font-medium text-royal-deep">
