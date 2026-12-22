@@ -1,6 +1,6 @@
 # IMAGE TODO
 
-Until photos are supplied, the site shows clean branded placeholders. **7 of 78** images are still missing.
+Until photos are supplied, the site shows clean branded placeholders. **7 of 79** images are still missing.
 
 ## How to add photos
 
@@ -75,6 +75,7 @@ Drop files in `_assets/photos/events/`.  Search ideas: African wedding decor, tr
 |---|---|---|
 | ✅ | `hero.jpg` | Hero image for the service page / home grid |
 | ✅ | `wedding-planning.jpg` | Wedding planning |
+| ✅ | `funeral-planning.jpg` | Funeral planning |
 | ✅ | `stage-backdrop-decor.jpg` | Stage & backdrop decor |
 | ✅ | `balloon-floral-decor.jpg` | Balloon & floral decor |
 | ✅ | `catering-coordination.jpg` | Catering coordination |

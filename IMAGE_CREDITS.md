@@ -154,6 +154,7 @@ Hero photos supplied for ten services (Property Booking, Fix it Now, Health & We
 | `rent-and-lease/edmonton-co-living-room.webp` | `17.jpg` | Rent & Lease: Co-living room | Unknown source (supplied by client); no watermark | **Not confirmed - replace with licensed copy** |
 | `rent-and-lease/edmonton-warehouse.webp` | `18.jpg` | Rent & Lease: Light-industrial warehouse | Unknown source (supplied by client); no watermark; black-and-white image | **Not confirmed - replace with licensed copy** |
 | `events/wedding-planning.webp` | `27.jpg` | Events: Wedding planning | Unknown source (supplied by client); no watermark; wedding portrait of identifiable people | **Not confirmed - confirm the licence and the couple's consent, or replace** |
+| `events/funeral-planning.webp` | `3.jpg` | Events: Funeral planning | Dreamstime preview (watermark across the photo; supplied by client) | **Not confirmed - replace with licensed copy** |
 | `events/stage-backdrop-decor.webp` | `26.jpg` | Events: Stage & backdrop decor | Unknown source (supplied by client); no watermark | **Not confirmed - replace with licensed copy** |
 | `events/balloon-floral-decor.webp` | `25.jpg` | Events: Balloon & floral decor | Unknown stock source (supplied by client); faint repeating watermark (looks like Dreamstime) | **Not confirmed - replace with licensed copy** |
 | `events/catering-coordination.webp` | `24.jpg` | Events: Catering coordination | Unknown stock source (supplied by client); faint repeating watermark (looks like Dreamstime) | **Not confirmed - replace with licensed copy** |

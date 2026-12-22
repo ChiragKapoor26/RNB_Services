@@ -1,7 +1,7 @@
 import type { Offer, Service, ServiceSlug } from './types'
 
 /**
- * The 12 R&B services. Each has exactly 6 items, except those run by a named `provider`.
+ * The 12 R&B services. Most have 6 items; Events has 7 and those run by a named `provider` have none.
  *
  * - All items are SAMPLE / illustrative listings - prices are indicative "from" prices
  *   in local currency (GH₵ for Ghana, CA$ for Canada). The provider's own price is
@@ -331,18 +331,18 @@ export const services: Service[] = [
     slug: 'events',
     title: 'Event Decor & Event Planning',
     shortTitle: 'Events',
-    summary: 'Weddings, decor, catering, photography and entertainment for your big day.',
+    summary: 'Weddings, funerals, decor, catering, photography and entertainment.',
     accent: 'amber',
     icon: 'party',
     imageFocus: '30% 15%', // keeps the stylist (with headroom above her hair) + the decorated table in frame in every crop
     intro: [
-      'From traditional weddings to birthdays and corporate functions, R&B connects you with planners, decorators, caterers, photographers and entertainers who make events memorable.',
+      'From traditional weddings and funerals to birthdays and corporate functions, R&B connects you with planners, decorators, caterers, photographers and entertainers for every occasion.',
       'Tell us the date, venue and style you have in mind. We introduce you to the right people and you agree the details directly with each one.',
     ],
     steps: [
       { title: 'Share your event', text: 'Tell us the date, venue, guest count and the feel you want.' },
       { title: 'Meet your team', text: 'We connect you with planners, decorators and vendors who fit your budget.' },
-      { title: 'Agree & celebrate', text: 'Confirm packages with each provider - with no booking fee.' },
+      { title: 'Agree the details', text: 'Confirm packages with each provider - with no booking fee.' },
     ],
     feeNote: STANDARD_FEE,
     items: [
@@ -354,6 +354,16 @@ export const services: Service[] = [
         offers: { ghana: gh(5500, 'Ghana', 'per event'), canada: ca(2100, 'Canada', 'per event') },
         details: ['Full or partial', 'Day-of coordination'],
         imageFocus: '50% 6%', // tall photo: keep both faces (with headroom) in a landscape card
+      },
+      {
+        id: 'funeral-planning',
+        title: 'Funeral planning',
+        description: 'Planning and decor for funerals and memorials, including canopies, chairs, flowers and coordination on the day.',
+        tag: 'Funeral',
+        icon: 'flower',
+        offers: { ghana: gh(4500, 'Ghana', 'per event'), canada: ca(1800, 'Canada', 'per event') },
+        details: ['Decor & seating', 'Day-of coordination'],
+        imageFocus: '55% 30%', // keeps the mourner's face and the white flowers in frame
       },
       {
         id: 'stage-backdrop-decor',

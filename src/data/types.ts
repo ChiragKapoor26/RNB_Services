@@ -25,6 +25,7 @@ export type IconName =
   | 'truck'
   | 'ship'
   | 'plane'
+  | 'flower'
   | 'map-pin'
   | 'shield'
   | 'coins'
@@ -46,6 +47,8 @@ export interface ServiceItem {
   title: string
   description: string
   tag: string
+  /** Placeholder icon when there is no photo and the service's own icon would not suit this item */
+  icon?: IconName
   offers: Partial<Record<CountryCode, Offer>>
   /** Short factual chips: beds/baths, year/mileage, lease term... */
   details?: string[]

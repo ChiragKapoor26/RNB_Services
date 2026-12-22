@@ -45,7 +45,7 @@ export function ItemCard({ service, item, country, index }: Props) {
             name={item.id}
             alt={`${item.title} - illustrative image`}
             accent={service.accent}
-            icon={service.icon}
+            icon={item.icon ?? service.icon}
             width={640}
             height={480}
             focus={item.imageFocus}
