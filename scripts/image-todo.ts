@@ -19,6 +19,7 @@ const searchHints: Record<string, string> = {
   'property-booking': 'modern apartment interior, apartment in Ghana, Canada condo, townhouse exterior',
   'fixit-now': 'Black plumber, electrician repairing, phone repair technician, mobile mechanic',
   'good-to-eat': 'jollof rice, waakye, banku and tilapia, kelewele, poutine, suya skewers, Black chef cooking',
+  'good-to-eat-deals': 'restaurant takeaway bag, bakery bread basket, packed meal boxes, fruit and veg box',
   'buy-any-car': 'Toyota Corolla, Honda Civic, Hyundai Elantra, Toyota RAV4, Nissan Rogue, Ford Ranger',
   'rent-and-lease': 'apartment block Ghana, townhouse Ghana, shop front, small office, co-living room, warehouse',
   'rides-and-parcels': 'Black taxi driver, airport pickup, parcel delivery rider, courier',

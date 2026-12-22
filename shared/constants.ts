@@ -12,6 +12,7 @@ export const SERVICE_SLUGS = [
   'property-booking',
   'fixit-now',
   'good-to-eat',
+  'good-to-eat-deals',
   'buy-any-car',
   'rent-and-lease',
   'rides-and-parcels',

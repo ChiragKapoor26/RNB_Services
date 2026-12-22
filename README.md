@@ -99,7 +99,7 @@ curl -i -X POST http://localhost:5174/api/enquiry \
 ```
 src/
   data/          ALL copy + content (typed .ts files). Components never hardcode copy.
-                 company.ts, services.ts (12 services), apps.ts, locations.ts, faq.ts,
+                 company.ts, services.ts (13 services), apps.ts, locations.ts, faq.ts,
                  home.ts, contact.ts, chat.ts, nav.ts, legal.ts, imageManifest.json
   components/
     layout/      Header (mega-menu, country toggle), Footer, Layout (routes + transitions), Seo

@@ -1,6 +1,6 @@
 # IMAGE TODO
 
-Until photos are supplied, the site shows clean branded placeholders. **7 of 79** images are still missing.
+Until photos are supplied, the site shows clean branded placeholders. **14 of 86** images are still missing.
 
 ## How to add photos
 
@@ -123,6 +123,20 @@ Drop files in `_assets/photos/good-to-eat/`.  Search ideas: jollof rice, waakye,
 | ✅ | `kelewele.jpg` | Kelewele |
 | ✅ | `poutine.jpg` | Poutine |
 | ✅ | `suya-skewers.jpg` | Suya skewers |
+
+## Good to Eat (`good-to-eat-deals`)
+
+Drop files in `_assets/photos/good-to-eat-deals/`.  Search ideas: restaurant takeaway bag, bakery bread basket, packed meal boxes, fruit and veg box
+
+| Done | File name | For |
+|---|---|---|
+| ⬜ | `hero.jpg` | Hero image for the service page / home grid |
+| ⬜ | `surprise-bag.jpg` | Surprise food bag |
+| ⬜ | `end-of-day-meal.jpg` | End-of-day meal |
+| ⬜ | `bakery-bag.jpg` | Bakery bag |
+| ⬜ | `family-box.jpg` | Family dinner box |
+| ⬜ | `snack-pack.jpg` | Snack pack |
+| ⬜ | `fruit-veg-box.jpg` | Fruit and veg box |
 
 ## Buy Any Car (`buy-any-car`)
 

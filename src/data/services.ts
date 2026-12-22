@@ -1,7 +1,7 @@
 import type { Offer, Service, ServiceSlug } from './types'
 
 /**
- * The 12 R&B services. Most have 6 items; Events has 7 and those run by a named `provider` have none.
+ * The 13 R&B services. Most have 6 items; Events has 7 and those run by a named `provider` have none.
  *
  * - All items are SAMPLE / illustrative listings - prices are indicative "from" prices
  *   in local currency (GH₵ for Ghana, CA$ for Canada). The provider's own price is
@@ -641,6 +641,86 @@ export const services: Service[] = [
 
   // ---------------------------------------------------------------- 9
   {
+    slug: 'good-to-eat-deals',
+    title: 'Good to Eat',
+    shortTitle: 'Good to Eat',
+    summary: 'Buy unsold food from local restaurants at a big discount and help prevent waste.',
+    accent: 'green',
+    icon: 'leaf',
+    intro: [
+      'Good food should not end up in the bin. Good to Eat lets you buy what local restaurants, bakeries and kitchens have not sold that day, at a much lower price than usual.',
+      'You save money, the business recovers some of its cost and less food goes to waste. Tell us your area, and we connect you with a nearby seller so you can confirm what is available and when to collect it.',
+    ],
+    steps: [
+      { title: 'Find a deal', text: 'Choose a bag or meal and tell us your area.' },
+      { title: 'Reserve it', text: 'We connect you with a seller who has unsold food that day. Confirm the price and collection time.' },
+      { title: 'Collect & enjoy', text: 'Pick up your food in the agreed time window - with no booking fee.' },
+    ],
+    feeNote: STANDARD_FEE,
+    notice: {
+      title: 'Check before you eat',
+      text: 'Ask the seller when the food was made, how to store it and which allergens it contains. Eat or chill it promptly. The listings shown are illustrative samples and availability changes daily.',
+    },
+    items: [
+      {
+        id: 'surprise-bag',
+        title: 'Surprise food bag',
+        description: 'A mix of the good food left unsold that day. The contents vary, which is part of the fun.',
+        tag: 'Surprise',
+        offers: { ghana: gh(35, 'Ghana', 'per bag'), canada: ca(6, 'Canada', 'per bag') },
+        details: ['Contents vary', 'Collect same day'],
+        vendor: 'Sample restaurant',
+      },
+      {
+        id: 'end-of-day-meal',
+        title: 'End-of-day meal',
+        description: 'A ready-cooked plate from the lunch or dinner service, offered at a lower price before closing.',
+        tag: 'Hot meal',
+        offers: { ghana: gh(40, 'Ghana', 'per plate'), canada: ca(8, 'Canada', 'per plate') },
+        details: ['Limited portions', 'Collect before closing'],
+        vendor: 'Sample restaurant',
+      },
+      {
+        id: 'bakery-bag',
+        title: 'Bakery bag',
+        description: 'Bread, buns and pastries baked that day and still unsold.',
+        tag: 'Bakery',
+        offers: { ghana: gh(25, 'Ghana', 'per bag'), canada: ca(5, 'Canada', 'per bag') },
+        details: ['Baked that day', 'Great for breakfast'],
+        vendor: 'Sample bakery',
+      },
+      {
+        id: 'family-box',
+        title: 'Family dinner box',
+        description: 'Several portions of the day\u2019s unsold dishes packed together for the household.',
+        tag: 'Family',
+        offers: { ghana: gh(110, 'Ghana', 'per box'), canada: ca(16, 'Canada', 'per box') },
+        details: ['Feeds 3 to 4', 'Collect same day'],
+        vendor: 'Sample home-chef kitchen',
+      },
+      {
+        id: 'snack-pack',
+        title: 'Snack pack',
+        description: 'Pies, pastries and small bites left over from the day, packed to go.',
+        tag: 'Snack',
+        offers: { ghana: gh(20, 'Ghana', 'per pack'), canada: ca(4, 'Canada', 'per pack') },
+        details: ['Ready to eat', 'Limited numbers'],
+        vendor: 'Sample snack shop',
+      },
+      {
+        id: 'fruit-veg-box',
+        title: 'Fruit and veg box',
+        description: 'Produce that is ripe or looks a little odd but is still good to use.',
+        tag: 'Fresh produce',
+        offers: { ghana: gh(45, 'Ghana', 'per box'), canada: ca(7, 'Canada', 'per box') },
+        details: ['Use soon', 'Seasonal mix'],
+        vendor: 'Sample grocer',
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------- 10
+  {
     slug: 'buy-any-car',
     title: 'Buy Any Car',
     shortTitle: 'Buy Any Car',
@@ -720,7 +800,7 @@ export const services: Service[] = [
     ],
   },
 
-  // ---------------------------------------------------------------- 10
+  // ---------------------------------------------------------------- 11
   {
     slug: 'rent-and-lease',
     title: 'Rent & Lease',
@@ -799,7 +879,7 @@ export const services: Service[] = [
     ],
   },
 
-  // ---------------------------------------------------------------- 11
+  // ---------------------------------------------------------------- 12
   {
     slug: 'rides-and-parcels',
     title: 'Rides & Parcels',
@@ -899,7 +979,7 @@ export const services: Service[] = [
     ],
   },
 
-  // ---------------------------------------------------------------- 12
+  // ---------------------------------------------------------------- 13
   {
     slug: 'shipping-logistics',
     title: 'Shipping & Logistics',

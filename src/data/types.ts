@@ -26,6 +26,7 @@ export type IconName =
   | 'ship'
   | 'plane'
   | 'flower'
+  | 'leaf'
   | 'map-pin'
   | 'shield'
   | 'coins'
