@@ -19,7 +19,7 @@ export const apps: AppInfo[] = [
       android: 'https://play.google.com/store/apps/details?id=com.rnbservices.userapp&hl=en_IN',
     },
     screenTitle: 'What do you need today?',
-    screenLines: ['Building supplies', 'Book a repair pro', 'Good to eat', 'Rides & parcels'],
+    screenLines: ['Building supplies', 'Book a repair pro', 'Order your favourite food', 'Rides & parcels'],
   },
   {
     id: 'seller',

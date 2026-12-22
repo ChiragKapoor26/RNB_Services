@@ -109,7 +109,7 @@ Drop files in `_assets/photos/fixit-now/`.  Search ideas: Black plumber, electri
 | ✅ | `auto-mechanic-mobile.jpg` | Auto mechanic (mobile) |
 | ✅ | `appliance-repair.jpg` | Appliance repair |
 
-## Good to Eat (`good-to-eat`)
+## Order Your Favourite Food (`good-to-eat`)
 
 Drop files in `_assets/photos/good-to-eat/`.  Search ideas: jollof rice, waakye, banku and tilapia, kelewele, poutine, suya skewers, Black chef cooking
 

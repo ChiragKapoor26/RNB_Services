@@ -557,14 +557,14 @@ export const services: Service[] = [
   // ---------------------------------------------------------------- 8
   {
     slug: 'good-to-eat',
-    title: 'Good to Eat',
-    shortTitle: 'Good to Eat',
+    title: 'Order Your Favourite Food',
+    shortTitle: 'Order Your Favourite Food',
     summary: 'Local favourites from restaurants and home-chefs near you.',
     accent: 'green',
     icon: 'utensils',
     imageFocus: '35% 40%', // keeps as many of the four friends' faces in frame as the narrower crops allow
     intro: [
-      'From smoky jollof to crispy poutine, Good to Eat connects you with restaurants and home-chef kitchens serving the dishes you crave in Ghana and Canada.',
+      'From smoky jollof to crispy poutine, Order Your Favourite Food connects you with restaurants and home-chef kitchens serving the dishes you crave in Ghana and Canada.',
       'Pick a dish and your area. We introduce you to a nearby vendor and you confirm the menu, price and pick-up or delivery directly.',
     ],
     steps: [
