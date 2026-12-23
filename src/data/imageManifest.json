@@ -88,6 +88,10 @@
     },
     "hero": "hero.webp"
   },
+  "good-to-eat-deals": {
+    "items": {},
+    "hero": "hero.webp"
+  },
   "buy-any-car": {
     "items": {
       "ford-ranger-2015": "ford-ranger-2015.webp",

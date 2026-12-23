@@ -656,6 +656,7 @@ export const services: Service[] = [
     summary: 'Buy unsold food from local restaurants at a big discount and help prevent waste.',
     accent: 'green',
     icon: 'leaf',
+    imageFocus: '50% 60%', // the trays of food; the dark wall at the top is what gets trimmed
     intro: [
       'Good food should not end up in the bin. Good to Eat lets you buy what local restaurants, bakeries and kitchens have not sold that day, at a much lower price than usual.',
       'You save money, the business recovers some of its cost and less food goes to waste. Tell us your area, and we connect you with a nearby seller so you can confirm what is available and when to collect it.',
