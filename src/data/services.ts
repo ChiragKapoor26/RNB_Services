@@ -1,7 +1,7 @@
 import type { Offer, Service, ServiceSlug } from './types'
 
 /**
- * The 13 R&B services. Most have 6 items; Events, Rent & Lease and Artisan have 7, and those run by a named `provider` have none.
+ * The 13 R&B services. Most have 6 items; Events, Rent & Lease and Artisan have 7, Good to Eat has 4, and those run by a named `provider` have none.
  *
  * - All items are SAMPLE / illustrative listings - prices are indicative "from" prices
  *   in local currency (GH₵ for Ghana, CA$ for Canada). The provider's own price is
@@ -673,21 +673,13 @@ export const services: Service[] = [
     },
     items: [
       {
-        id: 'surprise-bag',
-        title: 'Surprise food bag',
-        description: 'A mix of the good food left unsold that day. The contents vary, which is part of the fun.',
-        tag: 'Surprise',
-        offers: { ghana: gh(35, 'Ghana', 'per bag'), canada: ca(6, 'Canada', 'per bag') },
-        details: ['Contents vary', 'Collect same day'],
-        vendor: 'Sample restaurant',
-      },
-      {
         id: 'end-of-day-meal',
         title: 'End-of-day meal',
         description: 'A ready-cooked plate from the lunch or dinner service, offered at a lower price before closing.',
         tag: 'Hot meal',
         offers: { ghana: gh(40, 'Ghana', 'per plate'), canada: ca(8, 'Canada', 'per plate') },
         details: ['Limited portions', 'Collect before closing'],
+        imageFocus: '50% 52%', // tall photo: centre the plate
         vendor: 'Sample restaurant',
       },
       {
@@ -707,15 +699,6 @@ export const services: Service[] = [
         offers: { ghana: gh(110, 'Ghana', 'per box'), canada: ca(16, 'Canada', 'per box') },
         details: ['Feeds 3 to 4', 'Collect same day'],
         vendor: 'Sample home-chef kitchen',
-      },
-      {
-        id: 'snack-pack',
-        title: 'Snack pack',
-        description: 'Pies, pastries and small bites left over from the day, packed to go.',
-        tag: 'Snack',
-        offers: { ghana: gh(20, 'Ghana', 'per pack'), canada: ca(4, 'Canada', 'per pack') },
-        details: ['Ready to eat', 'Limited numbers'],
-        vendor: 'Sample snack shop',
       },
       {
         id: 'fruit-veg-box',

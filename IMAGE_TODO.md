@@ -1,6 +1,6 @@
 # IMAGE TODO
 
-Until photos are supplied, the site shows clean branded placeholders. **15 of 88** images are still missing.
+Until photos are supplied, the site shows clean branded placeholders. **9 of 86** images are still missing.
 
 ## How to add photos
 
@@ -132,12 +132,10 @@ Drop files in `_assets/photos/good-to-eat-deals/`.  Search ideas: restaurant tak
 | Done | File name | For |
 |---|---|---|
 | ✅ | `hero.jpg` | Hero image for the service page / home grid |
-| ⬜ | `surprise-bag.jpg` | Surprise food bag |
-| ⬜ | `end-of-day-meal.jpg` | End-of-day meal |
-| ⬜ | `bakery-bag.jpg` | Bakery bag |
-| ⬜ | `family-box.jpg` | Family dinner box |
-| ⬜ | `snack-pack.jpg` | Snack pack |
-| ⬜ | `fruit-veg-box.jpg` | Fruit and veg box |
+| ✅ | `end-of-day-meal.jpg` | End-of-day meal |
+| ✅ | `bakery-bag.jpg` | Bakery bag |
+| ✅ | `family-box.jpg` | Family dinner box |
+| ✅ | `fruit-veg-box.jpg` | Fruit and veg box |
 
 ## Buy Any Car (`buy-any-car`)
 

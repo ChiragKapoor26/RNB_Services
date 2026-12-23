@@ -89,7 +89,12 @@
     "hero": "hero.webp"
   },
   "good-to-eat-deals": {
-    "items": {},
+    "items": {
+      "bakery-bag": "bakery-bag.webp",
+      "end-of-day-meal": "end-of-day-meal.webp",
+      "family-box": "family-box.webp",
+      "fruit-veg-box": "fruit-veg-box.webp"
+    },
     "hero": "hero.webp"
   },
   "buy-any-car": {
