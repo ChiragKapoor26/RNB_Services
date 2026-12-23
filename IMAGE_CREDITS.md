@@ -19,7 +19,7 @@ Every image used on the site must be listed here with its source and licence.
 Hero photos supplied for ten services (Property Booking, Fix it Now, Health & Wellness, Artisan & Carpenter, Buy Any Car, Rent & Lease, Event Decor & Event Planning, Good to Eat, Professional Services, Building Supplies & Home Hardware), plus listing photos for all six Artisan & Carpenter items, all six Fix it Now items, all six Health & Wellness items, all six Buy Any Car items, all six Rent & Lease items, all six Property Booking items, all six Events items, all six Good to Eat items, all six Professional Services items and all six Building Supplies items (every other service's cards still show branded placeholders - see `IMAGE_TODO.md`).
 
 > **⚠ Licence check needed before launch.** Nearly all of these files look like **watermarked preview images from stock-photo sites**
-> (the carpenter, Buy Any Car and Good to Eat heroes clearly show tiled "Vecteezy" watermarks; the plumber photo has a faint watermark too).
+> (the carpenter and Good to Eat heroes clearly show tiled "Vecteezy" watermarks; the plumber photo has a faint watermark too).
 > The six Health & Wellness listing photos are previews as well: `home-nursing` and `gp-telehealth` carry visible **Getty Images**
 > watermarks, `massage-therapy` shows a **Shutterstock** caption strip, and `physiotherapy` has faint repeating marks.
 > The six Buy Any Car listing photos have no watermark, but they look like web-search images (press, dealer and car-review photos)
@@ -86,7 +86,7 @@ Hero photos supplied for ten services (Property Booking, Fix it Now, Health & We
 > 225 x 225 px (all three are shown 1.5-2.5x larger than that, so they look soft - replace these first). The Property Booking
 > hero is a portrait photo of 480 x 640 px (about 1.2x enlarged in the desktop hero spot and cropped top and bottom), and the
 > Property Booking listing photos are 547-733 px wide. The Professional Services
-> hero is 525 x 350 px (about 1.3x enlarged in the desktop hero spot), the Buy Any Car and Good to Eat heroes are 678 x 452 px and
+> hero is 525 x 350 px (about 1.3x enlarged in the desktop hero spot), the Good to Eat hero is 678 x 452 px, the Buy Any Car hero 597 x 335 px and
 > the Building Supplies hero is 738 x 414 px (sharp on standard screens, soft on retina). The other listing photos are 400-611 px (Health &
 > Wellness), 494-700 px (cars), 540-693 px (Rent & Lease), 468-738 px (Events), 440-738 px (Good to Eat), 547-678 px (Professional
 > Services) and 451-680 px (Building Supplies) wide. The Fix it Now listing photos are 539-678 px wide. The Artisan & Carpenter listing photos are 365-678 px wide (`welding-metal-gates`
@@ -110,7 +110,7 @@ Hero photos supplied for ten services (Property Booking, Fix it Now, Health & We
 | `artisan-carpenter/tiling-flooring.webp` | `9.jpg` | Artisan & Carpenter: Tiling & flooring | Unknown source (supplied by client); no obvious watermark; identifiable person laying floor tiles; 547 x 365 px | **Not confirmed - replace with licensed copy** |
 | `artisan-carpenter/painting-plastering.webp` | `8.jpg` | Artisan & Carpenter: Painting & plastering | Unknown stock source (supplied by client); faint repeating watermark; identifiable person with a paint roller and tray | **Not confirmed - replace with licensed copy** |
 | `artisan-carpenter/welding-metal-gates.webp` | `7.jpg` | Artisan & Carpenter: Welding & metal gates | Unknown source (supplied by client); no obvious watermark; welder in goggles and hard hat (face partly covered); portrait photo only 365 x 547 px | **Not confirmed - replace with licensed copy** |
-| `buy-any-car/hero.webp` | `7.jpg` | Buy Any Car | Vecteezy preview (tiled watermarks across the whole photo; supplied by client) | **Not confirmed - replace with licensed copy** |
+| `buy-any-car/hero.webp` | `7.jpg` | Buy Any Car | Unknown source (supplied by client); no watermark; shows a UK dealership forecourt with readable number plates | **Not confirmed - confirm the licence or replace** |
 | `property-booking/hero.webp` | chat attachment (original file name unknown) | Property Booking | Unknown source (supplied by client); no visible watermark; exterior of a real two-storey house; portrait photo only 480 x 640 px | **Not confirmed - confirm the licence and the owner's permission, or replace** |
 | `property-booking/afienya-serviced-apartment.webp` | chat attachment, 5 of 6 | Property Booking: Serviced 2-bed apartment | Alamy preview (tiled watermarks + black banner; ID 3DA7F7P; supplied by client); twin bedroom | **Not confirmed - replace with licensed copy** |
 | `property-booking/afienya-guest-house.webp` | chat attachment, 6 of 6 | Property Booking: Garden guest house | Unknown source (supplied by client); no visible watermark; house, garden and swimming pool; 547 x 365 px | **Not confirmed - replace with licensed copy** |

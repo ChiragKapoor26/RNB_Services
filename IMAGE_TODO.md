@@ -96,7 +96,6 @@ Drop files in `_assets/photos/property-booking/`.  Search ideas: modern apartmen
 | ✅ | `edmonton-condo.jpg` | Downtown condo |
 | ✅ | `edmonton-townhouse.jpg` | Townhouse stay |
 | ✅ | `edmonton-apartment.jpg` | Furnished apartment |
-| ⬜ | `student-hostel.jpg` | University student hostel |
 
 ## Fix it Now: Book a Repair Pro (`fixit-now`)
 
@@ -167,6 +166,7 @@ Drop files in `_assets/photos/rent-and-lease/`.  Search ideas: apartment block G
 | ✅ | `edmonton-office.jpg` | Private small office |
 | ✅ | `edmonton-co-living-room.jpg` | Co-living room |
 | ✅ | `edmonton-warehouse.jpg` | Light-industrial warehouse |
+| ⬜ | `student-hostel.jpg` | University student hostel |
 
 ## Rides & Parcels (`rides-and-parcels`)
 

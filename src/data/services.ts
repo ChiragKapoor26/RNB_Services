@@ -1,7 +1,7 @@
 import type { Offer, Service, ServiceSlug } from './types'
 
 /**
- * The 13 R&B services. Most have 6 items; Events, Property Booking and Artisan have 7, and those run by a named `provider` have none.
+ * The 13 R&B services. Most have 6 items; Events, Rent & Lease and Artisan have 7, and those run by a named `provider` have none.
  *
  * - All items are SAMPLE / illustrative listings - prices are indicative "from" prices
  *   in local currency (GH₵ for Ghana, CA$ for Canada). The provider's own price is
@@ -423,16 +423,16 @@ export const services: Service[] = [
     slug: 'property-booking',
     title: 'Property Booking',
     shortTitle: 'Property Booking',
-    summary: 'Short-stay apartments, guest houses and student hostels in Ghana and Canada.',
+    summary: 'Short-stay apartments, guest houses and serviced homes in Ghana and Canada.',
     accent: 'blue',
     icon: 'building',
     imageFocus: '50% 26%', // tall photo: keeps the roof (with a little sky) down to the doors in the wide crops
     intro: [
-      'Need somewhere to stay for a night, a week or a month? R&B connects you directly with the landlords of short-stay homes, serviced properties and university student hostels in Ghana and Canada.',
+      'Need somewhere to stay for a night, a week or a month? R&B connects you directly with the landlords of short-stay homes and serviced properties in Ghana and Canada.',
       'We go straight to the landlord because some providers advertise properties that do not exist and cheat customers. Tell us your dates, guests and area, and you confirm availability, the rate and house rules with the landlord. View the property before you pay.',
     ],
     steps: [
-      { title: 'Tell us your dates', text: 'Share your city, dates and number of guests. Students, tell us your university.' },
+      { title: 'Tell us your dates', text: 'Share your city, dates and number of guests.' },
       { title: 'Meet the landlord', text: 'We connect you directly with a landlord whose property fits.' },
       { title: 'Confirm your stay', text: 'View the property, then agree the rate and house rules with the landlord - with no booking fee.' },
     ],
@@ -492,14 +492,6 @@ export const services: Service[] = [
         offers: { canada: ca(155, 'Canada', 'per night') },
         details: ['2 beds', '1 bath', 'Sleeps 4'],
         imageFocus: '75% 50%', // the apartment blocks at the right + the people on the path
-      },
-      {
-        id: 'student-hostel',
-        title: 'University student hostel',
-        description: 'Shared or single rooms near campus for university students, with a study space, Wi-Fi and security. Booked by the semester.',
-        tag: 'Student hostel',
-        offers: { ghana: gh(2500, 'Ghana', 'per semester'), canada: ca(2400, 'Canada', 'per semester') },
-        details: ['Near campus', 'Shared or single', 'Wi-Fi'],
       },
     ],
   },
@@ -744,7 +736,7 @@ export const services: Service[] = [
     summary: 'Find a quality second-hand car from local sellers in Ghana and Canada.',
     accent: 'blue',
     icon: 'car',
-    imageFocus: '55% 30%', // keeps the smiling face + the raised car key in frame in every crop (page hero, home tile, spotlight)
+    imageFocus: '45% 65%', // the front row of cars (red hatchback + the saloon beside it)
     intro: [
       'Buying a car is a big decision. R&B connects you with local sellers of second-hand cars, SUVs and pickups in Ghana and Canada, so you can compare options and talk to sellers directly.',
       'Tell us your budget, body type and city. We introduce you to sellers with matching vehicles; you agree viewing, price and paperwork directly.',
@@ -822,16 +814,16 @@ export const services: Service[] = [
     slug: 'rent-and-lease',
     title: 'Rent & Lease',
     shortTitle: 'Rent & Lease',
-    summary: 'Long-term apartments, shops, offices and warehouses from local landlords.',
+    summary: 'Long-term apartments, student hostels, shops, offices and warehouses from local landlords.',
     accent: 'green',
     icon: 'key',
     imageFocus: '50% 36%', // both faces + the documents stay in frame in the wide (16:10) crops
     intro: [
-      'Looking for a home, a shop or an office for the long term? R&B connects you directly with local landlords offering rentals and leases in Ghana and Canada.',
+      'Looking for a home, a shop or an office for the long term? R&B connects you directly with local landlords offering rentals, leases and university student hostels in Ghana and Canada.',
       'We go straight to the landlord because some providers advertise properties that do not exist and cheat customers. Share what you need, your budget and preferred area, and you agree viewing, terms and lease details with the landlord. View the property before you pay.',
     ],
     steps: [
-      { title: 'Describe your space', text: 'Tell us the type of space, budget, area and when you need it.' },
+      { title: 'Describe your space', text: 'Tell us the type of space, budget, area and when you need it. Students, tell us your university.' },
       { title: 'Meet the landlord', text: 'We connect you directly with landlords who have matching places.' },
       { title: 'View & agree', text: 'Visit and agree the lease terms with the landlord - with no booking fee.' },
     ],
@@ -892,6 +884,14 @@ export const services: Service[] = [
         tag: 'Warehouse',
         offers: { canada: ca(3400, 'Canada', 'per month') },
         details: ['36-month lease', '280 m²'],
+      },
+      {
+        id: 'student-hostel',
+        title: 'University student hostel',
+        description: 'Shared or single rooms near campus for university students, with a study space, Wi-Fi and security. Booked by the semester.',
+        tag: 'Student hostel',
+        offers: { ghana: gh(2500, 'Ghana', 'per semester'), canada: ca(2400, 'Canada', 'per semester') },
+        details: ['Near campus', 'Shared or single', 'Wi-Fi'],
       },
     ],
   },
