@@ -280,7 +280,8 @@ export default function ServicePage() {
               </div>
             </div>
             {/* phones: one compact row per listing (see ItemCard) so all six can be compared at a glance */}
-            <ul className="mt-6 grid gap-3 md:mt-12 md:grid-cols-2 md:gap-7 lg:grid-cols-3">
+            {/* four listings go 2 x 2, then one row of four, so none is left on its own */}
+            <ul className={cn('mt-6 grid gap-3 md:mt-12 md:grid-cols-2 md:gap-7', items.length === 4 ? 'xl:grid-cols-4' : 'lg:grid-cols-3')}>
               {items.map((item, i) => (
                 <li key={item.id}>
                   <ItemCard service={service} item={item} country={country} index={i} />
