@@ -1,6 +1,6 @@
 # IMAGE TODO
 
-Until photos are supplied, the site shows clean branded placeholders. **14 of 86** images are still missing.
+Until photos are supplied, the site shows clean branded placeholders. **15 of 87** images are still missing.
 
 ## How to add photos
 
@@ -46,12 +46,12 @@ Drop files in `_assets/photos/health-wellness/`.  Search ideas: Black woman doct
 | Done | File name | For |
 |---|---|---|
 | ✅ | `hero.jpg` | Hero image for the service page / home grid |
+| ✅ | `home-nursing.jpg` | Home nursing care |
 | ✅ | `gp-telehealth.jpg` | GP / telehealth consultation |
 | ✅ | `physiotherapy.jpg` | Physiotherapy |
-| ✅ | `massage-therapy.jpg` | Massage therapy |
 | ✅ | `nutrition-coaching.jpg` | Nutrition coaching |
 | ✅ | `mental-wellness-counselling.jpg` | Mental-wellness counselling |
-| ✅ | `home-nursing.jpg` | Home nursing care |
+| ✅ | `massage-therapy.jpg` | Massage therapy |
 
 ## Artisan & Carpenter (`artisan-carpenter`)
 
@@ -95,6 +95,7 @@ Drop files in `_assets/photos/property-booking/`.  Search ideas: modern apartmen
 | ✅ | `edmonton-condo.jpg` | Downtown condo |
 | ✅ | `edmonton-townhouse.jpg` | Townhouse stay |
 | ✅ | `edmonton-apartment.jpg` | Furnished apartment |
+| ⬜ | `student-hostel.jpg` | University student hostel |
 
 ## Fix it Now: Book a Repair Pro (`fixit-now`)
 

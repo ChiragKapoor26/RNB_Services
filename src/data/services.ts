@@ -1,7 +1,7 @@
 import type { Offer, Service, ServiceSlug } from './types'
 
 /**
- * The 13 R&B services. Most have 6 items; Events has 7 and those run by a named `provider` have none.
+ * The 13 R&B services. Most have 6 items; Events and Property Booking have 7, and those run by a named `provider` have none.
  *
  * - All items are SAMPLE / illustrative listings - prices are indicative "from" prices
  *   in local currency (GH₵ for Ghana, CA$ for Canada). The provider's own price is
@@ -414,23 +414,23 @@ export const services: Service[] = [
     slug: 'property-booking',
     title: 'Property Booking',
     shortTitle: 'Property Booking',
-    summary: 'Short-stay apartments, guest houses and serviced homes in Ghana and Canada.',
+    summary: 'Short-stay apartments, guest houses and student hostels in Ghana and Canada.',
     accent: 'blue',
     icon: 'building',
     imageFocus: '50% 26%', // tall photo: keeps the roof (with a little sky) down to the doors in the wide crops
     intro: [
-      'Need somewhere to stay for a night, a week or a month? R&B connects you with hosts of short-stay and serviced properties in Ghana and Canada.',
-      'Tell us your dates, guests and area. We introduce you to a host and you confirm availability, the nightly rate and house rules directly.',
+      'Need somewhere to stay for a night, a week or a month? R&B connects you directly with the landlords of short-stay homes, serviced properties and university student hostels in Ghana and Canada.',
+      'We go straight to the landlord because some providers advertise properties that do not exist and cheat customers. Tell us your dates, guests and area, and you confirm availability, the rate and house rules with the landlord. View the property before you pay.',
     ],
     steps: [
-      { title: 'Tell us your dates', text: 'Share your city, dates and number of guests.' },
-      { title: 'Meet your host', text: 'We connect you with a host whose property fits.' },
-      { title: 'Confirm your stay', text: 'Agree the rate and house rules with the host - with no booking fee.' },
+      { title: 'Tell us your dates', text: 'Share your city, dates and number of guests. Students, tell us your university.' },
+      { title: 'Meet the landlord', text: 'We connect you directly with a landlord whose property fits.' },
+      { title: 'Confirm your stay', text: 'View the property, then agree the rate and house rules with the landlord - with no booking fee.' },
     ],
     feeNote: STANDARD_FEE,
     notice: {
-      title: 'Sample listings',
-      text: 'The properties below are illustrative samples to show how listings will look. Availability and rates are confirmed directly with the host.',
+      title: 'Protect yourself from fraud',
+      text: 'Never pay for a property you have not seen or verified. Ask for proof that the landlord owns it. The properties below are illustrative samples.',
     },
     items: [
       {
@@ -483,6 +483,14 @@ export const services: Service[] = [
         offers: { canada: ca(155, 'Canada', 'per night') },
         details: ['2 beds', '1 bath', 'Sleeps 4'],
         imageFocus: '75% 50%', // the apartment blocks at the right + the people on the path
+      },
+      {
+        id: 'student-hostel',
+        title: 'University student hostel',
+        description: 'Shared or single rooms near campus for university students, with a study space, Wi-Fi and security. Booked by the semester.',
+        tag: 'Student hostel',
+        offers: { ghana: gh(2500, 'Ghana', 'per semester'), canada: ca(2400, 'Canada', 'per semester') },
+        details: ['Near campus', 'Shared or single', 'Wi-Fi'],
       },
     ],
   },
