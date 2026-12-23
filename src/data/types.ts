@@ -68,8 +68,6 @@ export interface ProviderInfo {
   name: string
   tagline: string
   route: string
-  /** Shown on the enquiry form when this service is picked */
-  enquiryNote: string
   /** Numbers as displayed; they are North American, so links prefix +1 */
   phone: string
   whatsapp: string

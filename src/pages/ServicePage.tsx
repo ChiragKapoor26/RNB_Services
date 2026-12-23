@@ -36,8 +36,6 @@ export default function ServicePage() {
   const path = `/services/${service.slug}`
   const { provider } = service
   const hasItems = service.items.length > 0
-  // a partner shipping out of Canada takes enquiries from senders there, whatever the toggle says
-  const enquiryCountry = provider ? 'canada' : country
   const contacts = provider
     ? [
         { label: ui.service.call, value: provider.phone, href: `tel:+1${provider.phone.replace(/\D/g, '')}`, Glyph: Phone },
@@ -103,7 +101,7 @@ export default function ServicePage() {
             </h1>
             <p className="mt-4 max-w-xl text-base leading-relaxed text-muted sm:text-xl md:mt-6">{service.summary}</p>
             <div className="mt-6 flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3 md:mt-9">
-              <Button to={enquiryHref({ service: service.slug, country: enquiryCountry })} size="md" className="w-full sm:h-14 sm:w-auto sm:px-8 sm:text-base">
+              <Button to={enquiryHref({ service: service.slug, country })} size="md" className="w-full sm:h-14 sm:w-auto sm:px-8 sm:text-base">
                 {ui.service.enquireAbout}
                 <ArrowRight size={18} aria-hidden="true" />
               </Button>

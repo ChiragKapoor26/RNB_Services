@@ -15,7 +15,7 @@ export const faqs: FaqItem[] = [
   },
   {
     q: 'Which countries do you cover?',
-    a: 'Our services are currently available only in Ghana and Canada. Shipping & Logistics is one way only: it sends goods from Edmonton, Alberta to Ghana and Nigeria, not from either country to Canada.',
+    a: 'Our services are currently available only in Ghana and Canada. Shipping & Logistics carries goods both ways between Edmonton, Alberta and Ghana, and between Edmonton and Nigeria.',
   },
   {
     q: 'Are the listings and prices on the website real?',
