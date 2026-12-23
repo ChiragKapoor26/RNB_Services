@@ -8,7 +8,7 @@ Every image used on the site must be listed here with its source and licence.
 |---|---|---|
 | `public/brand/rnb-main.*` | R&B Services Online - blue shopping cart "e" logo | Supplied by the client - all rights reserved by R&B Services |
 | `public/brand/rnb-user.*` | R&B User App logo | Supplied by the client |
-| `public/brand/shipping-banner.webp`, `public/images/shipping-logistics/hero.webp` | SA Shipping & Logistics flyer on the Shipping page, and the ship/plane crop from it as the card photo (source: `_assets/banners/shipping-banner.jpg`) | Supplied by the client |
+| `public/brand/shipping-banner.webp`, `public/images/shipping-logistics/hero.webp` | SA Shipping & Logistics flyer on the Shipping page (two text lines edited to show both directions), and the ship/plane crop from it as the card photo (source: `_assets/banners/shipping-banner.jpg`) | Supplied by the client |
 | `public/brand/rnb-seller.*` | R&B Seller App logo | Supplied by the client |
 | `public/brand/rnb-runner.*` | R&B Runner app logo | Supplied by the client |
 | `public/brand/runner-banner.webp` | Runner promo banner on the Rides & Parcels page (source: `_assets/banners/runner-banner.jpg`) | Supplied by the client |

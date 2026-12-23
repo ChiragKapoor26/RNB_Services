@@ -1003,7 +1003,7 @@ export const services: Service[] = [
     },
     banner: {
       src: '/brand/shipping-banner.webp',
-      alt: 'SA Shipping & Logistics: Your shipment our commitment. Sea freight, air freight and land transport, shipping from Edmonton, Alberta to Nigeria and Ghana. Phone 587-501-3006, WhatsApp 587-635-6673, email info.shippinglogistics@gmail.com.',
+      alt: 'SA Shipping & Logistics: Your shipment our commitment. Sea freight, air freight and land transport, shipping to and from Nigeria and Ghana, between Edmonton, Alberta and both countries. Phone 587-501-3006, WhatsApp 587-635-6673, email info.shippinglogistics@gmail.com.',
       width: 1600,
       height: 914,
     },

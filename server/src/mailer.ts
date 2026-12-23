@@ -1,6 +1,6 @@
 import { randomUUID } from 'node:crypto'
 import type { EnquiryInput } from '../../shared/enquirySchema'
-import { company, countryMeta } from '../../src/data/company'
+import { company, enquiryCountryLabels } from '../../src/data/company'
 import { getService } from '../../src/data/services'
 import { config, emailConfigured } from './config'
 import { cleanMultiline, escapeHtml, oneLine } from './sanitize'
@@ -89,7 +89,7 @@ export async function sendEnquiryEmails(data: EnquiryInput): Promise<void> {
 
   // display name used in headers: single line, no angle brackets / quotes
   const name = oneLine(data.name, 100).replace(/[<>"]/g, '').trim() || 'Visitor'
-  const country = countryMeta[data.country].label
+  const country = enquiryCountryLabels[data.country]
   const service = serviceLabel(data.service)
   const item = data.item ? oneLine(data.item, 120) : ''
   const message = cleanMultiline(data.message)

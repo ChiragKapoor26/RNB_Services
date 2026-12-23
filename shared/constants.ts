@@ -24,5 +24,10 @@ export type ServiceSlug = (typeof SERVICE_SLUGS)[number]
 export const COUNTRY_CODES = ['ghana', 'canada'] as const
 export type CountryCode = (typeof COUNTRY_CODES)[number]
 
+/** The one service whose senders can also be in Nigeria. Nigeria is NOT a site-wide country (no prices, offices or toggle). */
+export const SHIPPING_SERVICE: ServiceSlug = 'shipping-logistics'
+export const ENQUIRY_COUNTRY_CODES = [...COUNTRY_CODES, 'nigeria'] as const
+export type EnquiryCountryCode = (typeof ENQUIRY_COUNTRY_CODES)[number]
+
 export const CHAT_MAX_CHARS = 500
 export const CHAT_MAX_MESSAGES = 20

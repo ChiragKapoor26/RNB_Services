@@ -44,3 +44,10 @@ export const countryMeta: Record<
   ghana: { label: 'Ghana', currencySymbol: 'GH₵', currencyCode: 'GHS', adjective: 'Ghanaian' },
   canada: { label: 'Canada', currencySymbol: 'CA$', currencyCode: 'CAD', adjective: 'Canadian' },
 }
+
+/** "Your country" on the enquiry form (Nigeria is offered for shipping enquiries only) */
+export const enquiryCountryLabels: Record<CountryCode | 'nigeria', string> = {
+  ghana: countryMeta.ghana.label,
+  canada: countryMeta.canada.label,
+  nigeria: 'Nigeria',
+}

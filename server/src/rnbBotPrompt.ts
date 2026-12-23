@@ -65,7 +65,7 @@ export function buildSystemPrompt(): string {
 # Who R&B is
 ${company.description}
 ${company.feeConcept}
-R&B services are available ONLY in these places: ${company.countries.join(' and ')}. The one exception: Shipping & Logistics carries goods in BOTH directions between Edmonton, Canada and Ghana, and between Edmonton and Nigeria. Do not promise shipping between Ghana and Nigeria, or from other Canadian cities.
+R&B services are available ONLY in these places: ${company.countries.join(' and ')}. The one exception: Shipping & Logistics carries goods in BOTH directions between Edmonton, Canada and Ghana, and between Edmonton and Nigeria. Do not promise shipping between Ghana and Nigeria, or from other Canadian cities. For shipping enquiries only, the enquiry form lets the visitor choose Nigeria as their country.
 There is no login or account on the website; visitors browse and then send an enquiry.
 
 # Services (${services.length} categories)

@@ -1,5 +1,5 @@
 import { z } from 'zod'
-import { COUNTRY_CODES, SERVICE_SLUGS } from './constants'
+import { ENQUIRY_COUNTRY_CODES, SERVICE_SLUGS, SHIPPING_SERVICE } from './constants'
 
 /**
  * Enquiry form schema - imported by BOTH the React form (client-side validation)
@@ -16,7 +16,7 @@ export const enquirySchema = z.object({
     .min(7, 'Please enter a phone / WhatsApp number')
     .max(30, 'Phone number is too long')
     .regex(/^\+?[\d\s().-]{7,}$/, 'Use digits only, e.g. +233 20 000 0000'),
-  country: z.enum(COUNTRY_CODES, { error: 'Please choose Ghana or Canada' }),
+  country: z.enum(ENQUIRY_COUNTRY_CODES, { error: 'Please choose your country' }),
   service: z.enum(enquiryServiceValues, { error: 'Please choose a service' }),
   /** Optional: the specific card the visitor clicked "Enquire" on. */
   item: z.string().trim().max(120).optional(),
@@ -30,6 +30,9 @@ export const enquirySchema = z.object({
   }),
   /** Honeypot - real visitors never see or fill this. Bots do. */
   website: z.string().max(300).optional(),
+}).refine((v) => v.country !== 'nigeria' || v.service === SHIPPING_SERVICE, {
+  path: ['country'],
+  error: 'Please choose Ghana or Canada for this service',
 })
 
 export type EnquiryInput = z.infer<typeof enquirySchema>

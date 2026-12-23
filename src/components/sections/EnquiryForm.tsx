@@ -2,13 +2,13 @@ import { useId, useRef, useState, type ChangeEvent, type FormEvent, type ReactNo
 import { Link, useSearchParams } from 'react-router-dom'
 import { CheckCircle2, Loader2, Send } from 'lucide-react'
 import { contactCopy } from '@/data/contact'
-import { countryMeta } from '@/data/company'
+import { countryMeta, enquiryCountryLabels } from '@/data/company'
 import { services } from '@/data/services'
 import { useCountry } from '@/context/countryContext'
 import { cn } from '@/lib/cn'
 import { Toast, type ToastState } from '@/components/ui/Toast'
 import { enquirySchema, type EnquiryInput, type EnquiryResponse } from '@shared/enquirySchema'
-import { COUNTRY_CODES, SERVICE_SLUGS } from '@shared/constants'
+import { COUNTRY_CODES, ENQUIRY_COUNTRY_CODES, SERVICE_SLUGS, SHIPPING_SERVICE } from '@shared/constants'
 
 type FormValues = {
   name: string
@@ -89,6 +89,8 @@ export function EnquiryForm() {
   const [status, setStatus] = useState<'idle' | 'sending' | 'success'>('idle')
   const [toast, setToast] = useState<ToastState | null>(null)
   const f = contactCopy.form
+  const isShipping = values.service === SHIPPING_SERVICE
+  const countryOptions = isShipping ? ENQUIRY_COUNTRY_CODES : COUNTRY_CODES
 
   const showToast = (t: ToastState) => {
     window.clearTimeout(toastTimer.current)
@@ -100,7 +102,12 @@ export function EnquiryForm() {
     (key: keyof FormValues) => (e: ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => {
       const target = e.target
       const value = target instanceof HTMLInputElement && target.type === 'checkbox' ? target.checked : target.value
-      setValues((v) => ({ ...v, [key]: value }))
+      setValues((v) => {
+        const next = { ...v, [key]: value }
+        // Nigeria only exists for shipping: drop it if the visitor switches to another service
+        if (next.country === 'nigeria' && next.service !== SHIPPING_SERVICE) next.country = selectedCountry
+        return next
+      })
       if (errors[key]) setErrors((er) => ({ ...er, [key]: undefined }))
     }
 
@@ -232,20 +239,21 @@ export function EnquiryForm() {
 
         <fieldset>
           <legend className="text-sm font-semibold text-ink">{f.country}</legend>
-          <div className="mt-2 grid grid-cols-2 gap-3">
-            {COUNTRY_CODES.map((code) => {
+          <div className={cn('mt-2 grid gap-3', isShipping ? 'grid-cols-3' : 'grid-cols-2')}>
+            {countryOptions.map((code) => {
               const checked = values.country === code
               return (
                 <label
                   key={code}
                   className={cn(
-                    'flex cursor-pointer items-center justify-between rounded-2xl border px-4 py-3.5 text-[16px] font-semibold transition-colors',
+                    'flex cursor-pointer items-center justify-between rounded-2xl border px-3 py-3.5 text-[15px] font-semibold sm:px-4 sm:text-[16px] transition-colors',
                     checked ? 'border-royal bg-royal-soft text-royal-deep' : 'border-ink/15 text-ink hover:border-ink/40',
                     'has-[:focus-visible]:outline has-[:focus-visible]:outline-[3px] has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-royal',
                   )}
                 >
-                  <span>{countryMeta[code].label}</span>
-                  <span className="text-xs font-bold opacity-70">{countryMeta[code].currencySymbol}</span>
+                  <span>{enquiryCountryLabels[code]}</span>
+                  {/* three across is too tight on a phone for currency symbols */}
+                  {!isShipping && code !== 'nigeria' && <span className="text-xs font-bold opacity-70">{countryMeta[code].currencySymbol}</span>}
                   <input
                     type="radio"
                     name="country"
