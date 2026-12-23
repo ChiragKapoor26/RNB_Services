@@ -26,7 +26,7 @@ export const apps: AppInfo[] = [
     name: 'R&B Seller App',
     audience: 'For shops, vendors and home-chefs',
     description:
-      'List your products and services, receive enquiries from nearby customers, and grow your local business without building a website.',
+      'R&B Seller is a powerful platform for vendors to grow their business by reaching more customers online. Whether selling food, groceries or e-commerce products, the app offers easy management of orders, inventory and deliveries. It’s the ideal solution for seamless selling and increased profits.',
     logo: '/brand/rnb-seller.webp',
     logoSmall: '/brand/rnb-seller-sm.webp',
     accent: 'amber',
@@ -35,7 +35,7 @@ export const apps: AppInfo[] = [
       android: 'https://play.google.com/store/apps/details?id=com.rnbservicesseller.sellerapp&hl=en_IN',
     },
     screenTitle: 'Your shop, near everyone',
-    screenLines: ['New enquiries', 'My listings', 'Opening hours', 'Commission'],
+    screenLines: ['New orders', 'Inventory', 'Deliveries', 'Commission'],
   },
   {
     id: 'runner',

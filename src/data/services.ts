@@ -818,18 +818,18 @@ export const services: Service[] = [
     icon: 'key',
     imageFocus: '50% 36%', // both faces + the documents stay in frame in the wide (16:10) crops
     intro: [
-      'Looking for a home, a shop or an office for the long term? R&B connects you with local landlords and agents offering rentals and leases in Ghana and Canada.',
-      'Share what you need, your budget and preferred area. We introduce you to matching landlords and you agree viewing, terms and lease details directly.',
+      'Looking for a home, a shop or an office for the long term? R&B connects you directly with local landlords offering rentals and leases in Ghana and Canada.',
+      'We go straight to the landlord because some providers advertise properties that do not exist and cheat customers. Share what you need, your budget and preferred area, and you agree viewing, terms and lease details with the landlord. View the property before you pay.',
     ],
     steps: [
       { title: 'Describe your space', text: 'Tell us the type of space, budget, area and when you need it.' },
-      { title: 'Meet the landlord', text: 'We connect you with landlords or agents with matching places.' },
+      { title: 'Meet the landlord', text: 'We connect you directly with landlords who have matching places.' },
       { title: 'View & agree', text: 'Visit and agree the lease terms with the landlord - with no booking fee.' },
     ],
     feeNote: STANDARD_FEE,
     notice: {
-      title: 'Sample listings',
-      text: 'The rentals below are illustrative samples. Always read the full lease and verify ownership before paying any deposit.',
+      title: 'Protect yourself from fraud',
+      text: 'Never pay for a property you have not seen or verified. Ask for proof that the landlord owns it, and read the full lease before paying any deposit. The rentals below are illustrative samples.',
     },
     items: [
       {
