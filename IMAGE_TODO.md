@@ -1,6 +1,6 @@
 # IMAGE TODO
 
-Until photos are supplied, the site shows clean branded placeholders. **15 of 87** images are still missing.
+Until photos are supplied, the site shows clean branded placeholders. **16 of 88** images are still missing.
 
 ## How to add photos
 
@@ -66,6 +66,7 @@ Drop files in `_assets/photos/artisan-carpenter/`.  Search ideas: African carpen
 | ✅ | `tiling-flooring.jpg` | Tiling & flooring |
 | ✅ | `painting-plastering.jpg` | Painting & plastering |
 | ✅ | `welding-metal-gates.jpg` | Welding & metal gates |
+| ⬜ | `barbering.jpg` | Barbering |
 
 ## Event Decor & Event Planning (`events`)
 

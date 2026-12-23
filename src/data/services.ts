@@ -1,7 +1,7 @@
 import type { Offer, Service, ServiceSlug } from './types'
 
 /**
- * The 13 R&B services. Most have 6 items; Events and Property Booking have 7, and those run by a named `provider` have none.
+ * The 13 R&B services. Most have 6 items; Events, Property Booking and Artisan have 7, and those run by a named `provider` have none.
  *
  * - All items are SAMPLE / illustrative listings - prices are indicative "from" prices
  *   in local currency (GH₵ for Ghana, CA$ for Canada). The provider's own price is
@@ -254,12 +254,12 @@ export const services: Service[] = [
     slug: 'artisan-carpenter',
     title: 'Artisan & Carpenter',
     shortTitle: 'Artisan & Carpenter',
-    summary: 'Skilled carpenters, tilers, painters and welders for homes and businesses.',
+    summary: 'Skilled carpenters, tilers, painters, welders and barbers near you.',
     accent: 'orange',
     icon: 'hammer',
     imageFocus: '25% 40%',
     intro: [
-      'Good craftsmanship is built on trust. R&B connects you with skilled carpenters, fitters, tilers, painters and welders in Ghana and Canada who take pride in their work.',
+      'Good craftsmanship is built on trust. R&B connects you with skilled carpenters, fitters, tilers, painters, welders and barbers in Ghana and Canada who take pride in their work.',
       'Share your measurements, photos or ideas and we introduce you to an artisan near you. You agree the design, timeline and price directly.',
     ],
     steps: [
@@ -322,6 +322,15 @@ export const services: Service[] = [
         imageFocus: '50% 30%', // tall photo: keeps the hard hat + goggles and the cutting torch in a landscape card (sparks are the part trimmed)
         offers: { ghana: gh(2400, 'Ghana', 'per gate'), canada: ca(850, 'Canada', 'per gate') },
         details: ['Gates & railings', 'Fabricate & install'],
+      },
+      {
+        id: 'barbering',
+        title: 'Barbering',
+        description: 'Haircuts, shaves and beard trims from skilled barbers, at the shop or at your home.',
+        tag: 'Grooming',
+        icon: 'scissors',
+        offers: { ghana: gh(40, 'Ghana', 'per cut'), canada: ca(30, 'Canada', 'per cut') },
+        details: ['Haircuts & beard trims', 'Shop or home visit'],
       },
     ],
   },
