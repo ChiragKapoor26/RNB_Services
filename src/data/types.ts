@@ -89,6 +89,8 @@ export interface Service {
   intro: [string, string]
   steps: [HowStep, HowStep, HowStep]
   feeNote: string
+  /** Replaces the default line under the listings heading */
+  itemsSubtitle?: string
   /** Optional safety/disclaimer callout shown on the page */
   notice?: { title: string; text: string }
   /** Sub-brands (Rides & Parcels) or freight types (Shipping & Logistics) */

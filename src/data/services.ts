@@ -18,6 +18,10 @@ const ca = (price: number, place: string, unit?: string): Offer => ({ price, pla
 const STANDARD_FEE =
   "R&B charges you nothing to book. The provider's own price is agreed directly."
 
+// property services deal with the landlord, so their copy never says "provider"
+const LANDLORD_FEE = 'R&B charges you nothing to book. You agree the price directly with the landlord.'
+const LANDLORD_ITEMS_SUBTITLE = 'Illustrative samples with indicative “from” prices. The landlord’s own price is agreed directly.'
+
 export const services: Service[] = [
   // ---------------------------------------------------------------- 1
   {
@@ -436,7 +440,8 @@ export const services: Service[] = [
       { title: 'Meet the landlord', text: 'We connect you directly with a landlord whose property fits.' },
       { title: 'Confirm your stay', text: 'View the property, then agree the rate and house rules with the landlord - with no booking fee.' },
     ],
-    feeNote: STANDARD_FEE,
+    feeNote: LANDLORD_FEE,
+    itemsSubtitle: LANDLORD_ITEMS_SUBTITLE,
     notice: {
       title: 'Protect yourself from fraud',
       text: 'Never pay for a property you have not seen or verified. Ask for proof that the landlord owns it. The properties below are illustrative samples.',
@@ -811,7 +816,8 @@ export const services: Service[] = [
       { title: 'Meet the landlord', text: 'We connect you directly with landlords who have matching places.' },
       { title: 'View & agree', text: 'Visit and agree the lease terms with the landlord - with no booking fee.' },
     ],
-    feeNote: STANDARD_FEE,
+    feeNote: LANDLORD_FEE,
+    itemsSubtitle: LANDLORD_ITEMS_SUBTITLE,
     notice: {
       title: 'Protect yourself from fraud',
       text: 'Never pay for a property you have not seen or verified. Ask for proof that the landlord owns it, and read the full lease before paying any deposit. The rentals below are illustrative samples.',

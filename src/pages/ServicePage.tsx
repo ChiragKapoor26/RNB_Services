@@ -270,7 +270,7 @@ export default function ServicePage() {
           <div className="container-x">
             <div className="flex flex-wrap items-end justify-between gap-4 md:gap-6">
               <div id="items-title">
-                <SectionHeading title={ui.service.itemsTitle} subtitle={ui.service.itemsSubtitle} />
+                <SectionHeading title={ui.service.itemsTitle} subtitle={service.itemsSubtitle ?? ui.service.itemsSubtitle} />
               </div>
               <div className="flex flex-col items-start gap-2 sm:items-end">
                 <CountryToggle />
