@@ -1,5 +1,3 @@
-import type { ServiceSlug } from './types'
-
 /** Copy for the Home page and shared section headings. Components must not hardcode copy. */
 export const home = {
   hero: {
@@ -20,19 +18,23 @@ export const home = {
 
   how: {
     eyebrow: 'How it works',
-    title: 'From “I need…” to “sorted” in three steps.',
+    title: 'From “I need…” to “sorted” in four steps.',
     steps: [
       {
-        title: 'Tell us what you need',
-        text: 'Browse the services or chat with RNB Bot. Share what you are looking for and where you are.',
+        title: 'Download the App',
+        text: 'Get the R&B app on your phone to have local services close at hand.',
       },
       {
-        title: 'We connect you',
-        text: 'We introduce you to a trusted local provider who can help - a supplier, a professional, a driver or a chef.',
+        title: 'Create an Account',
+        text: 'Sign up in the app with your details. You do not need an account to use this website.',
       },
       {
-        title: 'Agree & get it done',
-        text: "You agree the details and price directly with the provider, and R&B charges you no booking fee. That's it.",
+        title: 'Search and Book Services',
+        text: 'Find the service you need, share where you are and send your booking.',
+      },
+      {
+        title: 'Connect and Get Help!',
+        text: 'We connect you with a trusted local provider to get it done, and R&B charges you no booking fee.',
       },
     ],
   },
@@ -46,20 +48,12 @@ export const home = {
   spotlight: {
     eyebrow: 'Featured',
     title: 'In the spotlight',
-    subtitle: 'A few of the things people connect with R&B for.',
+    subtitle: 'Everything people connect with R&B for.',
     cta: 'Explore this service',
     pause: 'Pause',
     play: 'Play',
     pauseLabel: 'Pause the sliding animation',
     playLabel: 'Resume the sliding animation',
-    slugs: [
-      'building-supplies',
-      'fixit-now',
-      'good-to-eat',
-      'buy-any-car',
-      'property-booking',
-      'rides-and-parcels',
-    ] as ServiceSlug[],
   },
 
   phones: {

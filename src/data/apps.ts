@@ -27,8 +27,9 @@ export const apps: AppInfo[] = [
     audience: 'For shops, vendors and home-chefs',
     description:
       'R&B Seller is a powerful platform for vendors to grow their business by reaching more customers online. Whether selling food, groceries or e-commerce products, the app offers easy management of orders, inventory and deliveries. It’s the ideal solution for seamless selling and increased profits.',
-    logo: '/brand/rnb-seller.webp',
-    logoSmall: '/brand/rnb-seller-sm.webp',
+    // ?v= busts the 30-day /brand cache: bump it whenever this logo changes.
+    logo: '/brand/rnb-seller.webp?v=2',
+    logoSmall: '/brand/rnb-seller-sm.webp?v=2',
     accent: 'amber',
     stores: {
       ios: '', // TODO(client): App Store URL

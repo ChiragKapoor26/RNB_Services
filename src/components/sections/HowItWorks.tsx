@@ -5,10 +5,10 @@ import { useScrollAnimation } from '@/hooks/useScrollAnimation'
 import { Icon } from '@/components/ui/Icon'
 import { SectionHeading } from '@/components/ui/SectionHeading'
 
-const stepIcons: IconName[] = ['user', 'handshake', 'zap']
+const stepIcons: IconName[] = ['download', 'user', 'search', 'handshake']
 
 /**
- * Scroll-pinned "How it works". On desktop the section pins and the three steps advance as you
+ * Scroll-pinned "How it works". On desktop the section pins and the four steps advance as you
  * scroll (a stack of 3D cards flips forward). On mobile / reduced motion it is a plain list.
  */
 export function HowItWorks() {
@@ -31,7 +31,7 @@ export function HowItWorks() {
 
     const tl = gsap.timeline({
       defaults: { ease: 'power2.inOut' },
-      scrollTrigger: { trigger: pin, start: 'top top', end: '+=220%', pin: true, scrub: 0.7, anticipatePin: 1 },
+      scrollTrigger: { trigger: pin, start: 'top top', end: `+=${(cards.length - 1) * 110}%`, pin: true, scrub: 0.7, anticipatePin: 1 },
     })
     if (bar) tl.fromTo(bar, { scaleY: 0 }, { scaleY: 1, ease: 'none', duration: cards.length - 1 }, 0)
 
@@ -54,13 +54,13 @@ export function HowItWorks() {
   return (
     <section ref={ref} id="how-it-works" data-theme="ink" aria-labelledby="how-title" className="relative text-white">
       {/* phones: content-height block (no forced full-screen section); desktop: full-height pinned stage */}
-      <div data-pin className="relative flex items-center py-12 md:min-h-[100svh] md:py-0">
+      <div data-pin className="relative flex items-center py-12 md:min-h-[100svh] md:py-0 md:[@media(max-height:800px)]:pt-[72px]">
         <div className="container-x grid gap-8 md:grid-cols-2 md:items-center md:gap-10 lg:gap-24">
           <div>
-            <div id="how-title">
+            <div id="how-title" className="md:[@media(max-height:800px)]:[&_h2]:text-4xl">
               <SectionHeading eyebrow={how.eyebrow} title={how.title} tone="dark" />
             </div>
-            <ol className="relative mt-7 space-y-5 md:mt-10 md:space-y-7">
+            <ol className="relative mt-7 space-y-5 md:mt-8 md:space-y-5 md:[@media(max-height:800px)]:mt-5 md:[@media(max-height:800px)]:space-y-3">
               <span
                 aria-hidden="true"
                 className="absolute left-[19px] top-3 h-[calc(100%-1.5rem)] w-px bg-white/15"

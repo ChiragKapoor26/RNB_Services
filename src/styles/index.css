@@ -47,13 +47,13 @@
       transform: translateY(-7px);
     }
   }
-  /* the marquee track holds 3 identical copies of the cards: sliding by exactly one copy loops seamlessly */
+  /* the marquee track holds 2 identical copies of the cards: sliding by exactly one copy loops seamlessly */
   @keyframes marquee {
     from {
       transform: translateX(0);
     }
     to {
-      transform: translateX(-33.3333%);
+      transform: translateX(-50%);
     }
   }
   /* transform-only on purpose: text stays visible from the very first paint (good for FCP/LCP) */

@@ -2,8 +2,8 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowUpRight, Pause, Play } from 'lucide-react'
 import { home } from '@/data/home'
-import { getService } from '@/data/services'
-import type { Service } from '@/data/types'
+import { services } from '@/data/services'
+import type { CSSProperties } from 'react'
 import { cn } from '@/lib/cn'
 import { getServiceLogo } from '@/lib/images'
 import { Icon } from '@/components/ui/Icon'
@@ -11,7 +11,7 @@ import { SectionHeading } from '@/components/ui/SectionHeading'
 import { SmartImage } from '@/components/ui/SmartImage'
 
 /** The track holds this many identical copies; the CSS animation slides exactly one copy (-100% / COPIES). */
-const COPIES = 3
+const COPIES = 2
 
 /**
  * "Featured spotlight": a continuous, seamless marquee of service cards that slides from right to left.
@@ -23,7 +23,6 @@ const COPIES = 3
 export function SpotlightCarousel() {
   const sp = home.spotlight
   const [paused, setPaused] = useState(false)
-  const featured = sp.slugs.map((slug) => getService(slug)).filter((s): s is Service => Boolean(s))
 
   return (
     <section
@@ -58,8 +57,10 @@ export function SpotlightCarousel() {
       >
         <div
           data-paused={paused}
+          style={{ '--cards': services.length } as CSSProperties}
           className={cn(
-            'flex w-max animate-marquee [--marquee-duration:40s] md:[--marquee-duration:70s]',
+            // duration grows with the number of cards, so the sliding speed stays the same
+            'flex w-max animate-marquee [--marquee-duration:calc(var(--cards)*7s)] md:[--marquee-duration:calc(var(--cards)*12s)]',
             'hover:[animation-play-state:paused] focus-within:[animation-play-state:paused]',
             'data-[paused=true]:[animation-play-state:paused] motion-reduce:animate-none',
           )}
@@ -72,7 +73,7 @@ export function SpotlightCarousel() {
                 aria-hidden={isClone ? true : undefined}
                 className={cn('flex shrink-0 gap-5 pr-5 md:gap-7 md:pr-7', isClone && 'motion-reduce:hidden')}
               >
-                {featured.map((s, i) => (
+                {services.map((s, i) => (
                   <li key={s.slug} className="shrink-0">
                     <Link
                       to={`/services/${s.slug}`}
@@ -100,7 +101,7 @@ export function SpotlightCarousel() {
                             <Icon name={s.icon} size={20} />
                           </span>
                           <span className="text-xs font-bold uppercase tracking-[0.2em] text-white/70">
-                            {String(i + 1).padStart(2, '0')} / {String(featured.length).padStart(2, '0')}
+                            {String(i + 1).padStart(2, '0')} / {String(services.length).padStart(2, '0')}
                           </span>
                         </div>
                         <h3 className="font-display text-3xl font-semibold leading-tight text-white">{s.title}</h3>

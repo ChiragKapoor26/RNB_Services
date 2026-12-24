@@ -33,6 +33,8 @@ export type IconName =
   | 'coins'
   | 'zap'
   | 'handshake'
+  | 'download'
+  | 'search'
 
 /** A price + place label for ONE country. Price is in that country's currency. */
 export interface Offer {

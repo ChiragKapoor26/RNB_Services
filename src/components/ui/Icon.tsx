@@ -4,6 +4,7 @@ import {
   Car,
   CarTaxiFront,
   Coins,
+  Download,
   Flower2,
   Hammer,
   HardHat,
@@ -16,6 +17,7 @@ import {
   Package,
   PartyPopper,
   Scissors,
+  Search,
   Plane,
   ShieldCheck,
   Ship,
@@ -58,6 +60,8 @@ const icons: Record<IconName, LucideIcon> = {
   coins: Coins,
   zap: Zap,
   handshake: Handshake,
+  download: Download,
+  search: Search,
 }
 
 export function Icon({
