@@ -32,7 +32,7 @@ export const apps: AppInfo[] = [
     logoSmall: '/brand/rnb-seller-sm.webp?v=2',
     accent: 'amber',
     stores: {
-      ios: '', // TODO(client): App Store URL
+      ios: 'https://apps.apple.com/in/app/rnb-seller/id6748548722',
       android: 'https://play.google.com/store/apps/details?id=com.rnbservicesseller.sellerapp&hl=en_IN',
     },
     screenTitle: 'Your shop, near everyone',
