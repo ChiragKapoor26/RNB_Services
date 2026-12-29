@@ -53,6 +53,11 @@ export const ui = {
   },
   service: {
     howTitle: 'How it works',
+    /** Shown as step 1 on every service page, ahead of the service's own three steps */
+    appStep: {
+      title: 'Download the App',
+      text: 'Create an account, search and book services, then connect and get help!',
+    },
     feeTitle: 'No booking fee',
     itemsTitle: 'Browse sample listings',
     itemsSubtitle: 'Illustrative samples with indicative “from” prices. The provider’s own price is agreed directly.',

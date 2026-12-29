@@ -215,8 +215,8 @@ export default function ServicePage() {
           <h2 id="how-service-title" className="text-3xl font-semibold text-ink sm:text-4xl md:text-5xl">
             {ui.service.howTitle}
           </h2>
-          <ol className="mt-5 grid gap-3 md:mt-10 md:grid-cols-3 md:gap-5">
-            {service.steps.map((s, i) => (
+          <ol className="mt-5 grid gap-3 md:mt-10 md:grid-cols-2 md:gap-5 lg:grid-cols-4">
+            {[ui.service.appStep, ...service.steps].map((s, i) => (
               <m.li
                 key={s.title}
                 initial={{ opacity: 0, y: 30 }}
